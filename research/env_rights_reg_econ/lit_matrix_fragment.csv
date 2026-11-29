@@ -1,0 +1,61 @@
+key,theme,method,data,region,finding,quality,relevance
+tc2023government,regulation,policy announcement,n/a,Canada,"Transport Canada set out a roughly three-year interim, case-by-case launch authorization approach under existing aviation law with interdepartmental review.",3,3
+tc2026commercial,regulation,regulatory guidance,n/a,Canada,"Launches need ministerial permission after a review involving up to 15 federal departments and the host province, and spaceports themselves are not licensed by Transport Canada.",3,3
+tc2026consultation,regulation,public consultation,n/a,Canada,"Transport Canada consulted from February to April 2026 on draft application requirements for uncrewed orbital and suborbital launch authorization.",3,3
+tc2026minister,regulation,policy announcement,n/a,Canada,"The government introduced the Canadian Space Launch Act on 21 April 2026 to regulate launch and re-entry from Canadian territory.",3,3
+tc2026question,regulation,briefing note,n/a,Canada,"Bill C-28 takes effect on Royal Assent with supporting regulations to follow and Canadian entities spent nearly 140 million dollars on foreign launches in 2019-2024.",3,3
+parl2026c28,regulation,legislative record,n/a,Canada,"Bill C-28 passed second reading 196 to 130 on 26 November 2026 and is in House committee.",3,3
+lop2026legislative,regulation,legislative analysis,bill text,Canada,"C-28 adds launch and re-entry permits, site certification, Crown and operator indemnification, financial responsibility by regulation and site zoning, with no stated insurance amounts.",3,3
+hoc2026debates,regulation,parliamentary debate,Hansard,Canada,"Opposition MPs criticized ministerial discretion, taxpayer liability exposure and the absence of a statutory national security test in C-28.",3,2
+boucher2026canadian,regulation,journalism,government statements,Canada/US,"As of October 2026 the Canada-US Technology Safeguards Agreement remained unsigned and not in force, blocking US-origin rockets at Spaceport Nova Scotia.",1,3
+spaceq2026canada,regulation,journalism,bill text,Canada,"C-28 would replace the interim regime and serve as the domestic enforcement mechanism for the planned Technology Safeguards Agreement.",1,3
+thehub2026parliament,regulation,journalism,Hansard,Canada,"Liability allocation between operators and the Crown and national security vetting were flagged as open issues for committee study.",1,2
+nse2026how,regulation,secondary analysis,news reports,Canada/US,"The unsigned Technology Safeguards Agreement does not bar all Canadian launch projects but leaves the US-vehicle pathway incomplete.",1,2
+gac2024canada,geopolitics,policy announcement,n/a,Canada/US,"Canada and the US concluded substantive negotiations on a Technology Safeguards Agreement in August 2024 pending domestic approvals and signature.",3,3
+dnd2026minister,geopolitics,policy announcement,n/a,Canada,"DND signed a 200 million dollar 10-year pad lease at Spaceport Nova Scotia, launched a 105 million dollar light-lift contest and announced intent to join NATO STARLIFT.",3,3
+acoa2026historic,economics,policy announcement,n/a,Nova Scotia,"The Canso pad lease requires initial operational capability by end-2026 and 90 percent Canadian spending.",3,3
+dnd2026defence,geopolitics,strategy document,n/a,Canada,"The Defence Industrial Strategy lists space launch among ten sovereign capabilities and commits to 5 percent of GDP for defence and security by 2035.",3,3
+spaceq2025federal,economics,journalism,budget documents,Canada,"Budget 2025 allocated 182.6 million dollars over three years to DND for a sovereign space launch capability.",1,3
+dnd2024our,geopolitics,strategy document,n/a,Canada/Arctic,"NORAD modernization funds satellite and over-the-horizon radar surveillance and Arctic satcom but does not address launch.",3,2
+csa2023consulting,regulation,public consultation,n/a,Canada,"The CSA consulted in 2023 on modernizing the overall space regulatory framework while launch authorization stays with the Minister of Transport.",3,2
+gac2022independent,regulation,independent review,stakeholder input,Canada,"The RSSSA review found remote sensing controls now cost more than their security benefit and treated launch as a separate Transport Canada matter.",2,1
+pspc2026about,regulation,program description,n/a,Canada/US,"Controlled Goods Program registration underpins Canada's ITAR exemption and requires security assessments for anyone handling controlled goods.",3,2
+unoosa2020status,regulation,treaty status table,n/a,Global,"Canada has ratified the Outer Space Treaty, Rescue Agreement, Liability Convention and Registration Convention but not the Moon Agreement.",3,2
+unoosa2026notifications,regulation,registry record,n/a,Canada,"Canada ratified the Registration Convention in 1976 and has a national focal point for space object registration.",3,1
+ised2025updated,geopolitics,regulatory guidance,n/a,Canada,"Updated Investment Canada national security guidelines screen all foreign investments and add an economic security factor.",3,2
+clyde2025launching,economics,legal commentary,n/a,Global/Canada,"Liability Convention liability is absolute for surface damage and fault-based in space, and Canada has no mandatory satellite insurance regime.",1,2
+uscongress2024liability,economics,statute,n/a,US,"US licensees must insure to maximum probable loss capped at 500 million dollars third-party and 100 million dollars government property per launch.",3,2
+uscongress2024payment,economics,statute,n/a,US,"The US government may pay third-party claims above insurance up to 1.5 billion dollars plus inflation since 1989 subject to appropriation.",3,2
+gao2012commercial,economics,audit,FAA licensing records,US,"FAA required about 99 million dollars of third-party insurance per launch on average while markets could provide up to 500 million dollars.",2,2
+ross2014radiative,environment,radiative transfer estimate,launch emission inventory,Global,"Present rocket radiative forcing is about 16 mW per square metre, dominated by black carbon with alumina adding warming.",3,2
+maloney2022climate,environment,chemistry-climate modelling,emission scenarios,Global,"Ten gigagrams per year of rocket black carbon would warm the stratosphere by up to 1.5 K and reduce northern polar ozone.",3,2
+ryan2022impact,environment,chemistry-transport modelling,launch and re-entry inventory,Global,"Rocket black carbon is about 500 times more climate-forcing per unit mass than surface sources and re-entry NOx rivals solid-fuel chlorine for ozone loss.",3,2
+epa2014technical,environment,technical review,monitoring data,US,"Perchlorate from solid propellants is highly mobile in groundwater, targets the thyroid and has an EPA interim advisory of 15 micrograms per litre.",2,2
+hc2020drinking,environment,risk assessment,toxicology,Canada,"Health Canada set a perchlorate drinking water screening value of 4 micrograms per litre based on infant exposure.",3,3
+anderson2024flyback,environment,field acoustic measurement,three Falcon 9 flights,US,"Falcon 9 flyback booms reach about 128 dB perceived level at 1 km and exceed launch noise beyond 1-2 km from the landing pad.",2,2
+kellison2025here,environment,field acoustic measurement,132 measurements,US,"Vandenberg launch sonic booms are felt 60-100 miles away up to about five times per month at weekly cadence.",1,2
+scc2023reference,environment,court decision,n/a,Canada,"The Supreme Court held the IAA designated-projects scheme unconstitutional while upholding the federal-lands provisions.",3,3
+iaac2024amended,environment,regulatory notice,n/a,Canada,"IAA amendments responding to the Supreme Court came into force on 20 June 2024.",3,3
+mccarthy2024update,environment,legal commentary,n/a,Canada,"The amended IAA focuses on non-negligible adverse federal effects and eases substitution of provincial assessment.",1,2
+canada2019physical,environment,regulation,n/a,Canada,"The designated project list has no spaceport item, but new aerodromes with 1000 m runways or works in wildlife areas are designated.",3,3
+nsecc2019canso,environment,EA record,n/a,Nova Scotia,"Nova Scotia approved the Canso spaceport with conditions on 4 June 2019 under provincial EA.",3,3
+mls2018canso,environment,EA registration,site surveys and models,Nova Scotia,"Canso EA predicted 102 dBA at nearest homes, a 6.9 psf offshore boom, up to 8 launches per year and fisheries closure coordination.",2,3
+globalnews2019canso,environment,journalism,approval conditions,Nova Scotia,"Canso approval conditions include failure planning, water and wildlife monitoring, noise studies, a complaints system and a community liaison committee.",1,3
+scc2004haida,indigenous,court decision,n/a,Canada,"The Crown's duty to consult is triggered by knowledge of potential rights and scales with claim strength and impact severity without a veto.",3,3
+doj2021united,indigenous,statute summary,n/a,Canada,"The UNDRIP Act requires federal law alignment with the Declaration, an action plan and annual reports, framing FPIC beyond the duty to consult.",3,3
+cirnac2022inuit,indigenous,policy,n/a,Inuit Nunangat,"Federal programs in the four Inuit regions must engage Inuit Treaty Organizations early under the Inuit Nunangat Policy.",3,3
+cirnac2026impact,indigenous,process description,n/a,Nunavut,"Nunavut assessments run under the Nunavut Agreement and NuPPAA with NIRB reviews of up to 400 days.",3,3
+nirb2026projects,indigenous,process description,n/a,Nunavut,"Projects pass NPC conformity then NIRB screening, each up to 45 days, and no permits issue before screening ends.",3,3
+gibson2015iba,indigenous,practitioner toolkit,case experience,Canada,"Impact and benefit agreements cover jobs, training, business, payments and environment, and negotiation does not equal consent.",2,3
+prno2012exploring,indigenous,theory review,northern Canadian cases,Canada,"Social licence to operate arises from local acceptance shaped by governance arrangements and sustainability expectations.",3,2
+corteidh2024quilombola,indigenous,court decision,n/a,Brazil,"Brazil violated quilombola collective property and prior consultation rights in building and operating the Alcantara launch centre.",3,2
+socioambiental2024historic,indigenous,journalism,court judgment,Brazil,"Alcantara displaced 312 families from 32 communities and the court ordered land titling and 4 million US dollars in reparations.",1,2
+gpb2022voters,indigenous,journalism,referendum,US,"Camden County voters blocked spaceport land purchase after a decade and 10.3 million dollars over debris and safety concerns.",1,2
+npr2022georgia,economics,journalism,n/a,US,"Spaceport Camden held an FAA site licence but faced further safety and environmental reviews when voters were consulted.",1,2
+jones2018recent,economics,cost analysis,published prices,US,"Commercial launch cut cost to LEO about twentyfold relative to the Shuttle to roughly 2720 dollars per kilogram on Falcon 9.",2,2
+mclaughlin2023update,economics,agency presentation,budget data,US,"Spaceport America ran an 11.6 million dollar FY24 budget about 65 percent self-funded with state General Fund support.",2,2
+lfc2021newsletter,economics,legislative newsletter,n/a,US,"New Mexico invested hundreds of millions in Spaceport America with Virgin Galactic paying 3 million dollars a year in lease.",2,1
+winingham2023economic,economics,input-output modelling,IMPLAN 2022,US,"Spaceport America supported 811 total jobs and 138 million dollars of output in New Mexico in 2022 net of appropriations.",2,2
+dammassa2026spaceport,economics,journalism,agency budget,US,"Spaceport America revenue fell after its anchor tenant cut fees 73.5 percent, illustrating single-tenant stranded-asset risk.",1,3
+globalnews2026german,economics,journalism,contract terms,Nova Scotia,"Isar Aerospace signed a 10-year deal at Canso paying 3.75 million US dollars per quarter and targeting up to 40 launches per year by 2029.",1,3
+mls2026regulatory,regulation,company disclosure,n/a,Nova Scotia,"Maritime Launch claims regulatory clearances are complete for its first commercial campaign without naming them.",1,2

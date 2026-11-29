@@ -1,0 +1,43 @@
+key,theme,method,data,region,finding,quality,relevance
+nasa2023lightning,weather,standard,operational rules,USA,"Defines the current lightning launch commit criteria including 10 nmi/30 min lightning rule, field-mill limits and cloud-temperature rules for cumulus, anvils and thick layers.",3,3
+gardner2024field,weather,climatology from field mills,31 field mills 1997-2015,Florida USA,"Lightning rules affect about one-third of countdowns at the Cape and violation likelihood peaks on warm-season afternoons.",2,3
+roeder2006survey,weather,review,operational statistics,USA,"Lightning rules caused about 5% scrubs and 35% delays at the Cape with scrub costs up to over one million dollars.",2,3
+ussfndlaunch,weather,operational guidance,none,USA,"The 45th Weather Squadron probability-of-violation forecast covers lightning rules and user constraints but excludes upper-level shear and recovery conditions.",2,2
+nasa2011shuttle,weather,operational rules,none,USA,"Shuttle rules set tanking and launch temperature minima of 36-48 F depending on wind and humidity plus ground-wind and ceiling limits.",2,3
+nasa2013atlas,weather,operational rules,none,USA,"Atlas V forbids launch with peak pad winds above 33 kt or ceilings below 6000 ft or visibility below 4 nmi.",2,3
+nasa2022artemis,weather,operational rules,none,USA,"SLS rollout, tanking and launch criteria include temperature bands near 38-49 F minimum, wind limits by height and a solar activity rule.",2,3
+rogers1986report,weather,accident investigation,testimony and test data,USA,"Challenger launched far below the prior coldest launch experience of about 53 F and below the motor qualification range.",3,3
+spacex2025falcon,infrastructure,user guide,vehicle and site specifications,USA,"Falcon sites combine integration hangars, propellant farms, lightning towers and ISO 8 processing, and customers are asked for multi-hour daily windows.",2,3
+rocketlabndelectron,infrastructure,user guide,vehicle and site specifications,New Zealand/USA,"Electron Mahia has two pads licensed for up to 120 launches per year with downrange tracking from the Chatham Islands.",2,3
+nasa2021pad39b,infrastructure,fact sheet,pad specifications,USA,"Pad 39B holds about 400000 gallons of sound-suppression water released in under 30 seconds and a 1.25 million gallon LH2 tank.",2,2
+herridgendwater,infrastructure,test report,deluge test,USA,"A pad 39B deluge test flowed about 450000 gallons to verify acoustic suppression at ignition.",1,2
+nasa2022lh2,infrastructure,technical update,tank specifications,USA,"The new LH2 sphere has an estimated boil-off near 0.03% per day and boil-off prevention pays back roughly sevenfold.",2,1
+herridge2023propellants,infrastructure,agency feature,propellant procurement,USA,"Artemis I required about 2.75 million gallons of cryogenic propellants delivered partly by tanker truck.",1,2
+decker2013development,weather,statistical database,profiler and balloon winds,USA,"Upper-wind change statistics over 0.75-4 h are robust at KSC but low-confidence at sites with few soundings such as Wallops.",2,3
+cordova2011use,weather,loads assessment method,wind profiles,USA,"Larger low-resolution wind databases can improve launch availability estimates without reducing mission assurance.",2,2
+fonseca2018wind,weather,numerical weather model evaluation,WRF downscaled GFS,Sweden,"WRF forecasts detected sounding-rocket wind constraint violations at Esrange with probability above 60% up to five days ahead.",3,3
+dorman2021large,weather,field experiment,airport and ship fog observations,Atlantic Canada,"Atlantic Canadian fog is frequent with very high summer marine fog over the Grand Banks and sunrise peaks at coastal sites.",3,3
+zhang2019changes,climate,assessment report,observations and CMIP5,Canada,"Canada has warmed about twice and northern Canada about three times the global rate with more precipitation projected.",2,3
+derksen2019changes,climate,assessment report,observations and models,Canada,"Permafrost is warming, snow cover and sea ice are declining and Arctic waters are projected seasonally ice-free by 2050.",2,3
+mls2018canso,geography,environmental assessment,site surveys and climate normals,Nova Scotia Canada,"The Canso spaceport plan specifies site area, propellant volumes, deluge water and sea delivery via Mulgrave for up to eight launches per year.",2,3
+faa2016kodiak,infrastructure,environmental assessment,site data,Alaska USA,"A high-latitude spaceport added a medium-lift pad needing 50000 gallons of deluge water per liquid launch with nine launches per year analysed.",3,3
+taylor2002exploring,geography,historical study,archival,Manitoba Canada,"Churchill was chosen for auroral location and air-sea-rail access and used heated enclosed pads to cope with temperatures below -40 C.",2,3
+nasa2024wallops,infrastructure,range handbook,range asset inventory,USA,"Wallops range relies on fixed and mobile telemetry, radar, optical and command assets plus twice-daily radiosondes.",2,3
+finger2010spaceport,infrastructure,performance metrics,launch records 2000-2009,Global,"Site traits like latitude and weather are fixed and spaceport capacity usually far exceeds actual throughput.",2,2
+wu2024spaceport,geography,facility location optimisation,census population and flight tracks,USA,"A capacitated location model selects coastal spaceports using hazard-zone population, air traffic and cost proxies but omits weather.",2,2
+alkhaleefah2025proposed,geography,GIS and AHP,geospatial layers,USA,"Workforce, transportation and utility access are consistent drivers of spaceport site feasibility in a GIS-AHP method.",2,2
+oz2022decision,geography,best-worst method MCDA,expert judgment,Turkey,"Experts weighted technical criteria highest and weather conditions low within the safety group for launch site selection.",3,2
+nato2024scientists,weather,research project news,simulations,Norway,"High-latitude launch sites face polar night jet winds, gravity waves and shear partly generated by coastal terrain.",1,3
+esa2023tracking,infrastructure,project news,none,Norway,"Andøya is developing autonomous flight tracking that may trigger automated flight termination.",1,3
+andoyandefficient,geography,operator website,site specifications,Norway,"Andøya at 69 N supports 90-110.6 degree inclinations and plans up to 30 missions per year.",1,3
+robinsonsmith2026spacex,infrastructure,news report,launch records,USA,"SLC-40 achieved a 45-hour pad turnaround in January 2026.",1,2
+clark2020next,weather,news report,launch delay,USA,"Strong ocean currents at the droneship recovery site delayed a Falcon 9 launch for several days.",1,2
+eccndlightning,weather,climatology map,CLDN 1999-2018,Canada,"Lightning density is highest in southwestern Ontario and about 0.1 flashes per km2 per year in Atlantic Canada and the North.",2,3
+ecc2023lightning,weather,dataset,CLDN gridded flashes,Canada,"Open 2.5 km lightning flash density grids are available every 10 minutes from 2023.",2,3
+nrcanndhrdem,geography,dataset,lidar and satellite DEM,Canada,"Open 1-2 m elevation models cover southern Canada with mostly surface models in the north.",2,3
+nrcan2020seismic,geography,dataset,seismic hazard model,Canada,"Building-code seismic hazard values at 2% in 50 years are available by map and site tool.",3,3
+nrcanndnrwn,geography,dataset,rail network vectors,Canada,"Open national rail network vectors give tracks, stations and crossings for access analysis.",2,3
+eccndclimate,weather,dataset,station climate normals,Canada,"Station climate normals for 1991-2020 and earlier periods provide temperature, wind, precipitation and visibility.",2,3
+ecmwfndera5,weather,reanalysis dataset,ERA5,Global,"Hourly 0.25 degree winds and temperatures on 37 pressure levels since 1940 enable upper-air availability climatologies.",3,3
+eccndice,climate,dataset,ice charts and SAR,Atlantic Canada,"Median sea-ice seasons range from winter-only in the Gulf to late June along the Labrador coast.",2,3
+statcan2021census,geography,dataset,2021 census,Canada,"Census profiles give labour, commuting and housing data at fine geographic levels for workforce scoring.",2,2
