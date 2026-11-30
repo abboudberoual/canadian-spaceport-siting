@@ -44,10 +44,11 @@ figcaption b,.cap b{font-family:var(--sans);font-style:normal;font-weight:600;fo
 .hero .credit{position:absolute;right:18px;bottom:12px;margin:0;font-style:italic;font-size:14px;color:#e8f0f2;text-shadow:0 1px 6px rgba(0,0,0,.7);text-align:right;max-width:40ch}
 
 /* intro + bio */
-.intro{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:start}
-.bio img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
-.bio figcaption{font-size:15px}
-.fig1{max-width:440px;margin-top:64px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:64px;align-items:start}
+.author{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:start;margin-top:32px;padding-top:24px;border-top:1px solid var(--rule)}
+.author img{width:96px;height:120px;object-fit:cover;object-position:center 25%}
+.author p{font-size:17px;margin:0}
+.fig1{margin-top:8px}
 
 /* figures */
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;margin-top:36px}
@@ -140,7 +141,7 @@ footer p{max-width:62em}
 
 @media (max-width:860px){
  body{font-size:18px}.wrap{padding:0 20px}section.s{padding-top:84px}.scene{margin-top:84px}
- .intro{grid-template-columns:1fr;gap:28px}.bio{max-width:240px}
+ .intro{grid-template-columns:1fr;gap:40px}.fig1{max-width:420px}
  .cartouche{margin:0 12px 12px;max-width:none}.cartouche .in{padding:20px 18px 16px}
  .hero .credit{position:static;margin:0 14px 10px;text-align:left}.hero{flex-direction:column;justify-content:flex-end}
  .record li{grid-template-columns:1fr;gap:2px}
@@ -176,12 +177,12 @@ footer p{max-width:62em}
 <h2>Which parts of Canada suit which kinds of launch, and why?</h2>
 <p>Canada has satellites, customers and allies who want launches, but it has had no orbital launch site in operation. Different orbits need different places: a polar or sun-synchronous orbit, a mid-inclination low orbit, a transfer to geostationary orbit, a suborbital flight and an engine test each favour different spots.</p>
 <p>This project builds a tool that answers the question in a way anyone can check. Every factor comes from the published literature, every dataset is open, and every weight can be changed to see what happens. So far that means 308 references, each with a DOI or web link (link checks are ongoing), 69 siting factors in 10 groups, and 22 case-study files on launch sites in Canada and abroad.</p>
-<p>It grew out of my first open project, which asked where solar farms could power clean hydrogen for airports and taught me to build siting tools that others can check. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Read the solar study</a>.</p>
+<div class="author"><img class="plate" src="img/aboud.jpg" width="440" height="440" alt="Portrait of Aboud Beroual">
+<p>I&rsquo;m Aboud Beroual, an aerospace engineering student at Concordia. This study grew out of my first open project, which asked where solar farms could power clean hydrogen for airports and taught me to build siting tools that others can check. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Read the solar study</a>.</p></div>
 </div>
-<figure class="bio"><img class="plate" src="img/aboud.jpg" width="440" height="440" alt="Portrait of Aboud Beroual"><figcaption>Aboud Beroual, aerospace engineering student at Concordia.</figcaption></figure>
+<figure class="fig1"><img class="plate" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left">
+<figcaption><b>Fig. 1</b>A rocket launch at the Churchill Research Range, Manitoba, in 1968. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure>
 </div>
-<div class="wrap"><figure class="fig1"><img class="plate" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left">
-<figcaption><b>Fig. 1</b>A rocket launch at the Churchill Research Range, Manitoba, in 1968. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure></div>
 </section>
 
 <section class="s" id="latitude"><div class="wrap">
