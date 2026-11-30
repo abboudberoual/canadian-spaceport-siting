@@ -117,3 +117,6 @@ Every factual sentence on `docs/index.html` and `docs/map.html`, with its source
 | "Seen from orbit, the Gulf of St. Lawrence under the northern lights." / "International Space Station, 4 January 2025 (iss072e451060)" | NASA image caption: aurora photographed from the ISS above Canada's Gulf of St. Lawrence, Jan. 4, 2025. |
 | "A second proposal, on Newfoundland's south coast." | C20 (confirmed): NordSpace, St. Lawrence NL. |
 | Satellite captions (place, season, Sentinel-2 composite) | analysis/ee_scenes.py and data/scenes_meta.json (date windows and image counts). |
+
+## Chart-room redesign (30 Nov 2026)
+Layout and style only (see ops/STYLE.md); no new factual claims. Ledger latitudes are rounded from docs/data/sites.json (approximate positions from the case files). Andøya text in the ledger note repeats C23 and C26 (confirmed). Hero cartouche "Planned grid: 1 km cells, EPSG:3979" is the project's own plan (analysis/METHOD.md).

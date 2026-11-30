@@ -12,8 +12,8 @@ import matplotlib.pyplot as plt
 OUT = pathlib.Path(__file__).resolve().parents[1] / "figures"
 OUT.mkdir(exist_ok=True)
 A, T = 6_378_137.0, 86_164.0905
-INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
-S = ["#257de0", "#f47230", "#00b894"]  # validated categorical slots 1-3 (all-pairs safe)
+INK, INK2, GRID = "#1B2830", "#6B7C86", "#DDE6EA"
+S = ["#21689E", "#A87822", "#2A9A8A"]  # ops/STYLE.md figure palette (validated, all pairs)
 plt.rcParams.update({"font.size": 10, "axes.edgecolor": INK2, "axes.labelcolor": INK,
                      "xtick.color": INK2, "ytick.color": INK2, "axes.spines.top": False,
                      "axes.spines.right": False, "lines.linewidth": 2})

@@ -12,8 +12,8 @@ free/open data and the free Earth Engine tier.
 2. **Pick today's step.** The earliest unfinished milestone; one concrete step that can finish today.
 3. **Do it.** Literature → WebSearch/WebFetch, references into `lit/refs.bib` only after the DOI/URL
    resolves, one row per source in `lit/lit_matrix.csv`. Data → `data/raw/` with a manifest row (URL,
-   date, sha256, licence). Analysis → code in `analysis/`, figures from code (validated colour-blind-safe
-   palette, PDF + PNG) into `figures/`.
+   date, sha256, licence). Analysis → code in `analysis/`, figures from code (palette and fonts from `ops/STYLE.md`,
+   validated, PDF + PNG) into `figures/`. Website edits follow `ops/STYLE.md`.
 4. **Red team.** For every new claim or number, run a fresh-context fact-check sub-agent that re-opens
    the source; write verdicts to `review/factcheck_<date>.md`. Only "confirmed" content may go to `docs/`.
 5. **Commit and push** to `main` (`research: <what>`; end with the attribution lines the harness gives).

@@ -5,409 +5,345 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where could Canada launch rockets? A reproducible spaceport siting study</title>
 <meta name="description" content="A student research project building an open, traceable tool to rank which parts of Canada suit which kinds of rocket launch. Phase 1: literature and data. No siting results yet.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
+/* House style: ops/STYLE.md ("chart room") */
+:root{--paper:#F5F8F8;--ink:#1B2830;--deep:#1E4F6E;--mark:#21689E;--shallow:#DCEAF0;--grey:#6B7C86;--magenta:#A3246F;--ochre:#A87822;--rule:#C9D5DA;
+--sans:'Archivo',system-ui,sans-serif;--serif:'Spectral',Georgia,serif}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#13212c;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:18px;line-height:1.6}
-a{color:#0b6e7f}a:hover{color:#07505d}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.65;font-variation-settings:normal}
+a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
 img{max-width:100%;display:block}
-.mono,.kick,.dot,.next span,.badge,.cnt,.role{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:72px 24px;background:#0b111c;position:relative;color:#fff;overflow:hidden}
-.hero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,12,20,.5),rgba(8,12,20,.25) 50%,rgba(8,12,20,.6))}
-.hero>*:not(.bg){position:relative;z-index:2}
-.hero h1{font-size:clamp(34px,5.6vw,70px);line-height:1.06;letter-spacing:-.02em;font-weight:600;max-width:14em;margin:0;text-shadow:0 2px 28px rgba(0,0,0,.45)}
-.hero .sub{font-size:clamp(17px,2vw,21px);max-width:32em;margin:18px auto 0;color:#e6ecf3}
-.hero .who{font-size:15px;color:#cfd8e3;margin:22px 0 0}
-.badge{display:inline-block;max-width:100%;margin-top:22px;padding:8px 14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:13px;letter-spacing:.02em;background:rgba(11,17,28,.55);color:#fff}
-.hero .links{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;margin-top:24px}
-.hero .links a{color:#fff;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.6);padding:8px 0 2px}
-.hero .links a:hover{border-color:#fff}
-.hero .ill{position:absolute;bottom:14px;right:18px;font-size:12px;color:#c3ccd8;margin:0;max-width:calc(100% - 36px);text-align:right}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-.sec{padding:104px 0 0}
-.kick{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#55636e;margin:0 0 14px}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 0 18px;max-width:18em}
-p{margin:0 0 14px;max-width:34em}.dim{color:#55636e;font-size:15px}
-.shot{border-radius:14px;box-shadow:0 1px 2px rgba(8,22,31,.06),0 22px 48px -22px rgba(8,22,31,.34);width:100%;height:auto;background:#fff}
-.cap{font-size:14.5px;font-style:italic;color:#55636e;margin:14px 0 0;max-width:46em}
-.split{display:flex;gap:48px;flex-wrap:wrap;align-items:flex-start}.split>*{flex:1 1 360px;min-width:0}
-.finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;margin-top:40px}
-.finds b{display:block;font-size:44px;line-height:1;letter-spacing:-.03em;font-weight:600;margin-bottom:10px}
-.finds p{font-size:16.5px;margin:0}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;margin-top:36px}
-.figs figure{margin:0}
-/* timeline */
-.tl{list-style:none;margin:40px 0 0;padding:0 0 0 30px;border-left:2px dotted #9fb3bd;margin-left:8px}
-.tl li{position:relative;padding:0 0 30px}.tl li:last-child{padding-bottom:4px}
-.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #13212c}
-.tl li.now::before{background:#0b6e7f;border-color:#0b6e7f}
-.tl time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13.5px;color:#55636e;letter-spacing:.02em}
-.tl p{margin:2px 0 0;font-size:16.5px;max-width:40em}
-.status{margin-top:34px;padding:20px 24px;border-radius:14px;background:#eef4f6;border-left:4px solid #0b6e7f}
-.status p{margin:0;font-size:16.5px;max-width:none}
-/* taxonomy cards */
-.band{background:#eef4f6;margin-top:104px;padding:88px 0}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));gap:18px;margin-top:34px}
-.card{background:#fff;border:1px solid #dbe5ea;border-radius:16px;padding:22px 20px 18px;display:flex;flex-direction:column}
-.card svg{width:44px;height:44px;flex:0 0 auto}
-.card h3{font-size:18px;line-height:1.25;margin:14px 0 4px;font-weight:600}
-.cnt{font-size:13px;color:#36454f;margin:0 0 10px}
-.roles{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
-.role{font-size:11.5px;letter-spacing:.02em;padding:3px 8px;border-radius:999px;border:1px solid}
-.r-ex{color:#9a3d06;border-color:#f3b48c;background:#fff5ee}
-.r-sc{color:#0a5a66;border-color:#9cc3f0;background:#f0f6fe}
-.r-ct{color:#36454f;border-color:#cfd6df;background:#f7f8fa}
-.card details{margin-top:auto;font-size:14px;color:#36454f}
-.card summary{cursor:pointer;color:#0b6e7f;padding:6px 0;font-size:14px}
-.card ul{margin:4px 0 0;padding-left:1.1em}.card li{margin-bottom:3px}
-.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:15px;color:#36454f;align-items:center}
-.legend span.role{font-size:12px}
-/* case cards */
-.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
-.case{border:1px solid #dbe5ea;border-radius:16px;padding:22px 22px 20px;background:#fff;border-top:4px solid #0b6e7f}
-.case.ana{border-top-color:#c9822a}
-.case h3{font-size:19px;margin:0 0 2px;font-weight:600;line-height:1.25}
-.case .where{font-size:13.5px;color:#55636e;margin:0 0 12px;font-family:'IBM Plex Mono',ui-monospace,monospace}
-.case p{font-size:15.5px;margin:0 0 10px}
-.case .lesson{font-size:15.5px;margin:12px 0 0;padding-top:12px;border-top:1px dotted #9fb3bd}
-.case .lesson b{font-weight:600}
-h3.grp{font-size:22px;margin:56px 0 0;font-weight:600}
-/* map */
-.mapframe{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid #dbe5ea;height:min(620px,76vh);min-height:440px;background:#e9edf2}
-.mapframe iframe{width:100%;height:100%;border:0;display:block}
-.full{display:inline-block;padding:10px 0;color:#0b6e7f;text-decoration:none;font-weight:500;white-space:nowrap}
-/* step path */
-.path{position:relative;margin-top:56px;padding-left:64px;border-left:2px dotted #9fb3bd;margin-left:18px}
-.step{position:relative;padding:0 0 64px}.step:last-child{padding-bottom:8px}
-.dot{position:absolute;left:-84px;top:-2px;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #13212c;display:flex;align-items:center;justify-content:center;font-size:14px}
-.step h3{font-size:24px;letter-spacing:-.01em;font-weight:600;margin:0 0 8px;line-height:1.25}
-.step p{max-width:38em}
-.pass{display:inline-block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:14px;background:#e3f2f1;color:#0a5a66;padding:4px 10px;border-radius:8px}
-/* next */
-.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin-top:44px;border-top:2px dotted #9fb3bd}
-.next div{position:relative;padding:34px 26px 0 0}.next span{position:absolute;top:-20px;left:0;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #13212c;display:flex;align-items:center;justify-content:center;font-size:14px}
-.next b{display:block;font-size:19px;margin-bottom:6px}.next p{font-size:16px;color:#36454f;margin:0}
-.venues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:40px}
-.venue{border:1px solid #dbe5ea;border-radius:16px;padding:22px}
-.venue h3{font-size:19px;margin:0 0 6px}.venue p{font-size:15.5px;margin:0}
-.dark{background:#08161f;color:#e8edf3;margin-top:104px;padding:88px 0}
-.dark h2{color:#fff}.dark .kick{color:#aab6c5}.dark a{color:#7fe0c4}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px}
-.cols h3{font-size:20px;margin:0 0 10px;font-weight:600}.cols p{font-size:16.5px;color:#d3dbe5}
-footer{padding:64px 0 80px;font-size:14.5px;color:#55636e}footer p{max-width:62em}
-footer p:first-child a{display:inline-block;padding:9px 0}
+h1,h2,h3{font-family:var(--sans);font-stretch:87%;font-weight:600;letter-spacing:-.005em;line-height:1.12;color:var(--ink)}
+h2{font-size:clamp(29px,3.3vw,40px);margin:0 0 22px;max-width:20em}
+h3{font-size:21px;margin:0 0 8px}
+p{margin:0 0 16px;max-width:36em}
+.num{font-family:var(--sans);font-variant-numeric:tabular-nums;font-stretch:87%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.col{max-width:720px}
+section.s{padding:112px 0 0}
+figure{margin:0}
+figcaption,.cap{font-style:italic;font-size:16px;line-height:1.5;color:var(--grey);margin-top:12px;max-width:44em}
+figcaption b,.cap b{font-family:var(--sans);font-style:normal;font-weight:600;font-stretch:87%;color:var(--ink);margin-right:.35em}
+.plate{border-radius:2px}
+
+/* hero with chart title block */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;background:#16303f;overflow:hidden}
 @supports (min-height:100svh){.hero{min-height:100svh}}
-@media (max-width:640px){
- body{font-size:17px}
- .sec{padding-top:80px}.band,.dark{margin-top:80px;padding:68px 0}
- .wrap{padding:0 20px}
- .path{padding-left:40px;margin-left:18px}.dot{left:-60px}
- .next{border-top:0;border-left:2px dotted #9fb3bd;margin-left:18px;gap:0}.next div{padding:0 0 30px 40px}.next span{top:-6px;left:-20px}
- .mapframe{min-height:480px;height:70svh}
- .finds b{font-size:38px}
- .hero>img.bg{object-position:80% 50%}
- .hero .ill{position:static;margin-top:28px;text-align:center}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cartouche{position:relative;margin:0 0 6vh 5vw;max-width:560px;background:rgba(245,248,248,.95);padding:6px}
+.cartouche .in{border:1px solid var(--ink);outline:3px double var(--ink);outline-offset:-9px;padding:26px 28px 22px}
+.cartouche h1{font-size:clamp(34px,4.6vw,54px);margin:0 0 12px}
+.cartouche p{font-size:17px;margin:0 0 14px}
+.cartouche dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0 0 16px;font-family:var(--sans);font-stretch:87%;font-size:15px;line-height:1.4}
+.cartouche dt{color:var(--grey)}.cartouche dd{margin:0}
+.cartouche .links a{display:inline-block;margin:0 22px 0 0;padding:6px 0;font-family:var(--sans);font-stretch:87%;font-weight:600;font-size:15.5px}
+.hero .credit{position:absolute;right:18px;bottom:12px;margin:0;font-style:italic;font-size:14px;color:#e8f0f2;text-shadow:0 1px 6px rgba(0,0,0,.7);text-align:right;max-width:40ch}
+
+/* intro + bio */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:start}
+.bio img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+.bio figcaption{font-size:15px}
+.fig1{max-width:440px;margin-top:64px}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;margin-top:36px}
+.figs img{background:#fff;border:1px solid var(--rule)}
+
+/* full-bleed scenes: image first, caption below like a chart inset */
+.scene{margin-top:112px}
+.scene .img{height:min(74vh,700px);background-size:cover;background-position:center;background-color:#16303f}
+.scene .img.portrait{background-position:center 66%}
+.scene .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:14px}
+.scene p{margin:0;font-size:22px;font-family:var(--sans);font-stretch:87%;font-weight:500;line-height:1.3;max-width:28em}
+.scene .where{font-style:italic;font-size:16px;color:var(--grey);text-align:right;max-width:30em}
+
+/* timeline as a two-column record */
+.record{margin:32px 0 0;padding:0;list-style:none;max-width:860px}
+.record li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:14px 0;border-top:1px solid var(--rule)}
+.record li:last-child{border-bottom:1px solid var(--rule)}
+.record time{font-family:var(--sans);font-stretch:87%;font-variant-numeric:tabular-nums;color:var(--grey);font-size:16px;padding-top:2px}
+.record p{margin:0;font-size:17.5px}
+.record li.now time{color:var(--deep);font-weight:600}
+.asof{margin-top:28px;max-width:44em;font-size:18px}
+
+/* taxonomy as a chart legend table */
+.legend-key{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 0;font-family:var(--sans);font-stretch:87%;font-size:15.5px;color:var(--grey)}
+.tal{display:inline-flex;gap:3px;vertical-align:middle}.tal i{width:9px;height:9px;display:inline-block}
+.t-ex i{background:var(--magenta)}.t-sc i{background:var(--mark)}.t-ct i{border:1.5px solid var(--grey)}
+table.tax{width:100%;border-collapse:collapse;margin-top:26px;font-size:17px}
+.tax th{font-family:var(--sans);font-stretch:87%;font-weight:600;font-size:15px;text-align:left;color:var(--grey);padding:0 12px 10px 0;border-bottom:1.5px solid var(--ink)}
+.tax td{padding:13px 12px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.tax td.g{font-family:var(--sans);font-stretch:87%;font-weight:600;font-size:17.5px;width:30%}
+.tax td.n{font-family:var(--sans);font-variant-numeric:tabular-nums;width:6%;color:var(--grey)}
+.tax td.r{width:24%}
+.tax details summary{cursor:pointer;color:var(--deep);font-size:16px;list-style:none}
+.tax details summary::-webkit-details-marker{display:none}
+.tax details summary::before{content:"+ ";font-family:var(--sans)}.tax details[open] summary::before{content:"\2013 "}
+.tax details ul{margin:6px 0 0;padding-left:1.1em;font-size:16px}
+.tax details li{margin:2px 0}
+
+/* the latitude ledger (the page's one bold element) */
+.ledger{margin-top:34px}
+.scale,.row{display:grid;grid-template-columns:80px minmax(0,.95fr) minmax(0,1.25fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.scale{font-family:var(--sans);font-stretch:87%;font-size:13.5px;color:var(--grey);padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
+.bar{position:relative;height:22px}
+.bar .band{position:absolute;top:0;bottom:0;background:var(--shallow)}
+.bar .eq{position:absolute;top:0;bottom:0;width:1px;background:var(--grey)}
+.bar .dot{position:absolute;top:5px;width:12px;height:12px;border-radius:50%;margin-left:-6px;border:2px solid var(--paper)}
+.scale .bar span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
+.row{padding:16px 0;border-bottom:1px solid var(--rule)}
+.row .lat{white-space:nowrap;font-family:var(--sans);font-stretch:87%;font-variant-numeric:tabular-nums;font-size:19px;font-weight:600;padding-top:1px}
+.row.ca .lat{color:var(--deep)}.row.an .lat{color:var(--ochre)}
+.row.ca .dot{background:var(--mark)}.row.an .dot{background:var(--ochre)}
+.row h3{margin:0;font-size:19.5px}
+.row .place{font-style:italic;color:var(--grey);font-size:16px;margin:0 0 6px}
+.row .bar{margin-top:4px;height:26px}
+.row .bar::after{content:"";position:absolute;left:0;right:0;top:12px;height:1px;background:var(--rule)}
+.row .bar .dot{top:6px;width:14px;height:14px;margin-left:-7px;z-index:1}
+.row .take{font-size:17.5px;margin:0}
+.row details{margin-top:6px;font-size:16px}
+.row summary{cursor:pointer;color:var(--deep);list-style:none}.row summary::-webkit-details-marker{display:none}
+.row summary::before{content:"+ ";font-family:var(--sans)}.row details[open] summary::before{content:"\2013 "}
+.row details p{font-size:16px;margin:8px 0 0}
+.ledger-note{font-style:italic;color:var(--grey);font-size:16px;margin-top:14px;max-width:52em}
+.pair{display:grid;grid-template-columns:.64fr 1fr;gap:28px;margin-top:64px;align-items:start}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.trio img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.trio figcaption{font-size:15px}
+
+/* map */
+.mapframe{margin-top:24px;height:min(640px,76vh);min-height:440px;border:1px solid var(--ink);background:#e4ecef}
+.mapframe iframe{width:100%;height:100%;border:0;display:block}
+.mapnote{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+/* method: a real sequence */
+ol.steps{list-style:none;counter-reset:s;margin:34px 0 0;padding:0;max-width:760px}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 30px 64px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-6px;font-family:var(--sans);font-stretch:75%;font-weight:600;font-size:40px;line-height:1;color:var(--deep)}
+ol.steps h3{margin-bottom:6px}
+ol.steps p{font-size:17.5px;margin:0 0 8px}
+.mark{font-family:var(--sans);font-stretch:87%;font-weight:600;color:var(--magenta)}
+
+.venues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px;margin-top:40px}
+.venues p{font-size:17px}
+
+.closing{margin-top:112px;padding:56px 0 0;border-top:1.5px solid var(--ink)}
+.closing .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:36px}
+.closing p{font-size:17px}
+footer{padding:48px 0 80px;font-size:15.5px;color:var(--grey)}
+footer p{max-width:62em}
+
+@media (max-width:860px){
+ body{font-size:18px}.wrap{padding:0 20px}section.s{padding-top:84px}.scene{margin-top:84px}
+ .intro{grid-template-columns:1fr;gap:28px}.bio{max-width:240px}
+ .cartouche{margin:0 12px 12px;max-width:none}.cartouche .in{padding:20px 18px 16px}
+ .hero .credit{position:static;margin:0 14px 10px;text-align:left}.hero{flex-direction:column;justify-content:flex-end}
+ .record li{grid-template-columns:1fr;gap:2px}
+ .scale{grid-template-columns:72px minmax(0,1fr)}.scale>span:nth-child(2),.scale>span:last-child{display:none}
+ .row{grid-template-columns:72px minmax(0,1fr);gap:4px 12px}.row .lat{font-size:16.5px}.row>.bar,.row>div:last-child{grid-column:2}
+ .pair,.trio{grid-template-columns:1fr}
+ .tax td.r{display:none}.tax th.r{display:none}
+ ol.steps>li{padding-left:48px}ol.steps>li::before{font-size:32px}
+ .scene .img{height:58svh}.scene .where{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
-
-/* --- photographic layout (as on the sister page), cold tone --- */
-.hero{background:#08161f}
-.hero::before{background:linear-gradient(180deg,rgba(6,20,30,.55),rgba(6,20,30,.28) 45%,rgba(6,20,30,.66))}
-.hero h1{max-width:13em}
-.hero .sub{color:#dcebf0}.hero .who{color:#c4d6de}
-.badge{background:rgba(6,20,30,.55);border-color:rgba(200,235,240,.55)}
-.hero .ill{color:#bcd0d8}
-.bio{display:flex;gap:44px;flex-wrap:wrap;align-items:center}
-.bio>img{width:220px;height:220px;border-radius:50%;object-fit:cover;box-shadow:0 22px 48px -22px rgba(8,22,31,.45)}
-.bio>div{flex:1 1 420px}
-.photo{margin:56px 0 0}.photo img{width:100%;height:auto}
-.photo.tall{max-width:560px}
-.duo{display:grid;grid-template-columns:.64fr 1fr;gap:22px;margin-top:40px;align-items:start}
-@media (max-width:640px){.duo{grid-template-columns:1fr}}
-.duo figure{margin:0}
-.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
-.trio figure{margin:0}.trio img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;box-shadow:0 18px 40px -24px rgba(8,22,31,.4)}
-.trio figcaption{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px;color:#55636e;margin-top:8px}
-.scene{position:relative;margin-top:104px;min-height:min(80vh,760px);background-size:cover;background-position:center;display:flex;align-items:flex-end;color:#fff;background-color:#08161f}
-.scene::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,30,0) 30%,rgba(6,20,30,.78) 100%)}
-.scene .wrap{position:relative;width:100%;padding-bottom:52px}
-.scene .big{font-size:clamp(24px,3.2vw,38px);font-weight:600;line-height:1.18;letter-spacing:-.015em;max-width:19em;margin:0 0 10px;text-shadow:0 2px 22px rgba(0,0,0,.45)}
-.scene small{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.02em;opacity:.9}
-@media (min-width:900px) and (hover:hover){.scene{background-attachment:fixed}}
-.scene.portrait{background-attachment:scroll!important;background-position:center 64%}
-.dark.sat{position:relative;background-size:cover;background-position:center}
-.dark.sat::before{content:"";position:absolute;inset:0;background:rgba(6,18,26,.84)}
-.dark.sat .wrap{position:relative}
-@media (max-width:640px){.scene{min-height:62svh;margin-top:80px}.scene .wrap{padding-bottom:36px}.bio>img{width:170px;height:170px}.photo{margin-top:40px}}
 </style>
 </head>
 <body>
 <main>
 
-<header class="hero" role="banner">
-<img class="bg" src="img/hero_churchill_hudson_bay_ice.jpg" alt="Satellite view of the coast near Churchill, Manitoba, with sea ice on Hudson Bay">
+<header class="hero">
+<img src="img/hero_churchill_hudson_bay_ice.jpg" alt="Satellite view of the coast near Churchill, Manitoba: brown tundra and lakes below, broken white sea ice on Hudson Bay above">
+<div class="cartouche"><div class="in">
 <h1>Where could Canada launch rockets?</h1>
-<p class="sub">An open, traceable tool to show which parts of Canada suit which kinds of launch, and why.</p>
-<p class="who">Aboud Beroual &middot; Aerospace engineering, Concordia University, Montr&eacute;al</p>
-<p class="badge">Phase 1: literature and data. No siting results yet.</p>
+<p>An open, traceable tool to show which parts of Canada suit which kinds of launch, and why. A student study by Aboud Beroual, aerospace engineering, Concordia University, Montr&eacute;al.</p>
+<dl>
+<dt>Status</dt><dd>Phase 1, literature and data. No siting results yet.</dd>
+<dt>Planned grid</dt><dd>1 km cells, Canada Atlas Lambert (EPSG:3979)</dd>
+<dt>Checked as of</dt><dd>29 November 2026</dd>
+</dl>
 <p class="links"><a href="https://github.com/abboudberoual/canadian-spaceport-siting">Code and notes on GitHub</a><a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Sister study: solar land near airports</a></p>
-<p class="ill">Churchill, Manitoba, and Hudson Bay ice in June &middot; Copernicus Sentinel-2 composite, 2024&ndash;25, via Google Earth Engine</p>
+</div></div>
+<p class="credit">Churchill and the Hudson Bay ice in June, centred near 58.76&deg; N, 93.82&deg; W. Sentinel-2 composite, 2024&ndash;25.</p>
 </header>
 
-<section class="sec" id="start"><div class="wrap bio">
-<img src="img/aboud.jpg" alt="Portrait of Aboud Beroual" width="440" height="440">
-<div><p class="kick">Where this started</p>
-<h2>From clean hydrogen flight to where rockets could fly from</h2>
-<p>I'm Aboud, an aerospace engineering student at Concordia. My first open project asked where solar farms could power clean hydrogen for airports, and taught me to build siting tools that anyone can check.</p>
-<p>This one asks a harder siting question: where in Canada could rockets launch, for which orbits, and why. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">See the solar study &rarr;</a></p>
-</div></div></section>
-<section class="sec" id="question"><div class="wrap">
-<p class="kick">The question</p>
+<section class="s" id="question"><div class="wrap intro">
+<div>
 <h2>Which parts of Canada suit which kinds of launch, and why?</h2>
-<div class="split">
-<div>
 <p>Canada has satellites, customers and allies who want launches, but it has had no orbital launch site in operation. Different orbits need different places: a polar or sun-synchronous orbit, a mid-inclination low orbit, a transfer to geostationary orbit, a suborbital flight and an engine test each favour different spots.</p>
+<p>This project builds a tool that answers the question in a way anyone can check. Every factor comes from the published literature, every dataset is open, and every weight can be changed to see what happens. So far that means 308 references, each with a DOI or web link (link checks are ongoing), 69 siting factors in 10 groups, and 22 case-study files on launch sites in Canada and abroad.</p>
+<p>It grew out of my first open project, which asked where solar farms could power clean hydrogen for airports and taught me to build siting tools that others can check. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Read the solar study</a>.</p>
 </div>
-<div>
-<p>This project builds a tool that answers the question in a way anyone can check. Every factor comes from the published literature, every dataset is open, and every weight can be changed to see what happens.</p>
+<figure class="bio"><img class="plate" src="img/aboud.jpg" width="440" height="440" alt="Portrait of Aboud Beroual"><figcaption>Aboud Beroual, aerospace engineering student at Concordia.</figcaption></figure>
 </div>
-</div>
-<div class="finds">
-<div><b>308</b><p>references collected so far, each with a DOI or web link (link checks are ongoing).</p></div>
-<div><b>69</b><p>siting factors in the taxonomy, sorted into 10 groups.</p></div>
-<div><b>22</b><p>case-study files on launch sites in Canada and abroad.</p></div>
-</div>
+<div class="wrap"><figure class="fig1"><img class="plate" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left">
+<figcaption><b>Fig. 1</b>A rocket launch at the Churchill Research Range, Manitoba, in 1968. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure></div>
+</section>
 
-<figure class="photo tall"><img class="shot" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left">
-<figcaption class="cap">1968: a rocket launch at the Churchill Research Range, Manitoba. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure>
-</div></section>
-
-<section class="sec" id="latitude"><div class="wrap">
-<p class="kick">Why latitude matters</p>
-<h2>The further north, the less help from Earth's spin</h2>
+<section class="s" id="latitude"><div class="wrap">
+<h2>The further north, the less help from Earth&rsquo;s spin</h2>
+<div class="col">
 <p>Earth turns eastward, so a rocket launched toward the east starts with free speed. That speed shrinks as you move away from the equator. Latitude also sets the lowest orbit tilt (inclination) a rocket can reach by flying straight up to orbit.</p>
+</div>
 <div class="figs">
-<figure><img class="shot" src="fig/figO1_rotation_boost.png" width="1169" height="707" loading="lazy" alt="Line chart of the eastward speed from Earth's rotation against latitude, falling from 465 metres per second at the equator to 329 at 45 degrees, 233 at 60 degrees and zero at the pole, with the Canadian mainland band from about 42 to 72 degrees north shaded">
-<figcaption class="cap">Free eastward speed from Earth's rotation: about 465&nbsp;m/s at the equator, 329&nbsp;m/s at 45&deg; and 233&nbsp;m/s at 60&deg; (spherical approximation). The Canadian mainland spans about 42&ndash;72&deg;N.</figcaption></figure>
-<figure><img class="shot" src="fig/figO2_azimuth_inclination.png" width="1261" height="769" loading="lazy" alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north; each curve reaches its lowest value, equal to the latitude, when launching due east, and the sun-synchronous band near 96 to 99 degrees is shaded">
-<figcaption class="cap">Inclination from launch direction: cos&nbsp;<i>i</i> = cos&nbsp;<i>&phi;</i> &middot; sin&nbsp;<i>Az</i>. Launching due east gives the lowest inclination, equal to the latitude (direct ascent). Sun-synchronous orbits sit at about 96&ndash;99&deg;, computed from the J2 formula for Earth's equatorial bulge.</figcaption></figure>
+<figure><img src="fig/figO1_rotation_boost.png" width="1169" height="707" loading="lazy" alt="Line chart of the eastward speed from Earth's rotation against latitude, falling from 465 metres per second at the equator to 329 at 45 degrees, 233 at 60 degrees and zero at the pole, with the Canadian mainland band from about 42 to 72 degrees north shaded">
+<figcaption><b>Fig. 2</b>Free eastward speed from Earth&rsquo;s rotation: about 465&nbsp;m/s at the equator, 329&nbsp;m/s at 45&deg; and 233&nbsp;m/s at 60&deg; (spherical approximation). The Canadian mainland spans about 42&ndash;72&deg;&nbsp;N.</figcaption></figure>
+<figure><img src="fig/figO2_azimuth_inclination.png" width="1261" height="769" loading="lazy" alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north; each curve reaches its lowest value, equal to the latitude, when launching due east, and the sun-synchronous band near 96 to 99 degrees is shaded">
+<figcaption><b>Fig. 3</b>Inclination from launch direction, cos&nbsp;<i>i</i> = cos&nbsp;<i>&phi;</i>&nbsp;sin&nbsp;<i>Az</i>. Launching due east gives the lowest inclination, equal to the latitude (direct ascent). Sun-synchronous orbits sit at about 96&ndash;99&deg;, computed from the J2 formula for Earth&rsquo;s equatorial bulge.</figcaption></figure>
 </div>
 </div></section>
 
-<section class="scene " style="background-image:url(img/wide_canso_nova_scotia_winter.jpg)" role="img" aria-label="Canso, Nova Scotia, late winter &middot; Copernicus Sentinel-2 composite via Google Earth Engine"><div class="wrap"><p class="big">Today, Canada&rsquo;s launch proposals sit on the Atlantic coast.</p><small>Canso, Nova Scotia, late winter &middot; Copernicus Sentinel-2 composite via Google Earth Engine</small></div></section>
-<section class="sec" id="today"><div class="wrap">
-<p class="kick">Where Canada stands today</p>
+<div class="scene" role="img" aria-label="Satellite view of the coast near Canso, Nova Scotia, in late winter">
+<div class="img" style="background-image:url(img/wide_canso_nova_scotia_winter.jpg)"></div>
+<div class="wrap"><p>Today, Canada&rsquo;s launch proposals sit on the Atlantic coast.</p><span class="where">Canso, Nova Scotia, in late winter. Sentinel-2 composite.</span></div>
+</div>
+
+<section class="s" id="today"><div class="wrap">
 <h2>No launch law yet, but things are moving</h2>
-<p>A short timeline of rules, money and sites, as of 29 November 2026.</p>
-<ol class="tl">
+<p>The record of rules, money and sites, as of 29 November 2026.</p>
+<ol class="record">
 <li><time datetime="2023-01-20">20 January 2023</time><p>Transport Canada announces an interim approach: launches are authorised case by case under existing law, an approach expected to last about three years. Its draft application requirements name the Aeronautics Act as the basis.</p></li>
 <li><time datetime="2024-08-02">2 August 2024</time><p>Canada and the United States conclude negotiations on a Technology Safeguards Agreement. As of 5 October 2026 it was not signed and not in force.</p></li>
-<li><time datetime="2025-04-30">30 April 2025</time><p>Transport Canada's draft application requirements (version 0.4) use the same risk limits as the US rule 14&nbsp;CFR &sect;450.101. For the public, per launch: a collective risk of at most 1&times;10<sup>&minus;4</sup> expected casualties, and an individual risk of at most 1&times;10<sup>&minus;6</sup>.</p></li>
+<li><time datetime="2025-04-30">30 April 2025</time><p>Transport Canada&rsquo;s draft application requirements (version 0.4) use the same risk limits as the US rule 14&nbsp;CFR &sect;450.101. For the public, per launch: a collective risk of at most 1&times;10<sup>&minus;4</sup> expected casualties, and an individual risk of at most 1&times;10<sup>&minus;6</sup>.</p></li>
 <li><time>Budget 2025</time><p>National Defence receives $182.6M over three years for space launch.</p></li>
 <li><time datetime="2026-02-17">17 February 2026</time><p>The Defence Industrial Strategy lists space launch under &ldquo;Space&rdquo;, one of its key sovereign capabilities.</p></li>
-<li><time datetime="2026-02-25">25 February &ndash; 13 April 2026</time><p>Transport Canada consults the public on commercial space launch.</p></li>
+<li><time datetime="2026-02-25">25 Feb &ndash; 13 Apr 2026</time><p>Transport Canada consults the public on commercial space launch.</p></li>
 <li><time datetime="2026-03-16">16 March 2026</time><p>The federal government announces a 10-year, $200M agreement for National Defence to lease a dedicated launch pad at Spaceport Nova Scotia, near Canso, with initial operational capability required by the end of 2026 and 90% Canadian spend.</p></li>
 <li><time datetime="2026-04-21">21 April 2026</time><p>Bill C-28, a launch law, gets its first reading in Parliament.</p></li>
 <li><time datetime="2026-07-07">7 July 2026</time><p>Isar Aerospace signs a 10-year facilities-usage agreement at Spaceport Nova Scotia.</p></li>
 <li><time datetime="2026-10-21">21 October 2026</time><p>National Defence announces a 10-year, $20M agreement with NordSpace.</p></li>
 <li class="now"><time datetime="2026-11-26">26 November 2026</time><p>Bill C-28 passes second reading, 196 to 130, and goes to the transport committee.</p></li>
 </ol>
-<div class="status"><p><b>As of 29 November 2026:</b> no launch law is in force. Spaceports are not on the list of projects that need a federal impact assessment under the Physical Activities Regulations.</p></div>
+<p class="asof"><strong>As of 29 November 2026</strong>, no launch law is in force. Spaceports are not on the list of projects that need a federal impact assessment under the Physical Activities Regulations.</p>
 </div></section>
 
-<section class="scene portrait" style="background-image:url(img/photo_poker_flat_aurora_launch_2023.jpg)" role="img" aria-label="A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023 &middot; NASA/Lee Wingfield"><div class="wrap"><p class="big">Northern ranges still launch research rockets, sometimes into the aurora.</p><small>A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023 &middot; NASA/Lee Wingfield</small></div></section>
-<section class="band" id="factors"><div class="wrap">
-<p class="kick">The factor taxonomy</p>
+<div class="scene" role="img" aria-label="Night photograph of a sounding rocket streaking up into green aurora over snowy ground">
+<div class="img portrait" style="background-image:url(img/photo_poker_flat_aurora_launch_2023.jpg)"></div>
+<div class="wrap"><p>Northern ranges still launch research rockets, sometimes into the aurora.</p><span class="where">A NASA sounding rocket leaves Poker Flat Research Range, Alaska, on 8 November 2023. Photo: NASA/Lee Wingfield.</span></div>
+</div>
+
+<section class="s" id="factors"><div class="wrap">
 <h2>69 things that make a place good or bad for a spaceport</h2>
-<p>We read the literature and case studies and listed every factor they raise. Each one gets a role in the tool:</p>
-<div class="legend"><span><span class="role r-ex">mask</span> rules a place out</span><span><span class="role r-sc">scored</span> better or worse, weighted</span><span><span class="role r-ct">context</span> reported beside the results</span></div>
-<div class="cards">
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="24" r="7" stroke="#0b6e7f"/><ellipse cx="24" cy="24" rx="20" ry="9" transform="rotate(-25 24 24)" stroke="#13212c"/><circle cx="41" cy="16" r="3" fill="#c9822a" stroke="none"/></svg>
-<h3>Orbital mechanics and mission fit</h3><p class="cnt">7 factors</p>
-<div class="roles"><span class="role r-ex">2 mask</span><span class="role r-sc">5 scored</span><span class="role r-ct">2 context</span></div>
-<details><summary>Show factors</summary><ul><li>Latitude and minimum direct inclination</li><li>Earth-rotation velocity gain</li><li>GEO plane-change penalty</li><li>Retrograde (sun-synchronous) rotation penalty</li><li>Launch-direction fan over water or empty land</li><li>Launch-window geometry</li><li>Mission-demand mix</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z" stroke="#13212c"/><path d="m17 24 5 5 9-10" stroke="#1fa37a"/></svg>
-<h3>Safety</h3><p class="cnt">10 factors</p>
-<div class="roles"><span class="role r-ex">2 mask</span><span class="role r-sc">4 scored</span><span class="role r-ct">5 context</span></div>
-<details><summary>Show factors</summary><ul><li>People under the flight path</li><li>Pad hazard area and setback from homes</li><li>Stage and fairing drop zones</li><li>Toxic propellant dispersion</li><li>Airspace conflicts</li><li>Shipping and navigation warnings</li><li>Flying over other countries</li><li>Critical assets and neighbouring operations</li><li>Re-entry and disposal areas</li><li>Annual (cumulative) risk</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 40 18 16l8 12 6-8 12 20z" stroke="#13212c"/><path d="m14 23 4-7 4 6" stroke="#0b6e7f"/><path d="M4 44h40" stroke="#1fa37a"/></svg>
-<h3>Geography and terrain</h3><p class="cnt">6 factors</p>
-<div class="roles"><span class="role r-ex">3 mask</span><span class="role r-sc">3 scored</span><span class="role r-ct">1 context</span></div>
-<details><summary>Show factors</summary><ul><li>Land area for one launch complex</li><li>Terrain slope</li><li>Seismic hazard</li><li>Permafrost and ground ice</li><li>Water bodies</li><li>Coastal flooding, storm surge, salt air</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1-1 13z" stroke="#13212c"/><path d="m25 28-4 8h6l-4 8" stroke="#c9822a"/></svg>
-<h3>Weather and climate</h3><p class="cnt">10 factors</p>
-<div class="roles"><span class="role r-sc">6 scored</span><span class="role r-ct">4 context</span></div>
-<details><summary>Show factors</summary><ul><li>Surface wind</li><li>Upper-level winds and shear</li><li>Lightning</li><li>Cloud rules for lightning risk</li><li>Ceiling, visibility, fog</li><li>Precipitation</li><li>Cold and heat extremes</li><li>Sea state and recovery weather</li><li>Climate-change trends</li><li>Solar and auroral activity</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38h36" stroke="#13212c"/><path d="M10 38V22h12v16M26 38V12h10v26" stroke="#13212c"/><path d="M31 12V5M28 7h6" stroke="#0b6e7f"/><path d="M14 27h4M14 32h4M30 18h2M30 24h2M30 30h2" stroke="#1fa37a"/></svg>
-<h3>Infrastructure and access</h3><p class="cnt">8 factors</p>
-<div class="roles"><span class="role r-sc">5 scored</span><span class="role r-ct">3 context</span></div>
-<details><summary>Show factors</summary><ul><li>Port access for large stages, including sea-ice season</li><li>Road and rail access</li><li>Airport with scheduled flights</li><li>Electric power grid</li><li>Water for sound suppression</li><li>Propellant and industrial-gas supply</li><li>Workforce and housing</li><li>Existing ranges and government land</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38C8 22 20 8 40 8c0 20-12 32-28 30z" stroke="#1fa37a"/><path d="M10 38 28 20" stroke="#13212c"/></svg>
-<h3>Environment</h3><p class="cnt">8 factors</p>
-<div class="roles"><span class="role r-ex">1 mask</span><span class="role r-sc">3 scored</span><span class="role r-ct">4 context</span></div>
-<details><summary>Show factors</summary><ul><li>Protected areas under the pad</li><li>Protected land under hazard areas and corridors</li><li>Species-at-risk critical habitat</li><li>Wetlands</li><li>Marine ecosystems and fisheries</li><li>Noise and sonic booms</li><li>Groundwater and drinking water</li><li>Cumulative effects</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="14" r="5" stroke="#13212c"/><path d="M15 34a9 9 0 0 1 18 0" stroke="#13212c"/><circle cx="10" cy="20" r="4" stroke="#0b6e7f"/><path d="M3 36a7 7 0 0 1 12-5" stroke="#0b6e7f"/><circle cx="38" cy="20" r="4" stroke="#c9822a"/><path d="M45 36a7 7 0 0 0-12-5" stroke="#c9822a"/><path d="M6 42h36" stroke="#1fa37a"/></svg>
-<h3>Indigenous rights and communities</h3><p class="cnt">4 factors</p>
-<div class="roles"><span class="role r-ex">1 mask</span><span class="role r-ct">3 context</span></div>
-<details><summary>Show factors</summary><ul><li>Indigenous lands (reserves, settlement lands)</li><li>Treaty areas and expected consultation</li><li>Community displacement</li><li>Social licence and community benefit</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5h17l8 8v30H12z" stroke="#13212c"/><path d="M29 5v8h8" stroke="#13212c"/><path d="M18 21h13M18 27h13M18 33h8" stroke="#0b6e7f"/></svg>
-<h3>Regulation and legal</h3><p class="cnt">6 factors</p>
-<div class="roles"><span class="role r-ct">6 context</span></div>
-<details><summary>Show factors</summary><ul><li>Impact-assessment pathway</li><li>Launch authorization regime</li><li>Site approvals already held</li><li>Federal zoning around certified sites</li><li>Technology safeguards and export controls</li><li>Land tenure</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="18" cy="14" rx="11" ry="4" stroke="#13212c"/><path d="M7 14v8c0 2 5 4 11 4s11-2 11-4v-8M7 22v8c0 2 5 4 11 4" stroke="#13212c"/><path d="M32 42V30M38 42V22M44 42V26" stroke="#c9822a"/></svg>
-<h3>Cost and economics</h3><p class="cnt">4 factors</p>
-<div class="roles"><span class="role r-ct">4 context</span></div>
-<details><summary>Show factors</summary><ul><li>Building and running costs</li><li>Anchor tenants and demand</li><li>Insurance and third-party liability</li><li>Regional economic benefit</li></ul></details>
-</article>
-
-<article class="card">
-<svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="6" stroke="#0b6e7f"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M10 38l4-4M34 14l4-4" stroke="#13212c"/><circle cx="24" cy="24" r="13" stroke="#13212c"/></svg>
-<h3>Operations</h3><p class="cnt">6 factors</p>
-<div class="roles"><span class="role r-sc">1 scored</span><span class="role r-ct">5 context</span></div>
-<details><summary>Show factors</summary><ul><li>Launch-rate capacity and licence cap</li><li>Room for a second pad</li><li>Range closures, fisheries and shipping</li><li>Booster recovery</li><li>Tracking, telemetry and flight safety</li><li>Distance between sites in a network</li></ul></details>
-</article>
-
-</div>
-<p class="cap">Counts from the project's factor list (research/TAXONOMY.md). One factor can be both a mask and a score, so role counts can add up to more than the factor count. Roles are proposals and may change before the method is frozen.</p>
+<div class="col"><p>We read the literature and case studies and listed every factor they raise. Each one gets a role in the tool. Following chart convention, magenta marks what rules a place out.</p></div>
+<div class="legend-key"><span><span class="tal t-ex"><i></i></span> rules a place out (mask)</span><span><span class="tal t-sc"><i></i></span> better or worse, weighted (scored)</span><span><span class="tal t-ct"><i></i></span> reported beside the results (context)</span></div>
+<table class="tax">
+<thead><tr><th>Group</th><th>Factors</th><th class="r">Roles</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td class="g">Orbital mechanics and mission fit</td><td class="n">7</td><td class="r"><span class="tal t-ex"><i></i><i></i></span> <span class="tal t-sc"><i></i><i></i><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i><i></i></span></td><td><details><summary>Latitude, launch directions, demand</summary><ul><li>Latitude and minimum direct inclination</li><li>Earth-rotation velocity gain</li><li>GEO plane-change penalty</li><li>Retrograde (sun-synchronous) rotation penalty</li><li>Launch-direction fan over water or empty land</li><li>Launch-window geometry</li><li>Mission-demand mix</li></ul></details></td></tr>
+<tr><td class="g">Safety</td><td class="n">10</td><td class="r"><span class="tal t-ex"><i></i><i></i></span> <span class="tal t-sc"><i></i><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i><i></i><i></i></span></td><td><details><summary>People, hazard areas, airspace, sea</summary><ul><li>People under the flight path</li><li>Pad hazard area and setback from homes</li><li>Stage and fairing drop zones</li><li>Toxic propellant dispersion</li><li>Airspace conflicts</li><li>Shipping and navigation warnings</li><li>Flying over other countries</li><li>Critical assets and neighbouring operations</li><li>Re-entry and disposal areas</li><li>Annual (cumulative) risk</li></ul></details></td></tr>
+<tr><td class="g">Geography and terrain</td><td class="n">6</td><td class="r"><span class="tal t-ex"><i></i><i></i><i></i></span> <span class="tal t-sc"><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i></span></td><td><details><summary>Land, slope, ground, water</summary><ul><li>Land area for one launch complex</li><li>Terrain slope</li><li>Seismic hazard</li><li>Permafrost and ground ice</li><li>Water bodies</li><li>Coastal flooding, storm surge, salt air</li></ul></details></td></tr>
+<tr><td class="g">Weather and climate</td><td class="n">10</td><td class="r"><span class="tal t-sc"><i></i><i></i><i></i><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i><i></i></span></td><td><details><summary>Wind, lightning, cloud, cold, sea state</summary><ul><li>Surface wind</li><li>Upper-level winds and shear</li><li>Lightning</li><li>Cloud rules for lightning risk</li><li>Ceiling, visibility, fog</li><li>Precipitation</li><li>Cold and heat extremes</li><li>Sea state and recovery weather</li><li>Climate-change trends</li><li>Solar and auroral activity</li></ul></details></td></tr>
+<tr><td class="g">Infrastructure and access</td><td class="n">8</td><td class="r"><span class="tal t-sc"><i></i><i></i><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i></span></td><td><details><summary>Ports, roads, power, water, people</summary><ul><li>Port access for large stages, including sea-ice season</li><li>Road and rail access</li><li>Airport with scheduled flights</li><li>Electric power grid</li><li>Water for sound suppression</li><li>Propellant and industrial-gas supply</li><li>Workforce and housing</li><li>Existing ranges and government land</li></ul></details></td></tr>
+<tr><td class="g">Environment</td><td class="n">8</td><td class="r"><span class="tal t-ex"><i></i></span> <span class="tal t-sc"><i></i><i></i><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i><i></i></span></td><td><details><summary>Protected land, habitat, noise, water</summary><ul><li>Protected areas under the pad</li><li>Protected land under hazard areas and corridors</li><li>Species-at-risk critical habitat</li><li>Wetlands</li><li>Marine ecosystems and fisheries</li><li>Noise and sonic booms</li><li>Groundwater and drinking water</li><li>Cumulative effects</li></ul></details></td></tr>
+<tr><td class="g">Indigenous rights and communities</td><td class="n">4</td><td class="r"><span class="tal t-ex"><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i></span></td><td><details><summary>Lands, treaties, consultation, consent</summary><ul><li>Indigenous lands (reserves, settlement lands)</li><li>Treaty areas and expected consultation</li><li>Community displacement</li><li>Social licence and community benefit</li></ul></details></td></tr>
+<tr><td class="g">Regulation and legal</td><td class="n">6</td><td class="r"><span class="tal t-ct"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td><details><summary>Assessment, licensing, export controls</summary><ul><li>Impact-assessment pathway</li><li>Launch authorization regime</li><li>Site approvals already held</li><li>Federal zoning around certified sites</li><li>Technology safeguards and export controls</li><li>Land tenure</li></ul></details></td></tr>
+<tr><td class="g">Cost and economics</td><td class="n">4</td><td class="r"><span class="tal t-ct"><i></i><i></i><i></i><i></i></span></td><td><details><summary>Costs, tenants, insurance, benefit</summary><ul><li>Building and running costs</li><li>Anchor tenants and demand</li><li>Insurance and third-party liability</li><li>Regional economic benefit</li></ul></details></td></tr>
+<tr><td class="g">Operations</td><td class="n">6</td><td class="r"><span class="tal t-sc"><i></i></span> <span class="tal t-ct"><i></i><i></i><i></i><i></i><i></i></span></td><td><details><summary>Launch rate, closures, recovery, tracking</summary><ul><li>Launch-rate capacity and licence cap</li><li>Room for a second pad</li><li>Range closures, fisheries and shipping</li><li>Booster recovery</li><li>Tracking, telemetry and flight safety</li><li>Distance between sites in a network</li></ul></details></td></tr>
+</tbody></table>
+<p class="cap">Counts from the project&rsquo;s factor list (research/TAXONOMY.md). One factor can be both a mask and a score, so roles can add up to more than the factor count. Roles are proposals and may change before the method is frozen.</p>
 </div></section>
 
-<section class="sec" id="cases"><div class="wrap">
-<p class="kick">Case studies</p>
-<h2>What other launch sites can teach Canada</h2>
-<p>Each card gives checked facts and one lesson we draw from them.</p>
+<section class="s" id="cases"><div class="wrap">
+<h2>What other launch sites can teach Canada, by latitude</h2>
+<div class="col"><p>Latitude is the variable this whole study turns on, so the case studies are laid out along it, from the far north to the southern hemisphere. The shaded band is the Canadian mainland, about 42&ndash;72&deg;&nbsp;N. Open a row for the checked facts behind each point.</p></div>
+<div class="ledger" id="ledger">
+<div class="scale" aria-hidden="true"><span>Latitude</span><span>Site</span><div class="bar"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><span style="left:0">40&deg; S</span><span style="left:35.7%">Equator</span><span style="left:71.4%">40&deg; N</span><span style="left:98%">72&deg; N</span></div><span>What it suggests for Canada</span></div>
 
-<h3 class="grp">In Canada</h3>
-<div class="cases">
-<article class="case"><h3>Spaceport Nova Scotia</h3><p class="where">Near Canso, NS &middot; operator Maritime Launch Services</p>
-<p>Three suborbital launches so far and no orbital launch. Orbital readiness is now reported for the first quarter of 2028 (the operator's own page says late 2027); the 2019 plan was a first launch in 2021.</p>
-<p>The 2019 provincial environmental approval covered a Ukrainian medium-class vehicle, the Cyclone-4M, at most 8 launches a year.</p>
-<p class="lesson"><b>Lesson:</b> orbital timelines slip, and an approval describes one specific rocket and launch rate.</p></article>
+<div class="row an"><span class="lat">67.9&deg; N</span><div><h3>Esrange</h3><p class="place">Near Kiruna, Sweden</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:96.3%"></div></div>
+<div><p class="take">A ready pad does not bring a ready rocket.</p><details><summary>Checked facts</summary><p>No orbital launches from Esrange, SaxaVord or Sutherland by late 2026. RFA has confirmed that the first launch of its RFA One rocket has slipped to 2027.</p></details></div></div>
 
-<article class="case"><h3>NordSpace, Atlantic Spaceport Complex</h3><p class="where">Newfoundland</p>
-<p>The province released the environmental assessment in 44 days, for an estimated peak of 20 launches a year. On 29 August 2025, the final day of NordSpace's launch authorization, an attempt was halted at ignition by the misfire-detection system, so a new authorization was needed.</p>
-<p class="lesson"><b>Lesson:</b> an authorization window can run out before the launch happens.</p></article>
+<div class="row an"><span class="lat">60.8&deg; N</span><div><h3>SaxaVord</h3><p class="place">Unst, Shetland, UK</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:90.0%"></div></div>
+<div><p class="take">Same lesson as Esrange: the site waits on its rocket.</p><details><summary>Checked facts</summary><p>No orbital launch from SaxaVord by late 2026. RFA has confirmed that the first launch of its RFA One rocket has slipped to 2027.</p></details></div></div>
 
-<article class="case"><h3>Churchill Rocket Research Range</h3><p class="where">Churchill, Manitoba</p>
-<p>First launch in October 1956, used through the International Geophysical Year (1957&ndash;58). Regular operations ended in 1985 after a 1984 budget cut at the National Research Council. NASA launched there in 1988; a later commercial revival, Akjuit, failed for lack of funds.</p>
-<p class="lesson"><b>Lesson:</b> Canada has run a northern range for decades; it stopped when the money stopped.</p></article>
+<div class="row ca"><span class="lat">58.7&deg; N</span><div><h3>Churchill Rocket Research Range</h3><p class="place">Churchill, Manitoba</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:88.1%"></div></div>
+<div><p class="take">Canada ran a northern range for decades; it stopped when the money stopped.</p><details><summary>Checked facts</summary><p>First launch in October 1956, used through the International Geophysical Year (1957&ndash;58). Regular operations ended in 1985 after a 1984 budget cut at the National Research Council. NASA launched there in 1988; a later commercial revival, Akjuit, failed for lack of funds.</p></details></div></div>
 
-<article class="case"><h3>Everywhere else in Canada</h3><p class="where">MB, SK, NU, Goose Bay, QC</p>
-<p>No current launch-site proposals in Manitoba (including Churchill), Saskatchewan, Nunavut, Goose Bay or Quebec were found in searches up to 29 November 2026.</p>
-<p class="lesson"><b>Lesson:</b> today's proposals are on the Atlantic coast; the tool will show whether that is the only good choice.</p></article>
+<div class="row an"><span class="lat">57.4&deg; N</span><div><h3>Pacific Spaceport Complex</h3><p class="place">Kodiak Island, Alaska</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:87.0%"></div></div>
+<div><p class="take">A northern spaceport can rest heavily on government customers.</p><details><summary>Checked facts</summary><p>The operator claims access to 59&ndash;110&deg; inclinations. In FY2025, 83% of Alaska Aerospace&rsquo;s US$20.1M revenue came from federal customers, with no state operating funds.</p></details></div></div>
+
+<div class="row ca"><span class="lat">46.9&deg; N</span><div><h3>NordSpace, Atlantic Spaceport Complex</h3><p class="place">St. Lawrence, Newfoundland</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:77.6%"></div></div>
+<div><p class="take">An authorization window can run out before the launch happens.</p><details><summary>Checked facts</summary><p>The province released the environmental assessment in 44 days, for an estimated peak of 20 launches a year. On 29 August 2025, the final day of NordSpace&rsquo;s launch authorization, an attempt was halted at ignition by the misfire-detection system, so a new authorization was needed.</p></details></div></div>
+
+<div class="row ca"><span class="lat">45.3&deg; N</span><div><h3>Spaceport Nova Scotia</h3><p class="place">Near Canso, Nova Scotia; operator Maritime Launch Services</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:76.2%"></div></div>
+<div><p class="take">Orbital timelines slip, and an approval describes one specific rocket and launch rate.</p><details><summary>Checked facts</summary><p>Three suborbital launches so far and no orbital launch. Orbital readiness is now reported for the first quarter of 2028 (the operator&rsquo;s own page says late 2027); the 2019 plan was a first launch in 2021. The 2019 provincial environmental approval covered a Ukrainian medium-class vehicle, the Cyclone-4M, at most 8 launches a year.</p></details></div></div>
+
+<div class="row an"><span class="lat">33.0&deg; N</span><div><h3>Spaceport America</h3><p class="place">Sierra County, New Mexico</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:65.2%"></div></div>
+<div><p class="take">A spaceport built around one tenant carries that tenant&rsquo;s risk.</p><details><summary>Checked facts</summary><p>Virgin Galactic cut its monthly user fee to the spaceport from $188,888 to $50,000 (&minus;73.5%), using a clause in a 2018 agreement. The cut was first announced in 2024 and was reported in August 2026 as hurting the spaceport&rsquo;s FY2026 revenue.</p></details></div></div>
+
+<div class="row an"><span class="lat">26.0&deg; N</span><div><h3>Starbase</h3><p class="place">Boca Chica, Texas</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:58.9%"></div></div>
+<div><p class="take">An environmental cap is not a launch licence or a launch rate.</p><details><summary>Checked facts</summary><p>In May 2025 the FAA&rsquo;s final environmental assessment cleared an increase from 5 to up to 25 Starship launches a year; licence changes are a separate step.</p></details></div></div>
+
+<div class="row an"><span class="lat">2.3&deg; S</span><div><h3>Alc&acirc;ntara</h3><p class="place">Maranh&atilde;o, Brazil</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:33.6%"></div></div>
+<div><p class="take">Consultation with communities is a siting factor, not paperwork.</p><details><summary>Checked facts</summary><p>In a judgment dated 21 November 2024 and notified on 13 March 2025, the Inter-American Court of Human Rights found Brazil internationally responsible; Brazil had partly acknowledged responsibility. The rights violated include collective property and free, prior and informed consultation.</p></details></div></div>
+
+<div class="row an"><span class="lat">34.9&deg; S</span><div><h3>Whalers Way</h3><p class="place">Eyre Peninsula, South Australia</p></div><div class="bar" aria-hidden="true"><div class="band" style="left:73.4%;right:0"></div><div class="eq" style="left:35.7%"></div><div class="dot" style="left:4.5%"></div></div>
+<div><p class="take">Land-protection rules can stop a site late in the process.</p><details><summary>Checked facts</summary><p>In September 2026 South Australia&rsquo;s Native Vegetation Council refused to vary the 1987 heritage agreement that Southern Launch needed to clear vegetation. Officials left room for a modified proposal.</p></details></div></div>
 </div>
-<div class="duo">
-<figure><img class="shot" src="img/photo_churchill_aerobee_1968.jpg" width="1100" height="1375" loading="lazy" alt="Black-and-white photograph from 1968: a rocket leaves the tall Aerobee launch tower at Churchill in a column of smoke">
-<figcaption class="cap">1968: a rocket leaves the Aerobee launcher at Churchill. Credit: Canadian Space Agency.</figcaption></figure>
-<figure><img class="shot" src="img/photo_churchill_console_1968.jpg" width="1400" height="1120" loading="lazy" alt="Black-and-white photograph from 1968: the mission control console in the Churchill blockhouse, with dials, switches, telephones and two empty chairs">
-<figcaption class="cap">1968: the mission control console in the blockhouse. Credit: Churchill Research Range, via the Canadian Space Agency.</figcaption></figure>
+<p class="ledger-note">Latitudes are approximate site positions from the project&rsquo;s case files, not surveyed pads. Two cases have no checked position yet and sit outside the ledger: Andøya in northern Norway, where Isar Aerospace&rsquo;s first attempt failed on 30 March 2025 and on 5 September 2026 it made the first orbital launch from continental Europe outside Russia (Norway&rsquo;s aviation authority assessed the first permit using FAA Part&nbsp;450 as a standard; a young regulator can borrow an existing rulebook); and Space Hub Sutherland in Scotland. No current launch-site proposals were found in Manitoba (including Churchill), Saskatchewan, Nunavut, Goose Bay or Quebec in searches up to 29 November 2026.</p>
+
+<div class="pair">
+<figure><img class="plate" src="img/photo_churchill_aerobee_1968.jpg" width="1100" height="1375" loading="lazy" alt="Black-and-white photograph from 1968: a rocket leaves the tall Aerobee launch tower at Churchill in a column of smoke"><figcaption><b>Fig. 4</b>A rocket leaves the Aerobee launcher at Churchill, 1968. Credit: Canadian Space Agency.</figcaption></figure>
+<figure><img class="plate" src="img/photo_churchill_console_1968.jpg" width="1400" height="1120" loading="lazy" alt="Black-and-white photograph from 1968: the mission control console in the Churchill blockhouse, with dials, switches, telephones and two empty chairs"><figcaption><b>Fig. 5</b>The mission control console in the Churchill blockhouse, 1968. Credit: Churchill Research Range, via the Canadian Space Agency.</figcaption></figure>
 </div>
-
-
-<h3 class="grp">Analogues abroad</h3>
-<div class="trio"><figure><img src="img/wide_andoya_norway_winter.jpg" loading="lazy" alt="Satellite view of Andøya, Norway, March–April"><figcaption>Andøya, Norway, March–April &middot; Sentinel-2</figcaption></figure><figure><img src="img/wide_kodiak_narrow_cape.jpg" loading="lazy" alt="Satellite view of Narrow Cape, Kodiak, Alaska"><figcaption>Narrow Cape, Kodiak, Alaska &middot; Sentinel-2</figcaption></figure><figure><img src="img/wide_esrange_sweden_winter.jpg" loading="lazy" alt="Satellite view of Esrange, Sweden, late winter"><figcaption>Esrange, Sweden, late winter &middot; Sentinel-2</figcaption></figure></div>
-
-<div class="cases">
-<article class="case ana"><h3>Andøya</h3><p class="where">Northern Norway</p>
-<p>Isar Aerospace's first attempt failed on 30 March 2025. On 5 September 2026 it made the first orbital launch from continental Europe outside Russia. Norway's aviation authority assessed the first launch permit under the Norwegian Space Act using FAA Part&nbsp;450 as a standard; later launches need their own permits.</p>
-<p class="lesson"><b>Lesson:</b> a young regulator can borrow an existing rulebook.</p></article>
-
-<article class="case ana"><h3>Esrange, SaxaVord and Sutherland</h3><p class="where">Sweden &middot; Scotland</p>
-<p>No orbital launches from these sites by late 2026. RFA has confirmed that the first launch of its RFA One rocket has slipped to 2027.</p>
-<p class="lesson"><b>Lesson:</b> a ready pad does not bring a ready rocket.</p></article>
-
-<article class="case ana"><h3>Pacific Spaceport Complex</h3><p class="where">Kodiak Island, Alaska</p>
-<p>The operator claims access to 59&ndash;110&deg; inclinations. In FY2025, 83% of Alaska Aerospace's US$20.1M revenue came from federal customers, with no state operating funds.</p>
-<p class="lesson"><b>Lesson:</b> a northern spaceport can rest heavily on government customers.</p></article>
-
-<article class="case ana"><h3>Alcântara</h3><p class="where">Maranhão, Brazil</p>
-<p>In a judgment dated 21 November 2024 and notified on 13 March 2025, the Inter-American Court of Human Rights found Brazil internationally responsible; Brazil had partly acknowledged responsibility. The rights violated include collective property and free, prior and informed consultation.</p>
-<p class="lesson"><b>Lesson:</b> consultation with communities is a siting factor, not paperwork.</p></article>
-
-<article class="case ana"><h3>Whalers Way</h3><p class="where">South Australia</p>
-<p>In September 2026 South Australia's Native Vegetation Council refused to vary the 1987 heritage agreement that Southern Launch needed to clear vegetation. Officials left room for a modified proposal.</p>
-<p class="lesson"><b>Lesson:</b> land-protection rules can stop a site late in the process.</p></article>
-
-<article class="case ana"><h3>Starbase</h3><p class="where">Boca Chica, Texas</p>
-<p>In May 2025 the FAA's final environmental assessment cleared an increase from 5 to up to 25 Starship launches a year; licence changes are a separate step.</p>
-<p class="lesson"><b>Lesson:</b> an environmental cap is not a launch licence or a launch rate.</p></article>
-
-<article class="case ana"><h3>Spaceport America</h3><p class="where">New Mexico</p>
-<p>Virgin Galactic cut its monthly user fee to the spaceport from $188,888 to $50,000 (&minus;73.5%), using a clause in a 2018 agreement. The cut was first announced in 2024 and was reported in August 2026 as hurting the spaceport's FY2026 revenue.</p>
-<p class="lesson"><b>Lesson:</b> a spaceport built around one tenant carries that tenant's risk.</p></article>
+<div class="trio">
+<figure><img class="plate" src="img/wide_andoya_norway_winter.jpg" loading="lazy" alt="Satellite view of the northern tip of Andøya, Norway, snow-covered, surrounded by dark sea"><figcaption>Andøya, Norway, March&ndash;April.</figcaption></figure>
+<figure><img class="plate" src="img/wide_kodiak_narrow_cape.jpg" loading="lazy" alt="Satellite view of Narrow Cape on Kodiak Island, Alaska, with brown land, patches of snow and open sea"><figcaption>Narrow Cape, Kodiak, Alaska, early spring.</figcaption></figure>
+<figure><img class="plate" src="img/wide_esrange_sweden_winter.jpg" loading="lazy" alt="Satellite view of snow-covered forest and hills around Esrange, near Kiruna, Sweden"><figcaption>Esrange, Sweden, late winter.</figcaption></figure>
 </div>
+<p class="cap">Satellite views: Sentinel-2 composites made in Google Earth Engine.</p>
 </div></section>
 
-<section class="scene " style="background-image:url(img/wide_iss_aurora_gulf_st_lawrence.jpg)" role="img" aria-label="International Space Station, 4 January 2025 (iss072e451060) &middot; NASA"><div class="wrap"><p class="big">Seen from orbit, the Gulf of St. Lawrence under the northern lights.</p><small>International Space Station, 4 January 2025 (iss072e451060) &middot; NASA</small></div></section>
-<section class="sec" id="map"><div class="wrap">
-<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
-<div><p class="kick">Interactive map</p><h2 style="margin-bottom:6px">The case-study sites</h2>
-<p style="margin:0">Approximate locations. Tap a marker for the lesson. Teal: in Canada. Amber: analogues abroad.</p></div>
-<a class="full" href="map.html">Open full screen &rarr;</a></div>
+<div class="scene" role="img" aria-label="Red and green aurora over the Gulf of St. Lawrence photographed from the International Space Station, with a solar panel at the right">
+<div class="img" style="background-image:url(img/wide_iss_aurora_gulf_st_lawrence.jpg)"></div>
+<div class="wrap"><p>Seen from orbit, the Gulf of St. Lawrence under the northern lights.</p><span class="where">From the International Space Station, 4 January 2025 (iss072e451060). Photo: NASA.</span></div>
+</div>
+
+<section class="s" id="map"><div class="wrap">
+<h2>The case-study sites on a map</h2>
+<div class="mapnote"><p>Approximate locations. Select a pin for its lesson. Deep blue pins are in Canada; ochre pins are analogues abroad.</p><a href="map.html">Open the map full screen</a></div>
 <div class="mapframe"><iframe src="map.html?embed=1" title="Interactive map of the case-study launch sites, approximate locations" loading="lazy" allow="fullscreen"></iframe></div>
 <p class="cap">Andøya and Space Hub Sutherland are not on the map yet: our case files do not have checked coordinates for them. Base map: Google Maps (satellite), or OpenStreetMap if Google Maps cannot load.</p>
 </div></section>
 
-<section class="sec" id="method"><div class="wrap">
-<p class="kick">How it will work</p>
-<h2>Six steps, from a list of factors to a ranked map of Canada</h2>
-<p>This is the plan. None of these steps has produced results yet.</p>
-<div class="path">
-<div class="step"><span class="dot">1</span><h3>List the factors</h3><p>Turn the literature and case studies into one list of factors, each with a definition, a way to measure it and an open data source.</p></div>
-<div class="step"><span class="dot">2</span><h3>Rule out impossible places</h3><p>Remove places where a spaceport cannot go: open water, land too close to people, protected areas under the pad, slopes that are too steep, patches that are too small.</p></div>
-<div class="step"><span class="dot">3</span><h3>Score what is left, for each kind of orbit</h3><p>Polar and sun-synchronous, mid-inclination, geostationary transfer, suborbital and engine tests each get their own map, built from weighted factor scores.</p></div>
-<div class="step"><span class="dot">4</span><h3>Check the flight path</h3><p>For each place and orbit, work out the launch directions, then test whether a rocket could fly that way without passing over populated land and drop its stages in a clear area.</p></div>
-<div class="step"><span class="dot">5</span><h3>Test it on sites we know work</h3><p>Run the same tool on the US and Europe before looking at Canada. The pass mark is written down in advance: the real, working sites must rank, at the median, in the top 10% of the land the tool allows.</p><p><span class="pass">H1: median percentile &ge; 90</span></p><p>If the tool fails, we say so and show which sites it missed and why.</p></div>
-<div class="step"><span class="dot">6</span><h3>Rank Canada, and shake the weights</h3><p>Rank Canadian regions for each kind of orbit, then repeat the ranking many times with different weights and report how often each top region stays in the top 10.</p></div>
-</div>
+<section class="s" id="method"><div class="wrap">
+<h2>How the tool will work</h2>
+<div class="col"><p>This is the plan. None of these steps has produced results yet.</p></div>
+<ol class="steps">
+<li><h3>List the factors</h3><p>Turn the literature and case studies into one list of factors, each with a definition, a way to measure it and an open data source.</p></li>
+<li><h3>Rule out impossible places</h3><p>Remove places where a spaceport cannot go: open water, land too close to people, protected areas under the pad, slopes that are too steep, patches that are too small.</p></li>
+<li><h3>Score what is left, for each kind of orbit</h3><p>Polar and sun-synchronous, mid-inclination, geostationary transfer, suborbital and engine tests each get their own map, built from weighted factor scores.</p></li>
+<li><h3>Check the flight path</h3><p>For each place and orbit, work out the launch directions, then test whether a rocket could fly that way without passing over populated land and drop its stages in a clear area.</p></li>
+<li><h3>Test it on sites we know work</h3><p>Run the same tool on the US and Europe before looking at Canada. The pass mark is written down in advance: the real, working sites must rank, at the median, in the top 10% of the land the tool allows (<span class="mark">H1: median percentile &ge; 90</span>). If the tool fails, we say so and show which sites it missed and why.</p></li>
+<li><h3>Rank Canada, and shake the weights</h3><p>Rank Canadian regions for each kind of orbit, then repeat the ranking many times with different weights and report how often each top region stays in the top 10.</p></li>
+</ol>
 </div></section>
 
-<section class="scene " style="background-image:url(img/wide_st_lawrence_nl.jpg)" role="img" aria-label="St. Lawrence, Newfoundland, early spring &middot; Copernicus Sentinel-2 composite via Google Earth Engine"><div class="wrap"><p class="big">A second proposal, on Newfoundland&rsquo;s south coast.</p><small>St. Lawrence, Newfoundland, early spring &middot; Copernicus Sentinel-2 composite via Google Earth Engine</small></div></section>
-<section class="sec" id="next"><div class="wrap">
-<p class="kick">What's next</p>
-<h2>From reading to mapping</h2>
-<div class="next">
-<div><span>1</span><b>Finish the groundwork</b><p>Literature, factor list and case studies, each checked by a separate reviewer.</p></div>
-<div><span>2</span><b>Gather the data</b><p>An open source for every factor, downloaded with checksums.</p></div>
-<div><span>3</span><b>Freeze, then backtest</b><p>Fix the weights and the pass mark in public, then run the test on the US and Europe.</p></div>
-<div><span>4</span><b>Canadian results</b><p>Ranked regions per orbit class, with maps of how much they depend on the weights.</p></div>
+<div class="scene" role="img" aria-label="Satellite view of the rocky south coast of Newfoundland near St. Lawrence in early spring">
+<div class="img" style="background-image:url(img/wide_st_lawrence_nl.jpg)"></div>
+<div class="wrap"><p>A second proposal, on Newfoundland&rsquo;s south coast.</p><span class="where">St. Lawrence, Newfoundland, in early spring. Sentinel-2 composite.</span></div>
 </div>
+
+<section class="s" id="next"><div class="wrap">
+<h2>What comes next</h2>
+<ol class="steps">
+<li><h3>Finish the groundwork</h3><p>Literature, factor list and case studies, each checked by a separate reviewer.</p></li>
+<li><h3>Gather the data</h3><p>An open source for every factor, downloaded with checksums.</p></li>
+<li><h3>Freeze, then backtest</h3><p>Fix the weights and the pass mark in public, then run the test on the US and Europe.</p></li>
+<li><h3>Canadian results</h3><p>Ranked regions per orbit class, with maps of how much they depend on the weights.</p></li>
+</ol>
 <div class="venues">
-<div class="venue"><p class="kick" style="margin-bottom:8px">Target venue</p><h3>International Astronautical Congress 2027</h3><p>Pozna&#324;, Poland, 27 September &ndash; 1 October 2027.</p></div>
-<div class="venue"><p class="kick" style="margin-bottom:8px">Target venue</p><h3>AIAA Region I Student Conference 2027</h3><p>Region I covers eastern Canada (ON, QC, NS, PE, NB, NL) and the US north-east. The 2027 conference is at WPI, Worcester, Massachusetts, 20&ndash;21 March 2027. Abstracts are due 15 January 2027, final manuscripts 17 February 2027.</p></div>
+<div><h3>International Astronautical Congress 2027</h3><p>The first target venue. Pozna&#324;, Poland, 27 September to 1 October 2027.</p></div>
+<div><h3>AIAA Region I Student Conference 2027</h3><p>Region I covers eastern Canada (ON, QC, NS, PE, NB, NL) and the US north-east. The 2027 conference is at WPI, Worcester, Massachusetts, 20&ndash;21 March 2027. Abstracts are due 15 January 2027, final manuscripts 17 February 2027.</p></div>
 </div>
 </div></section>
 
-<section class="dark sat" style="background-image:url(img/wide_kodiak_narrow_cape.jpg)"><div class="wrap">
-<p class="kick">How this project works</p>
-<h2>Rules we hold ourselves to</h2>
-<div class="cols">
+<section class="closing"><div class="wrap">
+<h2>How this project works</h2>
+<div class="three">
 <div><h3>No invented numbers</h3><p>Every fact on this page was checked against its source by a separate reviewer before it went up. Each sentence is listed with its check in <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/docs/CLAIMS_USED.md">CLAIMS_USED.md</a>.</p></div>
 <div><h3>Pre-registered</h3><p>The test and its pass mark are written down before any suitability map is made. <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/HYPOTHESIS.md">Read the plan</a>.</p></div>
 <div><h3>Negative results reported</h3><p>If the tool cannot find the launch sites we know work, that result goes on this page and in the paper.</p></div>
@@ -415,8 +351,8 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 </div></section>
 
 <footer><div class="wrap">
-<p><a href="https://github.com/abboudberoual/canadian-spaceport-siting">Code, notes and references</a> &middot; <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/HYPOTHESIS.md">Pre-registration</a> &middot; <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/figures/CREDITS.md">Figure and image credits</a> &middot; <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Sister study</a></p>
-<p>Code: MIT. Text and figures: CC BY 4.0 unless a credited source says otherwise. Satellite scenes: contains modified Copernicus Sentinel data (2024&ndash;2025), processed in Google Earth Engine. Photos: Canadian Space Agency (reproduced for non-commercial educational use with credit) and NASA. Full credits in figures/CREDITS.md. Map tiles: &copy; OpenStreetMap contributors; map library: Leaflet.</p>
+<p><a href="https://github.com/abboudberoual/canadian-spaceport-siting">Code, notes and references</a>, <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/HYPOTHESIS.md">pre-registration</a>, <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/figures/CREDITS.md">figure and image credits</a> and the <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">sister study</a>.</p>
+<p>Code: MIT. Text and figures: CC BY 4.0 unless a credited source says otherwise. Satellite scenes contain modified Copernicus Sentinel data (2024&ndash;2025), processed in Google Earth Engine. Photos: Canadian Space Agency (reproduced for non-commercial educational use with credit) and NASA.</p>
 <p>Personal student research at Concordia University, not affiliated with or endorsed by any organisation named on this page. Page content checked as of 29 November 2026.</p>
 </div></footer>
 </main>

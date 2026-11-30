@@ -11,6 +11,9 @@ Project: research-grade, reproducible spaceport siting and recommendation tool f
 6. Never create accounts, accept terms, request API keys or spend money. If a source needs a key/account/licence, record: what it is, who issues it, link, cost, approval time, what it unlocks — under a heading `## Needs Aboud`.
 7. Quotes from sources: at most one per source, under 15 words. Paraphrase everything else.
 
+## Visual style
+Anything visual (website, figures, maps) follows `ops/STYLE.md` ("chart room"). Do not reintroduce eyebrow labels, ALL-CAPS labels, middle-dot meta lines, arrows on links, card grids, pill badges, stat trios or monospace labels.
+
 ## Citation keys
 `firstauthorsurnameYEARfirstword`, all lowercase ASCII, e.g. `wertz2011space`, `faa2020part450`. Organisations as author: `faa`, `rcc`, `csa`, `tc` (Transport Canada), `esa`, `ecc` (ECCC), `nrcan`, `statcan`.
 
