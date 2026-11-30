@@ -62,7 +62,7 @@ body.embed .wrap{height:100%}body.embed #map{min-height:100%;flex:1 1 100%}
     let map = null; const markers = {};
     if (typeof L !== "undefined") {
       note.remove();
-      map = L.map("map", { worldCopyJump: true, scrollWheelZoom: !EMBED, fadeAnimation: false }).setView([45, -40], 2);
+      map = L.map("map", { worldCopyJump: true, scrollWheelZoom: !EMBED, fadeAnimation: false, minZoom: 2 }).setView([45, -40], 2);
       // CARTO now requires an API key, so use OpenStreetMap's standard tiles (attribution required; light use only),
       // toned to the page's cold palette with a CSS filter.
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
