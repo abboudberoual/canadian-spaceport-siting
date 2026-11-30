@@ -69,7 +69,7 @@ body.embed .wrap{height:100%}body.embed #mapwrap{min-height:100%;flex:1 1 100%}
           const { Map, InfoWindow } = await google.maps.importLibrary("maps");
           const { AdvancedMarkerElement, PinElement } = await google.maps.importLibrary("marker");
           const map = new Map(document.getElementById("map"), { mapId: window.GMAPS_MAP_ID || "DEMO_MAP_ID", mapTypeId: "hybrid",
-            center: { lat: 50, lng: -40 }, zoom: 3, streetViewControl: false, fullscreenControl: true, mapTypeControl: !EMBED,
+            center: { lat: 50, lng: -40 }, zoom: 3, minZoom: 2, streetViewControl: false, fullscreenControl: true, mapTypeControl: !EMBED,
             tilt: 0, gestureHandling: EMBED ? "cooperative" : "greedy" });
           const info = new InfoWindow(); const mk = {}; const bounds = new google.maps.LatLngBounds();
           sites.forEach((s) => {
