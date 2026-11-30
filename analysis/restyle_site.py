@@ -26,7 +26,7 @@ REPL = {
 css = s[s.find('<style>') + 7:s.find('</style>')]
 for a, b in REPL.items():
     css = css.replace(a, b)
-css = css.replace('.case.ana{border-top-color:#f47230}', '.case.ana{border-top-color:#5b6f86}')
+css = css.replace('.case.ana{border-top-color:#f47230}', '.case.ana{border-top-color:#c9822a}')
 css = css.replace('.shot{border-radius:14px;border:1px solid #dbe5ea;width:100%;height:auto;background:#fff}',
                   '.shot{border-radius:14px;box-shadow:0 1px 2px rgba(8,22,31,.06),0 22px 48px -22px rgba(8,22,31,.34);width:100%;height:auto;background:#fff}')
 css += """
@@ -144,5 +144,12 @@ s = s.replace('The hero image is an original illustration made with code from Na
               'Satellite scenes: contains modified Copernicus Sentinel data (2024&ndash;2025), processed in Google Earth Engine. Photos: Canadian Space Agency (reproduced for non-commercial educational use with credit) and NASA. Full credits in figures/CREDITS.md.'
               if hero_img.startswith('hero_churchill') else
               'The hero image is an original illustration made with code from Natural Earth data (public domain). Photos: Canadian Space Agency (reproduced for non-commercial educational use with credit) and NASA. Full credits in figures/CREDITS.md.')
+# recolour the inline SVG icons and map legend text to the cold palette (amber kept as the one warm beacon)
+body_from = s.find('</style>')
+head, body = s[:body_from], s[body_from:]
+for a, b in {'#257de0': '#0b6e7f', '#f47230': '#c9822a', '#00b894': '#1fa37a', '#1b2430': '#13212c'}.items():
+    body = body.replace(a, b)
+s = head + body
+s = s.replace('Blue: in Canada. Orange: analogues abroad.', 'Teal: in Canada. Amber: analogues abroad.')
 pathlib.Path(dst).write_text(s, encoding='utf-8')
 print('hero:', hero_img, '| scenes:', s.count('class="scene'), '| photos:', s.count('img/photo_'))
