@@ -44,13 +44,15 @@ figcaption b,.cap b{font-family:var(--sans);font-style:normal;font-weight:600;fo
 .hero .credit{position:absolute;right:18px;bottom:12px;margin:0;font-style:italic;font-size:14px;color:#e8f0f2;text-shadow:0 1px 6px rgba(0,0,0,.7);text-align:right;max-width:40ch}
 
 /* intro + bio */
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:64px;align-items:start}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:64px;align-items:start}
 .author{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:start;margin-top:32px;padding-top:24px;border-top:1px solid var(--rule)}
 .author img{width:96px;height:120px;object-fit:cover;object-position:center 25%}
 .author p{font-size:17px;margin:0}
-.strip{display:flex;gap:20px;margin-top:64px;align-items:flex-start}
-.strip figure{flex-basis:0;min-width:0}
-.strip figcaption{font-size:15px}
+.side{display:grid;gap:28px}.side figcaption{font-size:15px}
+.row3{display:flex;gap:24px;margin-top:36px;align-items:flex-start}
+.row3 figure{flex-basis:0;min-width:0}
+.row3 figure img[src^="fig/"]{background:#fff;border:1px solid var(--rule)}
+.row3 figcaption{font-size:15px}
 
 /* figures */
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;margin-top:36px}
@@ -145,7 +147,7 @@ footer p{max-width:62em}
 
 @media (max-width:860px){
  body{font-size:18px}.wrap{padding:0 20px}section.s{padding-top:84px}.scene{margin-top:84px}
- .strip{flex-direction:column;gap:28px}.strip figure{flex-basis:auto}
+ .intro{grid-template-columns:1fr;gap:40px}.side{grid-template-columns:.64fr 1fr;gap:16px;align-items:start}.row3{flex-direction:column;gap:32px}.row3 figure{flex-basis:auto;width:100%}.row3 figure:first-child{max-width:300px}
  .cartouche{margin:0 12px 12px;max-width:none}.cartouche .in{padding:20px 18px 16px}
  .hero .credit{position:static;margin:0 14px 10px;text-align:left}.hero{flex-direction:column;justify-content:flex-end}
  .record li{grid-template-columns:1fr;gap:2px}
@@ -176,21 +178,18 @@ footer p{max-width:62em}
 <p class="credit">Churchill and the Hudson Bay ice in June, centred near 58.76&deg; N, 93.82&deg; W. Sentinel-2 composite, 2024&ndash;25.</p>
 </header>
 
-<section class="s" id="question"><div class="wrap"><div class="col">
+<section class="s" id="question"><div class="wrap intro"><div>
 <h2>Which parts of Canada suit which kinds of launch, and why?</h2>
 <p>Canada has satellites, customers and allies who want launches, but it has had no orbital launch site in operation. Different orbits need different places: a polar or sun-synchronous orbit, a mid-inclination low orbit, a transfer to geostationary orbit, a suborbital flight and an engine test each favour different spots.</p>
 <p>This project builds a tool that answers the question in a way anyone can check. Every factor comes from the published literature, every dataset is open, and every weight can be changed to see what happens. So far that means 308 references, each with a DOI or web link (link checks are ongoing), 69 siting factors in 10 groups, and 22 case-study files on launch sites in Canada and abroad.</p>
 <div class="author"><img class="plate" src="img/aboud.jpg" width="440" height="440" alt="Portrait of Aboud Beroual">
 <p>I&rsquo;m Aboud Beroual, an aerospace engineering student at Concordia. This study grew out of my first open project, which asked where solar farms could power clean hydrogen for airports and taught me to build siting tools that others can check. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Read the solar study</a>.</p></div>
 </div>
-
+<div class="side">
+<figure><img class="plate" src="img/photo_churchill_aerobee_1968.jpg" width="1100" height="1375" loading="lazy" alt="Black-and-white photograph from 1968: a rocket leaves the tall Aerobee launch tower at Churchill in a column of smoke"><figcaption><b>Fig. 1</b>A rocket leaves the Aerobee launcher at Churchill, Manitoba, 1968. Credit: Canadian Space Agency.</figcaption></figure>
+<figure><img class="plate" src="img/photo_churchill_console_1968.jpg" width="1400" height="1120" loading="lazy" alt="Black-and-white photograph from 1968: the mission control console in the Churchill blockhouse, with dials, switches, telephones and two empty chairs"><figcaption><b>Fig. 2</b>The blockhouse console at Churchill, 1968. Credit: Churchill Research Range, via the Canadian Space Agency.</figcaption></figure>
 </div>
-<div class="wrap"><div class="strip">
-<figure style="flex-grow:.8"><img class="plate" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left"><figcaption><b>Fig. 1</b>A launch at the Churchill Research Range, Manitoba.</figcaption></figure>
-<figure style="flex-grow:.8"><img class="plate" src="img/photo_churchill_aerobee_1968.jpg" width="1100" height="1375" loading="lazy" alt="Black-and-white photograph from 1968: a rocket leaves the tall Aerobee launch tower at Churchill in a column of smoke"><figcaption><b>Fig. 2</b>A rocket leaves the Aerobee launcher.</figcaption></figure>
-<figure style="flex-grow:1.25"><img class="plate" src="img/photo_churchill_console_1968.jpg" width="1400" height="1120" loading="lazy" alt="Black-and-white photograph from 1968: the mission control console in the Churchill blockhouse, with dials, switches, telephones and two empty chairs"><figcaption><b>Fig. 3</b>The mission control console in the blockhouse.</figcaption></figure>
 </div>
-<p class="cap">Churchill, 1968: Canada has launched rockets before. Credits: Canadian Space Agency; Fig. 3 Churchill Research Range, via the Canadian Space Agency.</p></div>
 </section>
 
 <section class="s" id="latitude"><div class="wrap">
@@ -198,11 +197,10 @@ footer p{max-width:62em}
 <div class="col">
 <p>Earth turns eastward, so a rocket launched toward the east starts with free speed. That speed shrinks as you move away from the equator. Latitude also sets the lowest orbit tilt (inclination) a rocket can reach by flying straight up to orbit.</p>
 </div>
-<div class="figs">
-<figure><img src="fig/figO1_rotation_boost.png" width="1169" height="707" loading="lazy" alt="Line chart of the eastward speed from Earth's rotation against latitude, falling from 465 metres per second at the equator to 329 at 45 degrees, 233 at 60 degrees and zero at the pole, with the Canadian mainland band from about 42 to 72 degrees north shaded">
-<figcaption><b>Fig. 4</b>Free eastward speed from Earth&rsquo;s rotation: about 465&nbsp;m/s at the equator, 329&nbsp;m/s at 45&deg; and 233&nbsp;m/s at 60&deg; (spherical approximation). The Canadian mainland spans about 42&ndash;72&deg;&nbsp;N.</figcaption></figure>
-<figure><img src="fig/figO2_azimuth_inclination.png" width="1261" height="769" loading="lazy" alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north; each curve reaches its lowest value, equal to the latitude, when launching due east, and the sun-synchronous band near 96 to 99 degrees is shaded">
-<figcaption><b>Fig. 5</b>Inclination from launch direction, cos&nbsp;<i>i</i> = cos&nbsp;<i>&phi;</i>&nbsp;sin&nbsp;<i>Az</i>. Launching due east gives the lowest inclination, equal to the latitude (direct ascent). Sun-synchronous orbits sit at about 96&ndash;99&deg;, computed from the J2 formula for Earth&rsquo;s equatorial bulge.</figcaption></figure>
+<div class="row3">
+<figure style="flex-grow:.8"><img class="plate" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left"><figcaption><b>Fig. 3</b>A launch from Churchill, at about 58.7&deg;&nbsp;N, in 1968. Credit: Canadian Space Agency.</figcaption></figure>
+<figure style="flex-grow:1.65"><img src="fig/figO1_rotation_boost.png" width="1169" height="707" loading="lazy" alt="Line chart of the eastward speed from Earth's rotation against latitude, falling from 465 metres per second at the equator to 329 at 45 degrees, 233 at 60 degrees and zero at the pole, with the Canadian mainland band from about 42 to 72 degrees north shaded"><figcaption><b>Fig. 4</b>Free eastward speed from Earth&rsquo;s rotation: about 465&nbsp;m/s at the equator, 329&nbsp;m/s at 45&deg; and 233&nbsp;m/s at 60&deg; (spherical approximation). The Canadian mainland spans about 42&ndash;72&deg;&nbsp;N.</figcaption></figure>
+<figure style="flex-grow:1.64"><img src="fig/figO2_azimuth_inclination.png" width="1261" height="769" loading="lazy" alt="Line chart of orbit inclination against launch direction for launches at 30, 45 and 60 degrees north; each curve reaches its lowest value, equal to the latitude, when launching due east, and the sun-synchronous band near 96 to 99 degrees is shaded"><figcaption><b>Fig. 5</b>Inclination from launch direction, cos&nbsp;<i>i</i> = cos&nbsp;<i>&phi;</i>&nbsp;sin&nbsp;<i>Az</i>. Due east gives the lowest inclination, equal to the latitude. Sun-synchronous orbits sit at about 96&ndash;99&deg; (J2 formula).</figcaption></figure>
 </div>
 </div></section>
 
