@@ -103,3 +103,14 @@ Every factual sentence on `docs/index.html` and `docs/map.html`, with its source
 - C5, C7, C32, C34, C37: confirmed or corrected, but not needed for v0 sections.
 - Arnhem (C28 first part): only ELA's account and a search-result-only EPBC date. Left off the card and the map.
 - C17 "up to 40 launches per year by 2029" and C21 ">3,500 launches": left out to keep cards short (40/yr is site potential) or because the figure is unconfirmed.
+
+## Added in the photographic restyle (29 Nov 2026)
+| Sentence on page | Source / check |
+|---|---|
+| "1968: a rocket launch at the Churchill Research Range, Manitoba." | CSA image 5927 caption ("1968 - Rocket launch, Churchill Research Range"). |
+| "Canada has launched rockets before." | C21 (confirmed): Churchill range launches from 1956. |
+| "1968: a rocket leaves the Aerobee launcher at Churchill." | CSA image 5923 caption. |
+| "1968: the mission control console in the blockhouse." | CSA image 5921 caption. |
+| "Northern ranges still launch research rockets, sometimes into the aurora." / "A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023" | NASA image WFF-2023-080-157 caption (launched into aurora, Nov. 8, 2023). |
+| "Today, Canada's launch proposals sit on the Atlantic coast." | C18, C20, C22 (confirmed): Canso NS and St. Lawrence NL; none found elsewhere. |
+| Bio: aerospace engineering student at Concordia; earlier open solar-siting project | Author's own statement; sister project page. |

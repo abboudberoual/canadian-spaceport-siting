@@ -8,8 +8,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1b2430;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:18px;line-height:1.6}
-a{color:#1557b0}a:hover{color:#0b3a7a}
+body{margin:0;background:#fff;color:#13212c;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:18px;line-height:1.6}
+a{color:#0b6e7f}a:hover{color:#07505d}
 img{max-width:100%;display:block}
 .mono,.kick,.dot,.next span,.badge,.cnt,.role{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:72px 24px;background:#0b111c;position:relative;color:#fff;overflow:hidden}
@@ -26,11 +26,11 @@ img{max-width:100%;display:block}
 .hero .ill{position:absolute;bottom:14px;right:18px;font-size:12px;color:#c3ccd8;margin:0;max-width:calc(100% - 36px);text-align:right}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 .sec{padding:104px 0 0}
-.kick{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#56616f;margin:0 0 14px}
+.kick{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#55636e;margin:0 0 14px}
 h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 0 18px;max-width:18em}
-p{margin:0 0 14px;max-width:34em}.dim{color:#56616f;font-size:15px}
-.shot{border-radius:14px;border:1px solid #e3e7ee;width:100%;height:auto;background:#fff}
-.cap{font-size:14.5px;font-style:italic;color:#56616f;margin:14px 0 0;max-width:46em}
+p{margin:0 0 14px;max-width:34em}.dim{color:#55636e;font-size:15px}
+.shot{border-radius:14px;box-shadow:0 1px 2px rgba(8,22,31,.06),0 22px 48px -22px rgba(8,22,31,.34);width:100%;height:auto;background:#fff}
+.cap{font-size:14.5px;font-style:italic;color:#55636e;margin:14px 0 0;max-width:46em}
 .split{display:flex;gap:48px;flex-wrap:wrap;align-items:flex-start}.split>*{flex:1 1 360px;min-width:0}
 .finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;margin-top:40px}
 .finds b{display:block;font-size:44px;line-height:1;letter-spacing:-.03em;font-weight:600;margin-bottom:10px}
@@ -38,64 +38,64 @@ p{margin:0 0 14px;max-width:34em}.dim{color:#56616f;font-size:15px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;margin-top:36px}
 .figs figure{margin:0}
 /* timeline */
-.tl{list-style:none;margin:40px 0 0;padding:0 0 0 30px;border-left:2px dotted #aeb8c5;margin-left:8px}
+.tl{list-style:none;margin:40px 0 0;padding:0 0 0 30px;border-left:2px dotted #9fb3bd;margin-left:8px}
 .tl li{position:relative;padding:0 0 30px}.tl li:last-child{padding-bottom:4px}
-.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #1b2430}
-.tl li.now::before{background:#257de0;border-color:#257de0}
-.tl time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13.5px;color:#56616f;letter-spacing:.02em}
+.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #13212c}
+.tl li.now::before{background:#0b6e7f;border-color:#0b6e7f}
+.tl time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13.5px;color:#55636e;letter-spacing:.02em}
 .tl p{margin:2px 0 0;font-size:16.5px;max-width:40em}
-.status{margin-top:34px;padding:20px 24px;border-radius:14px;background:#f5f7fa;border-left:4px solid #257de0}
+.status{margin-top:34px;padding:20px 24px;border-radius:14px;background:#eef4f6;border-left:4px solid #0b6e7f}
 .status p{margin:0;font-size:16.5px;max-width:none}
 /* taxonomy cards */
-.band{background:#f5f7fa;margin-top:104px;padding:88px 0}
+.band{background:#eef4f6;margin-top:104px;padding:88px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));gap:18px;margin-top:34px}
-.card{background:#fff;border:1px solid #e3e7ee;border-radius:16px;padding:22px 20px 18px;display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid #dbe5ea;border-radius:16px;padding:22px 20px 18px;display:flex;flex-direction:column}
 .card svg{width:44px;height:44px;flex:0 0 auto}
 .card h3{font-size:18px;line-height:1.25;margin:14px 0 4px;font-weight:600}
-.cnt{font-size:13px;color:#3a4553;margin:0 0 10px}
+.cnt{font-size:13px;color:#36454f;margin:0 0 10px}
 .roles{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .role{font-size:11.5px;letter-spacing:.02em;padding:3px 8px;border-radius:999px;border:1px solid}
 .r-ex{color:#9a3d06;border-color:#f3b48c;background:#fff5ee}
-.r-sc{color:#0f4f9c;border-color:#9cc3f0;background:#f0f6fe}
-.r-ct{color:#3a4553;border-color:#cfd6df;background:#f7f8fa}
-.card details{margin-top:auto;font-size:14px;color:#3a4553}
-.card summary{cursor:pointer;color:#1557b0;padding:6px 0;font-size:14px}
+.r-sc{color:#0a5a66;border-color:#9cc3f0;background:#f0f6fe}
+.r-ct{color:#36454f;border-color:#cfd6df;background:#f7f8fa}
+.card details{margin-top:auto;font-size:14px;color:#36454f}
+.card summary{cursor:pointer;color:#0b6e7f;padding:6px 0;font-size:14px}
 .card ul{margin:4px 0 0;padding-left:1.1em}.card li{margin-bottom:3px}
-.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:15px;color:#3a4553;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:15px;color:#36454f;align-items:center}
 .legend span.role{font-size:12px}
 /* case cards */
 .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
-.case{border:1px solid #e3e7ee;border-radius:16px;padding:22px 22px 20px;background:#fff;border-top:4px solid #257de0}
-.case.ana{border-top-color:#f47230}
+.case{border:1px solid #dbe5ea;border-radius:16px;padding:22px 22px 20px;background:#fff;border-top:4px solid #0b6e7f}
+.case.ana{border-top-color:#5b6f86}
 .case h3{font-size:19px;margin:0 0 2px;font-weight:600;line-height:1.25}
-.case .where{font-size:13.5px;color:#56616f;margin:0 0 12px;font-family:'IBM Plex Mono',ui-monospace,monospace}
+.case .where{font-size:13.5px;color:#55636e;margin:0 0 12px;font-family:'IBM Plex Mono',ui-monospace,monospace}
 .case p{font-size:15.5px;margin:0 0 10px}
-.case .lesson{font-size:15.5px;margin:12px 0 0;padding-top:12px;border-top:1px dotted #aeb8c5}
+.case .lesson{font-size:15.5px;margin:12px 0 0;padding-top:12px;border-top:1px dotted #9fb3bd}
 .case .lesson b{font-weight:600}
 h3.grp{font-size:22px;margin:56px 0 0;font-weight:600}
 /* map */
-.mapframe{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid #e3e7ee;height:min(620px,76vh);min-height:440px;background:#e9edf2}
+.mapframe{margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid #dbe5ea;height:min(620px,76vh);min-height:440px;background:#e9edf2}
 .mapframe iframe{width:100%;height:100%;border:0;display:block}
-.full{display:inline-block;padding:10px 0;color:#1557b0;text-decoration:none;font-weight:500;white-space:nowrap}
+.full{display:inline-block;padding:10px 0;color:#0b6e7f;text-decoration:none;font-weight:500;white-space:nowrap}
 /* step path */
-.path{position:relative;margin-top:56px;padding-left:64px;border-left:2px dotted #aeb8c5;margin-left:18px}
+.path{position:relative;margin-top:56px;padding-left:64px;border-left:2px dotted #9fb3bd;margin-left:18px}
 .step{position:relative;padding:0 0 64px}.step:last-child{padding-bottom:8px}
-.dot{position:absolute;left:-84px;top:-2px;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #1b2430;display:flex;align-items:center;justify-content:center;font-size:14px}
+.dot{position:absolute;left:-84px;top:-2px;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #13212c;display:flex;align-items:center;justify-content:center;font-size:14px}
 .step h3{font-size:24px;letter-spacing:-.01em;font-weight:600;margin:0 0 8px;line-height:1.25}
 .step p{max-width:38em}
-.pass{display:inline-block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:14px;background:#eef4fd;color:#0f4f9c;padding:4px 10px;border-radius:8px}
+.pass{display:inline-block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:14px;background:#e3f2f1;color:#0a5a66;padding:4px 10px;border-radius:8px}
 /* next */
-.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin-top:44px;border-top:2px dotted #aeb8c5}
-.next div{position:relative;padding:34px 26px 0 0}.next span{position:absolute;top:-20px;left:0;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #1b2430;display:flex;align-items:center;justify-content:center;font-size:14px}
-.next b{display:block;font-size:19px;margin-bottom:6px}.next p{font-size:16px;color:#3a4553;margin:0}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;margin-top:44px;border-top:2px dotted #9fb3bd}
+.next div{position:relative;padding:34px 26px 0 0}.next span{position:absolute;top:-20px;left:0;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid #13212c;display:flex;align-items:center;justify-content:center;font-size:14px}
+.next b{display:block;font-size:19px;margin-bottom:6px}.next p{font-size:16px;color:#36454f;margin:0}
 .venues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:40px}
-.venue{border:1px solid #e3e7ee;border-radius:16px;padding:22px}
+.venue{border:1px solid #dbe5ea;border-radius:16px;padding:22px}
 .venue h3{font-size:19px;margin:0 0 6px}.venue p{font-size:15.5px;margin:0}
-.dark{background:#0f1622;color:#e8edf3;margin-top:104px;padding:88px 0}
-.dark h2{color:#fff}.dark .kick{color:#aab6c5}.dark a{color:#8cc0ff}
+.dark{background:#08161f;color:#e8edf3;margin-top:104px;padding:88px 0}
+.dark h2{color:#fff}.dark .kick{color:#aab6c5}.dark a{color:#7fe0c4}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px}
 .cols h3{font-size:20px;margin:0 0 10px;font-weight:600}.cols p{font-size:16.5px;color:#d3dbe5}
-footer{padding:64px 0 80px;font-size:14.5px;color:#56616f}footer p{max-width:62em}
+footer{padding:64px 0 80px;font-size:14.5px;color:#55636e}footer p{max-width:62em}
 footer p:first-child a{display:inline-block;padding:9px 0}
 @supports (min-height:100svh){.hero{min-height:100svh}}
 @media (max-width:640px){
@@ -103,20 +103,50 @@ footer p:first-child a{display:inline-block;padding:9px 0}
  .sec{padding-top:80px}.band,.dark{margin-top:80px;padding:68px 0}
  .wrap{padding:0 20px}
  .path{padding-left:40px;margin-left:18px}.dot{left:-60px}
- .next{border-top:0;border-left:2px dotted #aeb8c5;margin-left:18px;gap:0}.next div{padding:0 0 30px 40px}.next span{top:-6px;left:-20px}
+ .next{border-top:0;border-left:2px dotted #9fb3bd;margin-left:18px;gap:0}.next div{padding:0 0 30px 40px}.next span{top:-6px;left:-20px}
  .mapframe{min-height:480px;height:70svh}
  .finds b{font-size:38px}
  .hero>img.bg{object-position:80% 50%}
  .hero .ill{position:static;margin-top:28px;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* --- photographic layout (as on the sister page), cold tone --- */
+.hero{background:#08161f}
+.hero::before{background:linear-gradient(180deg,rgba(6,20,30,.55),rgba(6,20,30,.28) 45%,rgba(6,20,30,.66))}
+.hero h1{max-width:13em}
+.hero .sub{color:#dcebf0}.hero .who{color:#c4d6de}
+.badge{background:rgba(6,20,30,.55);border-color:rgba(200,235,240,.55)}
+.hero .ill{color:#bcd0d8}
+.bio{display:flex;gap:44px;flex-wrap:wrap;align-items:center}
+.bio>img{width:220px;height:220px;border-radius:50%;object-fit:cover;box-shadow:0 22px 48px -22px rgba(8,22,31,.45)}
+.bio>div{flex:1 1 420px}
+.photo{margin:56px 0 0}.photo img{width:100%;height:auto}
+.photo.tall{max-width:560px}
+.duo{display:grid;grid-template-columns:.64fr 1fr;gap:22px;margin-top:40px;align-items:start}
+@media (max-width:640px){.duo{grid-template-columns:1fr}}
+.duo figure{margin:0}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
+.trio figure{margin:0}.trio img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;box-shadow:0 18px 40px -24px rgba(8,22,31,.4)}
+.trio figcaption{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px;color:#55636e;margin-top:8px}
+.scene{position:relative;margin-top:104px;min-height:min(80vh,760px);background-size:cover;background-position:center;display:flex;align-items:flex-end;color:#fff;background-color:#08161f}
+.scene::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,30,0) 30%,rgba(6,20,30,.78) 100%)}
+.scene .wrap{position:relative;width:100%;padding-bottom:52px}
+.scene .big{font-size:clamp(24px,3.2vw,38px);font-weight:600;line-height:1.18;letter-spacing:-.015em;max-width:19em;margin:0 0 10px;text-shadow:0 2px 22px rgba(0,0,0,.45)}
+.scene small{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.02em;opacity:.9}
+@media (min-width:900px) and (hover:hover){.scene{background-attachment:fixed}}
+.scene.portrait{background-attachment:scroll!important;background-position:center 64%}
+.dark.sat{position:relative;background-size:cover;background-position:center}
+.dark.sat::before{content:"";position:absolute;inset:0;background:rgba(6,18,26,.84)}
+.dark.sat .wrap{position:relative}
+@media (max-width:640px){.scene{min-height:62svh;margin-top:80px}.scene .wrap{padding-bottom:36px}.bio>img{width:170px;height:170px}.photo{margin-top:40px}}
 </style>
 </head>
 <body>
 <main>
 
 <header class="hero" role="banner">
-<img class="bg" src="img/hero_canada_atlantic.jpg" width="2400" height="1350" alt="Illustration: a dark map of Canada and the North Atlantic, with three faint fans of lines spreading out to sea from a generic point on the east coast, suggesting possible launch directions">
+<img class="bg" src="img/hero_canada_atlantic.jpg" alt="Illustration: a dark map of Canada and the North Atlantic with faint launch-direction fans from a generic east-coast point">
 <h1>Where could Canada launch rockets?</h1>
 <p class="sub">An open, traceable tool to show which parts of Canada suit which kinds of launch, and why.</p>
 <p class="who">Aboud Beroual &middot; Aerospace engineering, Concordia University, Montr&eacute;al</p>
@@ -125,6 +155,13 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 <p class="ill">Illustration, not a result: launch-direction fans from a generic east-coast point. Map data: Natural Earth.</p>
 </header>
 
+<section class="sec" id="start"><div class="wrap bio">
+<img src="img/aboud.jpg" alt="Portrait of Aboud Beroual" width="440" height="440">
+<div><p class="kick">Where this started</p>
+<h2>From clean hydrogen flight to where rockets could fly from</h2>
+<p>I'm Aboud, an aerospace engineering student at Concordia. My first open project asked where solar farms could power clean hydrogen for airports, and taught me to build siting tools that anyone can check.</p>
+<p>This one asks a harder siting question: where in Canada could rockets launch, for which orbits, and why. <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">See the solar study &rarr;</a></p>
+</div></div></section>
 <section class="sec" id="question"><div class="wrap">
 <p class="kick">The question</p>
 <h2>Which parts of Canada suit which kinds of launch, and why?</h2>
@@ -141,6 +178,9 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 <div><b>69</b><p>siting factors in the taxonomy, sorted into 10 groups.</p></div>
 <div><b>22</b><p>case-study files on launch sites in Canada and abroad.</p></div>
 </div>
+
+<figure class="photo tall"><img class="shot" src="img/photo_churchill_launch_1968.jpg" width="1400" height="1750" loading="lazy" alt="Colour photograph from 1968: a sounding rocket climbs on a white smoke trail above the launch area of the Churchill Research Range, with spruce trees and a crane on the left">
+<figcaption class="cap">1968: a rocket launch at the Churchill Research Range, Manitoba. Canada has launched rockets before. Credit: Canadian Space Agency.</figcaption></figure>
 </div></section>
 
 <section class="sec" id="latitude"><div class="wrap">
@@ -175,6 +215,7 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 <div class="status"><p><b>As of 29 November 2026:</b> no launch law is in force. Spaceports are not on the list of projects that need a federal impact assessment under the Physical Activities Regulations.</p></div>
 </div></section>
 
+<section class="scene portrait" style="background-image:url(img/photo_poker_flat_aurora_launch_2023.jpg)" role="img" aria-label="A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023 &middot; NASA/Lee Wingfield"><div class="wrap"><p class="big">Northern ranges still launch research rockets, sometimes into the aurora.</p><small>A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023 &middot; NASA/Lee Wingfield</small></div></section>
 <section class="band" id="factors"><div class="wrap">
 <p class="kick">The factor taxonomy</p>
 <h2>69 things that make a place good or bad for a spaceport</h2>
@@ -280,6 +321,13 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 <p>No current launch-site proposals in Manitoba (including Churchill), Saskatchewan, Nunavut, Goose Bay or Quebec were found in searches up to 29 November 2026.</p>
 <p class="lesson"><b>Lesson:</b> today's proposals are on the Atlantic coast; the tool will show whether that is the only good choice.</p></article>
 </div>
+<div class="duo">
+<figure><img class="shot" src="img/photo_churchill_aerobee_1968.jpg" width="1100" height="1375" loading="lazy" alt="Black-and-white photograph from 1968: a rocket leaves the tall Aerobee launch tower at Churchill in a column of smoke">
+<figcaption class="cap">1968: a rocket leaves the Aerobee launcher at Churchill. Credit: Canadian Space Agency.</figcaption></figure>
+<figure><img class="shot" src="img/photo_churchill_console_1968.jpg" width="1400" height="1120" loading="lazy" alt="Black-and-white photograph from 1968: the mission control console in the Churchill blockhouse, with dials, switches, telephones and two empty chairs">
+<figcaption class="cap">1968: the mission control console in the blockhouse. Credit: Churchill Research Range, via the Canadian Space Agency.</figcaption></figure>
+</div>
+
 
 <h3 class="grp">Analogues abroad</h3>
 <div class="cases">
@@ -363,7 +411,7 @@ footer p:first-child a{display:inline-block;padding:9px 0}
 
 <footer><div class="wrap">
 <p><a href="https://github.com/abboudberoual/canadian-spaceport-siting">Code, notes and references</a> &middot; <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/HYPOTHESIS.md">Pre-registration</a> &middot; <a href="https://github.com/abboudberoual/canadian-spaceport-siting/blob/main/figures/CREDITS.md">Figure and image credits</a> &middot; <a href="https://abboudberoual.github.io/alphaearth-airport-solar/">Sister study</a></p>
-<p>Code: MIT. Text and figures: CC BY 4.0 unless a credited source says otherwise. The hero image is an original illustration made with code from Natural Earth data (public domain); its launch-direction fans are illustrative, not computed. Map tiles: &copy; OpenStreetMap contributors, &copy; CARTO; map library: Leaflet.</p>
+<p>Code: MIT. Text and figures: CC BY 4.0 unless a credited source says otherwise. The hero image is an original illustration made with code from Natural Earth data (public domain). Photos: Canadian Space Agency (reproduced for non-commercial educational use with credit) and NASA. Full credits in figures/CREDITS.md. Map tiles: &copy; OpenStreetMap contributors, &copy; CARTO; map library: Leaflet.</p>
 <p>Personal student research at Concordia University, not affiliated with or endorsed by any organisation named on this page. Page content checked as of 29 November 2026.</p>
 </div></footer>
 </main>
