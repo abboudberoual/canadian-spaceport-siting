@@ -120,3 +120,4 @@ Every factual sentence on `docs/index.html` and `docs/map.html`, with its source
 
 ## Chart-room redesign (30 Nov 2026)
 Layout and style only (see ops/STYLE.md); no new factual claims. Ledger latitudes are rounded from docs/data/sites.json (approximate positions from the case files). Andøya text in the ledger note repeats C23 and C26 (confirmed). Hero cartouche "Planned grid: 1 km cells, EPSG:3979" is the project's own plan (analysis/METHOD.md).
+Timeline entries now link to the source the red team used for each claim (review/factcheck_2026-11-29.md, C8–C17, C20). The taxonomy list shows each factor's role from research/TAXONOMY.md.
