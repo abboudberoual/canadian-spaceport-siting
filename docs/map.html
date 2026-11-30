@@ -31,6 +31,7 @@ aside{width:320px;max-width:100%;border-right:1px solid #e3e7ee;display:flex;fle
 body.embed header,body.embed aside{display:none}
 body.embed .wrap{height:100%}body.embed #map{min-height:100%;flex:1 1 100%}
 @media (max-width:760px){aside{width:100%;border-right:0;max-height:40vh}#map{min-height:56vh}}
+.basetiles{filter:grayscale(1) sepia(.18) hue-rotate(155deg) saturate(1.4) brightness(1.04) contrast(.92)}
 </style>
 </head>
 <body>
@@ -39,7 +40,7 @@ body.embed .wrap{height:100%}body.embed #map{min-height:100%;flex:1 1 100%}
 <aside>
 <p class="kick">Sites</p>
 <div class="list" id="list" role="list"></div>
-<div class="credits">Approximate locations from the project's case-study files, not surveyed pad positions. Andøya and Space Hub Sutherland are not mapped: no checked coordinates yet. Base map &copy; OpenStreetMap contributors, &copy; CARTO. Library: Leaflet.</div>
+<div class="credits">Approximate locations from the project's case-study files, not surveyed pad positions. Andøya and Space Hub Sutherland are not mapped: no checked coordinates yet. Base map &copy; OpenStreetMap contributors. Library: Leaflet.</div>
 </aside>
 <div id="map" role="region" aria-label="Map of case-study launch sites"><div class="note" id="note">Loading map&hellip;</div></div>
 </div>
@@ -62,9 +63,11 @@ body.embed .wrap{height:100%}body.embed #map{min-height:100%;flex:1 1 100%}
     if (typeof L !== "undefined") {
       note.remove();
       map = L.map("map", { worldCopyJump: true, scrollWheelZoom: !EMBED, fadeAnimation: false }).setView([45, -40], 2);
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-        subdomains: "abcd", maxZoom: 12,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+      // CARTO now requires an API key, so use OpenStreetMap's standard tiles (attribution required; light use only),
+      // toned to the page's cold palette with a CSS filter.
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 12, className: "basetiles",
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       }).addTo(map);
       sites.forEach((s) => {
         const m = L.circleMarker([s.lat, s.lon], { radius: 8, color: "#fff", weight: 2, fillColor: COL[s.group], fillOpacity: 1 })
