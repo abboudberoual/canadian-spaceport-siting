@@ -1,0 +1,152 @@
+[
+ {
+  "file": "hero_churchill_hudson_bay_ice.jpg",
+  "place": "Churchill, Manitoba, and the Hudson Bay ice edge in June",
+  "center": [
+   -93.82,
+   58.76
+  ],
+  "size_km": [
+   36,
+   18
+  ],
+  "windows": [
+   [
+    "2024-06-05",
+    "2024-06-30"
+   ],
+   [
+    "2025-06-05",
+    "2025-06-30"
+   ]
+  ],
+  "n_images": 9,
+  "vis_max": 4200,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ },
+ {
+  "file": "wide_canso_nova_scotia_winter.jpg",
+  "place": "Canso, Nova Scotia, late winter",
+  "center": [
+   -61.03,
+   45.32
+  ],
+  "size_km": [
+   30,
+   15
+  ],
+  "windows": [
+   [
+    "2025-02-15",
+    "2025-03-31"
+   ],
+   [
+    "2024-02-15",
+    "2024-03-31"
+   ]
+  ],
+  "n_images": 5,
+  "vis_max": 3800,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ },
+ {
+  "file": "wide_st_lawrence_nl.jpg",
+  "place": "St. Lawrence, Newfoundland, early spring",
+  "center": [
+   -55.39,
+   46.92
+  ],
+  "size_km": [
+   30,
+   15
+  ],
+  "windows": [
+   [
+    "2025-03-01",
+    "2025-04-20"
+   ],
+   [
+    "2024-03-01",
+    "2024-04-20"
+   ]
+  ],
+  "n_images": 27,
+  "vis_max": 3800,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ },
+ {
+  "file": "wide_andoya_norway_winter.jpg",
+  "place": "And\u00f8ya, northern Norway, March\u2013April",
+  "center": [
+   16.02,
+   69.29
+  ],
+  "size_km": [
+   30,
+   15
+  ],
+  "windows": [
+   [
+    "2025-03-10",
+    "2025-04-20"
+   ],
+   [
+    "2024-03-10",
+    "2024-04-20"
+   ]
+  ],
+  "n_images": 39,
+  "vis_max": 4500,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ },
+ {
+  "file": "wide_kodiak_narrow_cape.jpg",
+  "place": "Narrow Cape, Kodiak Island, Alaska, early spring",
+  "center": [
+   -152.34,
+   57.43
+  ],
+  "size_km": [
+   30,
+   15
+  ],
+  "windows": [
+   [
+    "2025-03-01",
+    "2025-04-15"
+   ],
+   [
+    "2024-03-01",
+    "2024-04-15"
+   ]
+  ],
+  "n_images": 10,
+  "vis_max": 4000,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ },
+ {
+  "file": "wide_esrange_sweden_winter.jpg",
+  "place": "Esrange, near Kiruna, Sweden, late winter",
+  "center": [
+   21.1,
+   67.89
+  ],
+  "size_km": [
+   30,
+   15
+  ],
+  "windows": [
+   [
+    "2025-03-15",
+    "2025-04-25"
+   ],
+   [
+    "2024-03-15",
+    "2024-04-25"
+   ]
+  ],
+  "n_images": 40,
+  "vis_max": 4800,
+  "source": "Copernicus Sentinel-2 SR (harmonized), Cloud Score+ masked median, via Google Earth Engine"
+ }
+]

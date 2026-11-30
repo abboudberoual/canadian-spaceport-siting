@@ -1,4 +1,6 @@
 # Earth Engine export of the website's wide satellite scenes (run in Colab after ee.Initialize).
+# Thumbnails are fetched in the browser (earthengine.googleapis.com tab) and saved to Downloads;
+# fetching them with urllib from Colab returned blank images in our runs.
 # Cool-toned palette on purpose: late-winter / spring-ice composites at northern launch sites.
 # Sentinel-2 SR harmonized, Cloud Score+ mask (cs_cdf >= 0.6), per-pixel median over the window.
 import ee, json, io, zipfile, urllib.request, math
@@ -27,11 +29,13 @@ def composite(region, windows, vmax):
     cs = ee.ImageCollection('GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED')
     col = None
     for s, e in windows:
+        # Link Cloud Score+ per window BEFORE merging: merge rewrites system:index, which linkCollection
+        # matches on, so linking after the merge masks every pixel (that bug produced all-black images).
         c = (ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED').filterBounds(region).filterDate(s, e)
-             .filter(ee.Filter.lt('CLOUDY_PIXEL_PERCENTAGE', 60)))
+             .filter(ee.Filter.lt('CLOUDY_PIXEL_PERCENTAGE', 60))
+             .linkCollection(cs, ['cs_cdf']).map(lambda i: i.updateMask(i.select('cs_cdf').gte(0.6))))
         col = c if col is None else col.merge(c)
     n = col.size()
-    col = col.linkCollection(cs, ['cs_cdf']).map(lambda i: i.updateMask(i.select('cs_cdf').gte(0.6)))
     img = col.median().select(['B4', 'B3', 'B2']).visualize(min=60, max=vmax, gamma=1.25)
     return img, n
 
@@ -41,7 +45,7 @@ def run(extra_urls=()):
         for name, lon, lat, w, h, wins, vmax, place in SCENES:
             r = box(lon, lat, w, h)
             img, n = composite(r, wins, vmax)
-            url = img.getThumbURL({'region': r, 'dimensions': 2400, 'format': 'jpg'})
+            url = img.getThumbURL({'region': r, 'dimensions': 2400, 'format': 'jpg', 'crs': 'EPSG:3857'})
             z.writestr(name + '.jpg', urllib.request.urlopen(url, timeout=300).read())
             meta.append({'file': name + '.jpg', 'place': place, 'center': [lon, lat], 'size_km': [w, h],
                          'windows': wins, 'n_images': n.getInfo(), 'vis_max': vmax,

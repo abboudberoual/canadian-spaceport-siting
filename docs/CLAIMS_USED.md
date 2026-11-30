@@ -114,3 +114,6 @@ Every factual sentence on `docs/index.html` and `docs/map.html`, with its source
 | "Northern ranges still launch research rockets, sometimes into the aurora." / "A NASA sounding rocket leaves Poker Flat Research Range, Alaska, 8 November 2023" | NASA image WFF-2023-080-157 caption (launched into aurora, Nov. 8, 2023). |
 | "Today, Canada's launch proposals sit on the Atlantic coast." | C18, C20, C22 (confirmed): Canso NS and St. Lawrence NL; none found elsewhere. |
 | Bio: aerospace engineering student at Concordia; earlier open solar-siting project | Author's own statement; sister project page. |
+| "Seen from orbit, the Gulf of St. Lawrence under the northern lights." / "International Space Station, 4 January 2025 (iss072e451060)" | NASA image caption: aurora photographed from the ISS above Canada's Gulf of St. Lawrence, Jan. 4, 2025. |
+| "A second proposal, on Newfoundland's south coast." | C20 (confirmed): NordSpace, St. Lawrence NL. |
+| Satellite captions (place, season, Sentinel-2 composite) | analysis/ee_scenes.py and data/scenes_meta.json (date windows and image counts). |
