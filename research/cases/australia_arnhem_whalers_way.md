@@ -9,10 +9,10 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 - Dec 2018: Whalers Way announced; Aug 2019 SA "major development" status; 14 Jul 2021 Australian Space Agency facility approval [wikipedia2026whalers]
 - 16 Sep 2021: TiSPACE Hapith I suborbital test fails at ignition, fire on Pad 1 (contained) [wikipedia2026whalers]
 - 26/27 Jun, 6 Jul, 11 Jul 2022: three NASA sounding-rocket (suborbital) launches from Arnhem [wikipedia2026arnhem]
-- ~29 Oct 2024: federal environmental (EPBC Act) approval for Whalers Way announced [acf2024rockets]
+- ~29 Oct 2024: federal environmental (EPBC Act) approval for Whalers Way announced [acf2024rockets] (seen by the red team in a search result only, not re-opened)
 - 9 Dec 2024: ELA announces immediate closure of Arnhem and move to Weipa, Queensland [australianaviation2024ela]
 - 2025: Bowen, Queensland (Gilmour Space) – Australia's only 2025 orbital attempt, failed [wikipedia2025spaceflight]
-- Sep 2026: SA Native Vegetation Council refuses heritage-agreement change needed to build Whalers Way, as the land is a recognised conservation area [wikipedia2026whalers]
+- Sep 2026: South Australia's Native Vegetation Council refused to vary the 1987 heritage agreement Southern Launch needed to clear vegetation, as the land is a recognised conservation area; officials left room for a modified proposal [wikipedia2026whalers; martincid2026australia]
 
 ## Site rationale (why there)
 - Arnhem: near-equatorial (12°S) for low-inclination/GTO access; ocean downrange (rationale beyond latitude: UNVERIFIED) [wikipedia2026arnhem]
@@ -41,7 +41,7 @@ Federal: Australian Space Agency facility licence (Space (Launches and Returns) 
 
 ## Lessons learned for Canada
 1. Even with a willing Indigenous landlord (Gumatj), a multi-layer land-council process can take longer than investors tolerate; agree consultation timelines and capacity funding up front [australianaviation2024ela].
-2. Federal approval does not end the process: a state-level conservation body blocked Whalers Way two years after federal approval [wikipedia2026whalers; acf2024rockets].
+2. Federal approval does not end the process: two years after federal approval a state-level conservation body refused the heritage-agreement variation Whalers Way needed, though a modified proposal remains possible [wikipedia2026whalers; martincid2026australia; acf2024rockets].
 3. Siting in critical habitat of an endangered species invites sustained NGO opposition; habitat screening should be an early exclusion criterion in Canada's siting tool (**Opinion**).
 
 ## Transferability to Canada: 4 / 5 (Opinion)

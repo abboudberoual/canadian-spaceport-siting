@@ -7,7 +7,7 @@ Draft 2026-11-29. Factor IDs refer to `research/TAXONOMY.md`; must agree with `H
 **Proposal (Opinion).** Use a 1 km square grid in the Canada Atlas Lambert projection (EPSG:3979) for Canada. For the backtest regions (contiguous US + Alaska, Europe) use the same 1 km cell in a regional equal-area projection (exact projection: open decision).
 
 Reasons:
-- A 1 km cell is 100 ha (**Estimate**): it holds the Canso developed footprint (13.5 or 20 ha, `mls2018canso`; TAXONOMY Conflict 2) and is smaller than Canso's 2 km countdown exclusion radius (`mls2018registration`).
+- A 1 km cell is 100 ha (**Estimate**): it holds the Canso developed footprint (13.5 or 20 ha, `mls2018canso`; TAXONOMY Conflict 2) and is smaller than Canso's 2 km countdown exclusion radius (`mls2018canso`).
 - EPSG:3979 is MRDEM-30's native projection (CATALOG §2). It is conformal, not equal-area, so areas (G1, P2) are computed from the fine inputs.
 - Fine inputs (30 m slope, 100 m population) are summarised per cell as "fraction excluded" and "largest unmasked patch". ERA5 (about 31 km) is interpolated and read as a regional value.
 - The corridor test (§d) runs on a coarser seed grid (size: open decision); 1 km cells inherit their seed's result.
@@ -19,7 +19,7 @@ The pattern follows the AlphaEarth airport study (population, protected areas, w
 | Mask | Rule (proposal) | Basis | Data |
 |---|---|---|---|
 | Water (G5) | Cell is mostly surface water | Airport study pattern | JRC GSW (EE) |
-| Population near pad (S2, R3) | Any inhabited land within the pad hazard radius | QD tables `faa2026tables`, `tc2025application`; Canso 2 km radius accepted by TC `mls2018registration` | GHS-POP; StatCan Ecumene (≥ 0.4 persons/km² = inhabited) |
+| Population near pad (S2, R3) | Any inhabited land within the pad hazard radius | QD tables `faa2026tables`, `tc2025application`; Canso 2 km radius accepted by TC `mls2018canso` | GHS-POP; StatCan Ecumene (≥ 0.4 persons/km² = inhabited) |
 | Protected area under pad (E1) | Pad cell overlaps a protected area | `canada2019physical`; Opinion | CPCAD (Canada), WDPA (backtest) |
 | Slope (G2) | Slope above threshold over most of the cell | No spaceport threshold found; only the 2.9° transporter ramp `spacex2025falcon` | MRDEM-30 / NRCan CDEM |
 | Land area (G1) | Largest unmasked patch below a minimum area | QD-derived minimum (Opinion, geo notes) | Derived |
@@ -50,15 +50,15 @@ Goal: for each seed cell and orbit class, decide whether at least one safe launc
 
 1. **Azimuths.** For each target inclination, compute both inertial azimuths from cos i = cos φ · sin Az (`martinezsanchez2005performanceb`), then correct to flown azimuth by removing Earth's rotation from the velocity vector (`orbiterwiki2026launch`). Suborbital: sample 0–360°.
 2. **Corridor.** Along a geodesic centreline, build an Appendix-A-style corridor (`faa2026method`): near-field exclusion zone from the vehicle-class exclusion distance (3.30–12.86 nm) and dispersion radius (1.20–2.14 nm), segments at 10 and 100 nm, then a far field to a cap. The regulatory corridor runs to 5 000 nm or until the impact point leaves Earth (`faa2026launchcorridor`); without a trajectory the cap is a vehicle-class parameter. Sensitivity: Wu's ±5°, 7.5°, 10° buffers (`wu2024spaceport`).
-3. **Drop zone** on the centreline at the precedent range (just over 2 000 km, Canso 2018, `mls2018registration`), required to be on water or uninhabited land (cf. `asa2019flight`).
+3. **Drop zone** on the centreline at the precedent range (just over 2 000 km, Canso 2018, `mls2018canso`), required to be on water or uninhabited land (cf. `asa2019flight`).
 4. **Feasible** if the near-field zone has no inhabited land (exclusion needed wherever 1×10⁻⁴ is exceeded with one person in the open, `faa2026launchcorridor`) and the drop zone is clear. Empty land counts (Plesetsk, `wikipedia2026plesetsk`).
 5. **Scores**: fan width = feasible share of the class's azimuth range (O5); GHS-POP people in the best azimuth's far field (S1); foreign land areas crossed, a proxy for FIRs (S7); protected area under the near field (E2).
 6. **Not a licensing Ec**: that needs failure probabilities and casualty areas (`faa2000expected`); S1 is a screening proxy.
-7. **Validate first**: Canso must show a southward Atlantic fan (`mls2018registration`), Andøya about −60° to +5° (`andoyandefficient`), Kodiak about 59–110° (`faa2024pacific`).
+7. **Validate first**: Canso must show a southward Atlantic fan (`mls2018canso`), Andøya about −60° to +5° (`andoyandefficient`), Kodiak about 59–110° (`faa2024pacific`).
 
 ## (e) Weather availability from ERA5 in Earth Engine
 
-Use `ECMWF/ERA5/HOURLY` in EE (about 31 km, 1940 to near real time; CATALOG §8). The geo notes recommend 1991–2020 as the reference period. An hour counts as available only if every rule below passes. The monthly share of available hours, the annual mean and the worst month are the outputs.
+Use `ECMWF/ERA5/HOURLY` in EE (about 31 km, 1940 to near real time; dataset ID and end date not yet verified; CATALOG §8). The geo notes recommend 1991–2020 as the reference period. An hour counts as available only if every rule below passes. The monthly share of available hours, the annual mean and the worst month are the outputs.
 
 | Rule | ERA5 band (EE) | Illustrative threshold (heritage, not Canadian law) |
 |---|---|---|

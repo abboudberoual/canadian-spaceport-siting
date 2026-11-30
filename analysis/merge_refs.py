@@ -14,7 +14,7 @@ for f in frags:
 (root / "lit/refs.bib").write_text("\n\n".join(e for e, _ in entries.values()) + "\n", encoding="utf-8")
 no_link = [k for k, (e, _) in entries.items() if not re.search(r"\b(url|doi)\s*=", e, re.I)]
 rows, cols = [], ["key","theme","method","data","region","finding","quality","relevance"]
-for f in sorted(glob.glob(str(root / "**/lit_matrix_fragment.csv"), recursive=True)):
+for f in sorted(glob.glob(str(root / "**/*lit_matrix_fragment.csv"), recursive=True)):
     with open(f, encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             rows.append({c: r.get(c, "") for c in cols})

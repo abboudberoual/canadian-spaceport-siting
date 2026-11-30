@@ -6,15 +6,15 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 - Operator: Brazilian Air Force; Brazilian Space Agency (AEB) also listed as owner [wikipedia2026alcantara]
 
 ## Timeline
-- 1980: military government relocates >300 families inland [wikipedia2026alcantara]; 312 families from 32 communities evicted [socioambientalndhistoric; brasildefato2025corte]
+- 1980: military government relocates >300 families inland [wikipedia2026alcantara]; 312 families from 32 communities evicted [socioambiental2024historic; brasildefato2025corte]
 - 1982: construction begins [wikipedia2026alcantara]
 - 2 Nov 1997, 11 Dec 1999: VLS-1 V01 and V02 orbital attempts fail [wikipedia2026alcantara]
 - 22 Aug 2003: VLS-1 V03 explodes on pad, killing 21 [wikipedia2026alcantara]
 - 2000: earlier US safeguards deal blocked by Brazil's Congress over sovereignty [unavndbrazil]
 - Mar 2019: Brazil–US Technology Safeguards Agreement (TSA) signed; approved by Chamber (22 Oct) and Senate (12 Nov) [unavndbrazil]; promulgated Feb 2020 per a reference title [wikipedia2026alcantara]
 - 2020: plan to expand base by >12,000 ha announced [wikipedia2026alcantara]
-- 2023: Brazil publicly apologises at Inter-American Court hearing [socioambientalndhistoric; wikipedia2026alcantara]
-- 21 Nov 2024: Inter-American Court judgment *Quilombola Communities of Alcântara v. Brazil* (Series C No. 548) [corteidh2024quilombola]; announced 13 Mar 2025 [brasildefato2025corte]
+- 2023: Brazil publicly apologises at Inter-American Court hearing [socioambiental2024historic; wikipedia2026alcantara]
+- 21 Nov 2024: Inter-American Court judgment *Quilombola Communities of Alcântara v. Brazil* (Series C No. 548) dated; notified and made public 13 Mar 2025. Brazil was found internationally responsible (it had partially acknowledged responsibility) [corteidh2024quilombola; corteidh2025press; brasildefato2025corte]
 - 22 Dec 2025: Innospace (S. Korea) HANBIT-Nano, first commercial orbital attempt, fails [wikipedia2026alcantara]
 
 ## Site rationale (why there)
@@ -38,8 +38,8 @@ Orbital launches 2024: 0; 2025: 1 (failure) [wikipedia2024spaceflight; wikipedia
 
 ## Environmental and community issues
 - Quilombolas (descendants of people who escaped slavery) displaced; fishing livelihoods disrupted, malnutrition reported [wikipedia2026alcantara; unavndbrazil]
-- Court found violations of collective property, movement, housing, food, education, culture and **free, prior and informed consultation** [socioambientalndhistoric]
-- Orders: compensation, completion of titling of ~78,000 ha (an English translation says "78.1 hectares" – sources differ), removal of invaders, US$4 M to associations, public apology act, permanent dialogue table [brasildefato2025corte; socioambientalndhistoric]
+- Court found violations of collective property, movement, housing, food, education, culture and **free, prior and informed consultation** [socioambiental2024historic]
+- Orders: compensation, completion of titling of ~78,000 ha (an English translation says "78.1 hectares" – sources differ), removal of invaders, US$4 M to associations, public apology act, permanent dialogue table [brasildefato2025corte; socioambiental2024historic]
 - 171 quilombola communities in Alcântara [brasildefato2025corte]
 - US House Democrats introduced a resolution urging Brazil to respect quilombola rights [unavndbrazil]
 
@@ -56,4 +56,4 @@ Military-run site; foreign (US-component) launchers require the bilateral TSA, a
 Geography (equatorial) and military governance do not transfer, but the community-rights and consultation lessons are among the most relevant of any case for Canada.
 
 ## References (keys)
-wikipedia2026alcantara; socioambientalndhistoric; brasildefato2025corte; corteidh2024quilombola; unavndbrazil; riotimes2025brazil; wikipedia2024spaceflight; wikipedia2025spaceflight
+wikipedia2026alcantara; socioambiental2024historic; brasildefato2025corte; corteidh2024quilombola; unavndbrazil; riotimes2025brazil; wikipedia2024spaceflight; wikipedia2025spaceflight

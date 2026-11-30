@@ -36,8 +36,8 @@ eccndlightning,weather,climatology map,CLDN 1999-2018,Canada,"Lightning density 
 ecc2023lightning,weather,dataset,CLDN gridded flashes,Canada,"Open 2.5 km lightning flash density grids are available every 10 minutes from 2023.",2,3
 nrcanndhrdem,geography,dataset,lidar and satellite DEM,Canada,"Open 1-2 m elevation models cover southern Canada with mostly surface models in the north.",2,3
 nrcan2020seismic,geography,dataset,seismic hazard model,Canada,"Building-code seismic hazard values at 2% in 50 years are available by map and site tool.",3,3
-nrcanndnrwn,geography,dataset,rail network vectors,Canada,"Open national rail network vectors give tracks, stations and crossings for access analysis.",2,3
-eccndclimate,weather,dataset,station climate normals,Canada,"Station climate normals for 1991-2020 and earlier periods provide temperature, wind, precipitation and visibility.",2,3
-ecmwfndera5,weather,reanalysis dataset,ERA5,Global,"Hourly 0.25 degree winds and temperatures on 37 pressure levels since 1940 enable upper-air availability climatologies.",3,3
+nrcan2021nrwn,geography,dataset,rail network vectors,Canada,"Open national rail network vectors give tracks, stations and crossings for access analysis.",2,3
+eccndcanadian,weather,dataset,station climate normals,Canada,"Station climate normals for 1991-2020 and earlier periods provide temperature, wind, precipitation and visibility.",2,3
+ecmwfndera5b,weather,reanalysis dataset,ERA5,Global,"Hourly 0.25 degree winds and temperatures on 37 pressure levels since 1940 enable upper-air availability climatologies.",3,3
 eccndice,climate,dataset,ice charts and SAR,Atlantic Canada,"Median sea-ice seasons range from winter-only in the Gulf to late June along the Labrador coast.",2,3
-statcan2021census,geography,dataset,2021 census,Canada,"Census profiles give labour, commuting and housing data at fine geographic levels for workforce scoring.",2,2
+statcan2022profile,geography,dataset,2021 census,Canada,"Census profiles give labour, commuting and housing data at fine geographic levels for workforce scoring.",2,2

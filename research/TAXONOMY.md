@@ -99,7 +99,7 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 - **Thresholds / scoring in literature.** If the target i < φ, the azimuth equation has no solution, so no direct launch exists (**Fact** `orbiterwiki2026launch`). Distance to equator gets 24.5 % local weight under Technical in `oz2022decision`; "near equatorial" 9.4 % in `perwitasari2019indonesia`. `finger2010spaceport` found no clear latitude–payload correlation over 2000–2009.
 - **Role.** EXCLUDE for a class whose target inclination is below φ (e.g. Churchill cannot reach 51.6° directly). Otherwise the latitude effect is scored through O2–O4, not separately, to avoid double counting (Opinion).
 - **Data.** Computed from the grid.
-- **Canadian specifics.** Canso pad centre 45°18'37.40"N, 060°59'35.85"W (**Fact** `mls2018registration`). MLS advertises 45° minimum LEO, 90° polar and 98° SSO (**Fact** `mls2026spaceport`). Churchill is on the "59th parallel" (`pc2026churchill`).
+- **Canadian specifics.** Canso pad centre 45°18'37.40"N, 060°59'35.85"W (**Fact** `mls2018canso`). MLS advertises 45° minimum LEO, 90° polar and 98° SSO (**Fact** `mls2026spaceport`). Churchill is on the "59th parallel" (`pc2026churchill`).
 - **Flags.** Churchill 58.7° is `UNVERIFIED` to the decimal (orbital notes); the case summary gives 58.73 (see Conflicts).
 
 ### O2 Earth-rotation velocity gain
@@ -135,7 +135,7 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 - **Thresholds.** An overflight exclusion zone is required wherever 1×10⁻⁴ would be exceeded with one person in the open (**Fact** `faa2026launchcorridor`). Fan width itself: no published threshold.
 - **Role.** EXCLUDE a cell for a class if no feasible azimuth exists; SCORE by fan width and by the exposure of the best azimuth (S1). Method in `analysis/METHOD.md` §d.
 - **Data.** Natural Earth admin-0 (coast/land), GHS-POP 100 m (EE), StatCan 2021 Ecumene ("inhabited" = ≥0.4 persons/km²), GEBCO_2026 (CATALOG §1, §6).
-- **Canadian specifics.** Canso: southerly polar/SSO azimuths (≈180–191°) over open Atlantic; MLS's 2018 registration describes all trajectories heading south toward the Caribbean (**Fact** `mls2018registration`); trajectory about 181° from true north (**Fact** `mls2018canso`). A northerly SSO azimuth (≈349°) would cross Cape Breton, the Gulf of St Lawrence and Quebec/Labrador (**Opinion**, needs GIS). Churchill northward (≈344–360°) crosses Hudson Bay, Nunavut, Arctic Ocean; southward crosses Manitoba and the US (**Opinion**). Benchmarks: Andøya azimuths −60° to +5° → 90–110.6° (**Fact** `andoyandefficient`); Electron LC-1 39–120°, LC-2 38–60° inclinations (**Fact** `rocketlabndelectron`); Kodiak markets the "largest launch azimuth range" (`aac2026spaceports`).
+- **Canadian specifics.** Canso: southerly polar/SSO azimuths (≈180–191°) over open Atlantic; MLS's 2018 registration describes all trajectories heading south toward the Caribbean (**Fact** `mls2018canso`); trajectory about 181° from true north (**Fact** `mls2018canso`). A northerly SSO azimuth (≈349°) would cross Cape Breton, the Gulf of St Lawrence and Quebec/Labrador (**Opinion**, needs GIS). Churchill northward (≈344–360°) crosses Hudson Bay, Nunavut, Arctic Ocean; southward crosses Manitoba and the US (**Opinion**). Benchmarks: Andøya azimuths −60° to +5° → 90–110.6° (**Fact** `andoyandefficient`); Electron LC-1 39–120°, LC-2 38–60° inclinations (**Fact** `rocketlabndelectron`); Kodiak markets the "largest launch azimuth range" (`aac2026spaceports`).
 - **Flags.** Greenland, US and Saint-Pierre-et-Miquelon overflight `UNVERIFIED` (GIS task). US overflight coordination `UNVERIFIED`.
 
 ### O6 Launch-window and node geometry
@@ -167,26 +167,26 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 ### S2 Pad hazard area and residential setback
 - **Definition.** Distance from pad and propellant storage to the public, set by explosive quantity-distance (QD) and countdown exclusion zones.
 - **Thresholds.** Part 420 Appendix E TNT equivalence: LO₂/RP-1 20 % up to 500 000 lb + 10 % above; LO₂/LH₂ greater of 8·W^(2/3) or 14 %; N₂O₄/UDMH+N₂H₄ 10 %. Public-area distance (Div 1.1): 1 250 ft for 450–30 000 lb NEW; 40·NEW^(1/3) for 30 000–100 000 lb; 2.42·NEW^0.577 for 100 000–250 000 lb; 50·NEW^(1/3) above (**Fact** `faa2026tables`). TC draft metric relation −251.7 + 118.8·ln(NEQ), NEQ 204–227 477 kg (**Fact** `tc2025application`).
-- **Worked example.** Canso 2018 vehicle → NEW ≈ 103 800 lb → public-area distance ≈ 580 m (**Estimate**, orbital notes §3.4). Actual Canso final-countdown exclusion radius was 2 km, accepted by TC; nearest residence ≈ 3 km, opposite the trajectory (**Fact** `mls2018registration`). Case file: residents within 3–4 km are a real constraint (`petracek2026canso`).
+- **Worked example.** Canso 2018 vehicle → NEW ≈ 103 800 lb → public-area distance ≈ 580 m (**Estimate**, orbital notes §3.4). Actual Canso final-countdown exclusion radius was 2 km, accepted by TC; nearest residence ≈ 3 km, opposite the trajectory (**Fact** `mls2018canso`). Case file: residents within 3–4 km are a real constraint (`petracek2026canso`).
 - **Role.** EXCLUDE cells with inhabited land within a vehicle-class radius (radius is an open decision; see METHOD).
 - **Data.** GHS-POP; Ecumene.
 - **Flags.** DESR 6055.09 and NASA-STD-8719.12 K-factors not extracted (`UNVERIFIED`). Geo notes said Part 420 tables were not opened; the orbital notes did open them (see Conflicts).
 
 ### S3 Stage and fairing drop zones
 - **Definition.** Areas where spent stages and fairings fall on nominal flights.
-- **Facts.** 2018 Canso design dropped first stage and fairing just over 2 000 km south, no recovery (`mls2018registration`). Australia defines drop zones as 3-sigma (0.997) footprints; no launch if anyone may be inside the 1×10⁻⁶ individual-risk contour (`asa2019flight`).
+- **Facts.** 2018 Canso design dropped first stage and fairing just over 2 000 km south, no recovery (`mls2018canso`). Australia defines drop zones as 3-sigma (0.997) footprints; no launch if anyone may be inside the 1×10⁻⁶ individual-risk contour (`asa2019flight`).
 - **Role.** SCORE inside O5: a feasible azimuth must have open water or empty land at drop-zone range (Opinion).
 - **Data.** GEBCO, Natural Earth admin-0.
 - **Case lesson.** Plesetsk sustains high-inclination launches with northward drop zones over sparse land (`wikipedia2026plesetsk`); Wenchang was built coastal so debris falls at sea (`wikipedia2026wenchang`); Xichang has recurring debris falls near populated areas (gov_summary.csv).
 
 ### S4 Toxic propellant dispersion
-- **Facts.** §450.139 requires a toxic release hazard analysis; thresholds must be "accepted by the Administrator", no specific AEGL/ERPG mandated; kerosene exempt by default (`faa2026toxic`). US ranges use REEDM and LATRA with statistical then measured winds (`nrc2000streamlining`). Canso 2018 upper stage used NTO/UDMH; payloads may carry hydrazine/MMH (`mls2018registration`). TC draft requires toxic hazard areas with evacuation plans or met constraints (`tc2025application`).
+- **Facts.** §450.139 requires a toxic release hazard analysis; thresholds must be "accepted by the Administrator", no specific AEGL/ERPG mandated; kerosene exempt by default (`faa2026toxic`). US ranges use REEDM and LATRA with statistical then measured winds (`nrc2000streamlining`). Canso 2018 upper stage used NTO/UDMH; payloads may carry hydrazine/MMH (`mls2018canso`). TC draft requires toxic hazard areas with evacuation plans or met constraints (`tc2025application`).
 - **Role.** CONTEXT, applied as a propellant-class scenario multiplier on S2 (Opinion, orbital notes).
 - **Case lesson.** Baikonur UDMH drop-zone contamination: prefer non-toxic propellants (gov_summary.csv; Opinion in case file).
 - **Flags.** Hydrazine/N₂O₄ AEGL values `UNVERIFIED`.
 
 ### S5 Airspace conflict and air-traffic disruption
-- **Facts.** Aircraft hazard areas sized for P(impact) ≤ 1×10⁻⁶ (`faa2026safety`). Pre-launch closures often run from the surface up, at least 100 miles downrange and tens of miles wide (`larson2018protecting`). Air-traffic rerouting cost ≈ $293 per affected flight from OpenSky ADS-B (`wu2024spaceport`). Canso planned restricted airspace to 60 000 ft with NAV CANADA NOTAMs (`mls2018registration`). `alkhaleefah2025proposed` treats restricted airspace as a constraint; `dft2014supporting` requires segregated airspace; `santoro2018spaceport` screens on airspace.
+- **Facts.** Aircraft hazard areas sized for P(impact) ≤ 1×10⁻⁶ (`faa2026safety`). Pre-launch closures often run from the surface up, at least 100 miles downrange and tens of miles wide (`larson2018protecting`). Air-traffic rerouting cost ≈ $293 per affected flight from OpenSky ADS-B (`wu2024spaceport`). Canso planned restricted airspace to 60 000 ft with NAV CANADA NOTAMs (`mls2018canso`). `alkhaleefah2025proposed` treats restricted airspace as a constraint; `dft2014supporting` requires segregated airspace; `santoro2018spaceport` screens on airspace.
 - **Role.** SCORE (distance from major airports and, if data allow, air-route density); optional EXCLUDE for restricted/danger areas once data reuse is cleared (Opinion).
 - **Data.** OurAirports (public domain); Designated Airspace Handbook PDF (reuse terms not stated); openAIP (CC BY-NC); NAV CANADA data needs a paid licence (CATALOG §12). OpenSky historical access `UNVERIFIED`.
 
@@ -259,7 +259,7 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 - **Data.** Natural Earth ports + CanVec nautical facilities, hand-checked; TC port list has no coordinates; CIS 1991–2020 ice normals (CATALOG §10, §13). NGA World Port Index could not be fetched.
 
 ### I2 Road and rail access
-- **Facts.** Canso needed a new 2.4 km × 30 m access road (`mls2018canso`). NRWN gives national rail (`nrcanndnrwn`).
+- **Facts.** Canso needed a new 2.4 km × 30 m access road (`mls2018canso`). NRWN gives national rail (`nrcan2021nrwn`).
 - **Role.** SCORE (distance to paved road and to rail).
 - **Data.** NRWN, NRN (CATALOG §13). Bridge/tunnel clearance data `UNVERIFIED`.
 
@@ -274,7 +274,7 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 - **Data.** CanVec power lines (frozen 2019) cross-checked with OSM (ODbL; keep separate) (CATALOG §14).
 
 ### I5 Water for deluge and sound suppression
-- **Facts.** LC-39B tower ≈ 400 000 gal, peak 1.1 million gal/min (`nasa2021pad39b`); Canso ≥ 950 000 L tower, up to 375 000 L per launch (`mls2018canso`); Kodiak 50 000 gal extra per liquid launch (`faa2016kodiak`). Per-launch ≈ 0.2–1.5 million L small-to-heavy (**Estimate**, geo notes).
+- **Facts.** LC-39B tower holds ≈ 400 000 US gal (capacity, not per-launch use), released in < 30 s at up to 1.1 million gal/min (`nasa2021pad39b`); Canso ≥ 950 000 L tower, up to 375 000 L per launch (cancelled Cyclone-4M; not yet verified) (`mls2018canso`); Kodiak 50 000 gal extra per liquid launch (not yet verified) (`faa2016kodiak`). Very different vehicle classes; do not compare directly. Per-launch ≈ 0.2–1.5 million L small-to-heavy (**Estimate**, geo notes).
 - **Role.** CONTEXT (no supply dataset; winter freezing and discharge permits are design issues, Opinion).
 
 ### I6 Propellant and industrial-gas supply
@@ -284,7 +284,7 @@ A spaceport has to sit somewhere a rocket can fly safely toward the orbit its cu
 ### I7 Workforce and housing
 - **Facts.** Workforce proximity/availability are among the most consistent drivers in the GIS-AHP thesis (`alkhaleefah2025proposed`); Wu used commute time and median house value (`wu2024spaceport`). Atlantic Canada ≈ 10 000 direct aerospace and defence jobs (`acoa2026historic`); space sector 13 888 people in 2023 (`tc2026minister`).
 - **Role.** SCORE: relevant labour force within a drive-time radius (radius open decision; geo notes suggest 60–90 min, Opinion).
-- **Data.** StatCan 2021 Census Profile by DA; ISED NAICS 3364 by province (CATALOG §15; `statcan2021census`).
+- **Data.** StatCan 2021 Census Profile by DA; ISED NAICS 3364 by province (CATALOG §15; `statcan2022profile`).
 
 ### I8 Existing range, instrumentation and government land
 - **Facts.** Wallops: 9 fixed and 6 mobile telemetry antennas, radars, command transmitters, twice-daily radiosondes (`nasa2024wallops`). Electron uses the Chatham Islands for downrange tracking (`rocketlabndelectron`). A site on federal land (e.g. a DND base) triggers IAA ss. 81–91 (`scc2023reference`, env notes §1.7).
@@ -309,7 +309,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Data.** ERA5 pressure levels via Copernicus CDS only (account needed; CATALOG §8). Not in EE `ECMWF/ERA5/HOURLY`.
 
 ### W3 Lightning
-- **Facts.** About one-third of Cape countdowns delayed or scrubbed by lightning threats (`gardner2024field`); LLCC scrubs ≈ 5 %, delays ≈ 35 %; scrub cost $150 000 to > $1 000 000 (`roeder2006survey`). LLCC in NASA-STD-4010A, e.g. wait 30 min after lightning within 10 nmi (`nasa2023lightning`).
+- **Facts.** About one-third of Cape countdowns delayed or scrubbed by lightning threats (`gardner2024field`); LLCC scrubs ≈ 5 %, delays ≈ 35 % (pre-1998 data); scrub cost $150 000 to > $1 000 000 (`roeder2006survey`). LLCC in NASA-STD-4010A, e.g. wait 30 min after lightning within 10 nmi (`nasa2023lightning`); the current standard is NASA-STD-4010B (27 Aug 2026), which superseded 4010A (`nasa2026lightning`).
 - **Canadian specifics.** Flash density ≈ 2.1 flashes/km²/yr in SW Ontario (≥ 3 locally) vs ≈ 0.1 over Nova Scotia, PEI, Newfoundland and Labrador, northern/eastern Quebec, BC coasts and most of the North (`eccndlightning`).
 - **Role.** SCORE (flash density or thunder hours).
 - **Data.** GLM Thunder Hour 0.05° monthly 2019+ (to ≈ 66°N); MSC 2.5 km density (forward collection only); CLDN archive needs an application (CATALOG §9).
@@ -323,7 +323,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Thresholds.** Atlas V ceiling ≥ 6 000 ft, visibility ≥ 4 nmi (`nasa2013atlas`); Shuttle 8 000 / 6 000 / 4 000 ft (`nasa2011shuttle`).
 - **Canadian specifics.** C-FOG: September fog in 1.1–10.1 % of Atlantic Canada airport observations; Grand Banks summer ship-based fog ≈ 45 %; St John's ≈ 22 % at sunrise in May (`dorman2021large`).
 - **Role.** SCORE (availability index). AFSS may relax tracking-driven ceiling rules (Opinion).
-- **Data.** ERA5 total cloud cover is not a ceiling; ECCC fog days confirmed only in 1951–1980 normals (`eccndclimate`).
+- **Data.** ERA5 total cloud cover is not a ceiling; ECCC fog days confirmed only in 1951–1980 normals (`eccndcanadian`).
 
 ### W6 Precipitation
 - **Thresholds.** No precipitation at pad or in flight path (Shuttle `nasa2011shuttle`; SLS `nasa2022artemis`); disturbed-weather rule (`nasa2023lightning`).
@@ -357,7 +357,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Data.** CPCAD Dec 2025 (licence `UNVERIFIED`); WDPA in EE (commercial use restricted) (CATALOG §4). WDPA is the backtest layer.
 
 ### E2 Protected or recreation land under hazard areas
-- **Case facts.** Overflight of Cumberland Island National Seashore was a central objection at Spaceport Camden (`gpb2022voters`); Starbase hazard areas over a public beach and refuge led to litigation (`texastribune2025texas`); Whalers Way construction was refused because the land is a recognised conservation area (`wikipedia2026whalers`).
+- **Case facts.** Overflight of Cumberland Island National Seashore was a central objection at Spaceport Camden (`gpb2022voters`); Starbase hazard areas over a public beach and refuge led to litigation (`texastribune2025texas`); the heritage-agreement variation Whalers Way needed to clear vegetation was refused because the land is a recognised conservation area; a modified proposal remains possible (`wikipedia2026whalers`, `martincid2026australia`).
 - **Role.** SCORE (area of protected land inside the near-field corridor).
 - **Data.** CPCAD; WDPA.
 
@@ -386,7 +386,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Role.** CONTEXT (no national well layer).
 
 ### E8 Cumulative effects
-- **Facts.** Canso sits within the Sable Wind Farm lease; EA assumed ≤ 8 launches/yr vs Isar's up to 40/yr by 2029 (`mls2018canso`, `globalnews2026german`).
+- **Facts.** Canso sits within the Sable Wind Farm lease; EA assumed ≤ 8 launches/yr vs a site potential of up to 40/yr by 2029 stated in Isar's release (`mls2018canso`, `isar2026sovereign`).
 - **Role.** CONTEXT.
 
 ---
@@ -404,7 +404,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Flags.** Number of modern treaties `UNVERIFIED`.
 
 ### R3 Community displacement
-- **Facts.** Alcântara: Inter-American Court found Brazil violated quilombola rights (`corteidh2024quilombola`); 312 families from 32 communities evicted (`socioambiental2024historic`). Wenchang relocated > 6 000 people (`wikipedia2026wenchang`).
+- **Facts.** Alcântara: Inter-American Court found Brazil internationally responsible for violating quilombola rights (judgment dated 2024-11-21, notified 2025-03-13) (`corteidh2024quilombola`, `corteidh2025press`); 312 families from 32 communities evicted (`socioambiental2024historic`). Wenchang relocated > 6 000 people (`wikipedia2026wenchang`).
 - **Role.** EXCLUDE, implemented through S2 and the population mask (Opinion, env notes).
 
 ### R4 Social licence and community benefit
@@ -423,10 +423,10 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 ### L2 Launch authorization regime
 - **Facts.** Interim program: case-by-case Ministerial authorization, up to 15 departments, province consulted; spaceports not licensed (`tc2026commercial`). C-28 at House committee after second reading 2026-11-26 (`parl2026c28`).
 - **Role.** CONTEXT: national, does not separate sites until C-28 regulations exist (Opinion, env notes §0).
-- **Case lessons.** NordSpace lost a launch window when a one-day authorization lapsed (`wikipedia2026atlantic`); SaxaVord needed three licences, each taking months (`caa2025uks`); Sweden's old space act was a bottleneck (`ivandnew`).
+- **Case lessons.** NordSpace's 2025-08-29 attempt, on the final day of its launch authorization, was halted at ignition, so a new authorization was needed ("one-day" authorization is an inference, UNVERIFIED) (`nordspace2026launch`, `wikipedia2026atlantic`); SaxaVord needed three licences, each taking months (`caa2025uks`); Sweden's old space act was a bottleneck (`ivandnew`).
 
 ### L3 Site approvals already held and EA envelope
-- **Facts.** Canso approved 2019-06-04 under the NS *Environment Act* (`nsecc2019canso`); envelope assumed 8/yr and hydrazine (`cbc2019canso`); NL EA conditions for up to 20 launches/yr (`nl2025st`).
+- **Facts.** Canso approved 2019-06-04 under the NS *Environment Act* (`nse2019canso`); envelope was a maximum of 8 launches/yr of the Cyclone-4M (kerosene/LOX first stage, UDMH upper stage) (`nse2019canso`, `cbc2019canso`); NL EA conditions for up to 20 launches/yr (`nl2025st`).
 - **Role.** CONTEXT (only for named proposals).
 
 ### L4 Federal zoning around certified sites
@@ -446,11 +446,11 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 ## C. Cost and economics
 
 ### C1 Capex / opex benchmarks
-- **Facts.** DND $200M / 10-year pad lease (≈ $20M/yr, **Estimate**) (`dnd2026minister`); Isar US$3.75M per quarter (`globalnews2026german`); Spaceport America FY24 budget $11.58M (`mclaughlin2023update`); construction cost `UNVERIFIED` (`lfc2021newsletter`). No peer-reviewed per-pad capex found.
+- **Facts.** DND $200M / 10-year pad lease (≈ $20M/yr, **Estimate**) (`dnd2026minister`); Isar US$3.75M per quarter with a 30-month fee waiver after year 1, ≈ US$112.5M over 10 years (**Estimate**) (`globalnews2026german`, `isar2026sovereign`); Spaceport America FY24 budget $11.58M (`mclaughlin2023update`); construction cost `UNVERIFIED` (`lfc2021newsletter`). No peer-reviewed per-pad capex found.
 - **Role.** CONTEXT.
 
 ### C2 Anchor tenants and demand concentration
-- **Facts.** Spaceport America depends on one anchor tenant who cut fees 73.5 % (`dammassa2026spaceport`); Canso now has DND and Isar (`dnd2026minister`, `globalnews2026german`); DND lease ≈ 99 % of Canso revenue (`spaceq2026maritime`).
+- **Facts.** Spaceport America depends on one anchor tenant who cut its monthly user fee 73.5 % (first announced in 2024) (`dammassa2026spaceport`); Canso now has DND and Isar (`dnd2026minister`, `globalnews2026german`); DND lease ≈ 99 % of Canso revenue (`spaceq2026maritime`).
 - **Role.** CONTEXT (business, not location).
 
 ### C3 Insurance and third-party liability
@@ -466,7 +466,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 ## P. Operations
 
 ### P1 Cadence capacity and licence cap
-- **Facts.** Canso EA 3 → 8/yr (`mls2018canso`); Isar up to 40/yr by 2029 (`globalnews2026german`); Māhia licence up to 120/yr (`rocketlabndelectron`); Andøya up to 30/yr (`andoyandefficient`); Kodiak licence analysed 9/yr (`faa2016kodiak`); Starbase licensed 25/yr vs ≤ 5 flown (`spacecom2025spacex`); SLC-40 45 h turnaround (`robinsonsmith2026spacex`).
+- **Facts.** Canso EA 3 → 8/yr (`mls2018canso`); site potential up to 40/yr by 2029 per Isar's release (`isar2026sovereign`); Māhia licence up to 120/yr (`rocketlabndelectron`); Andøya up to 30/yr (`andoyandefficient`); Kodiak licence analysed 9/yr (`faa2016kodiak`); Starbase environmentally approved for up to 25/yr (2025 EA/FONSI; not a licence) vs ≤ 5 flown (`spacecom2025spacex`, `tpr2025faa`); SLC-40 45 h turnaround (`robinsonsmith2026spacex`).
 - **Role.** CONTEXT.
 
 ### P2 Room for a second pad / multi-user capacity
@@ -505,12 +505,12 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 | One pad explosion stops a single-pad site (LC-36); failure closes site (Kodiak) | `sfn2026newglenn`; `wikipedia2026psca` | P2 |
 | Low coastal pads flood (KSC) | `wikipedia2026ksc` | G6 |
 | Road, beach and fishery access friction (Kodiak) | `alaskapublic2022commercial` | E5, P3 |
-| Licensed ≠ achieved cadence (Starbase) | `spacecom2025spacex` | P1 |
+| Approved ≠ achieved cadence (Starbase) | `spacecom2025spacex`; `tpr2025faa` | P1 |
 | Single anchor tenant / single launcher strands sites (Spaceport America, SaxaVord, Esrange, Virgin Orbit, Churchill, Canso) | `wikipedia2026spaceport`; `newspaceeconomy2026rfa`; `wikipedia2026esrange`; `taylor2002exploring`; `wikipedia2026maritime` | C2 (CONTEXT; not spatial) |
 | Existing range / federal land as low-cost entry (Wallops/MARS, Cape, Andøya, Sriharikota) | `wikipedia2026mars`; `faa2026spaceports`; `cryopolitics2022andoya`; `wikipedia2026sdsc` | I8 |
 | Split siting: inland test site + coastal orbital site (Blue Origin) | case file (Opinion) | Orbit class T |
 | Hypergolic drop-zone contamination (Baikonur) | gov_summary.csv | S4 |
-| One-day authorization lapsed after a scrub (NordSpace) | `wikipedia2026atlantic` | L2 |
+| Attempt on the final day of the launch authorization was halted; a new authorization was needed (NordSpace) | `nordspace2026launch`; `wikipedia2026atlantic` | L2 |
 | Heated enclosures allowed winter launches at −40 °C (Churchill) | `taylor2002exploring` | W7 (mitigation note) |
 
 ## Factors considered and dropped (with reason)
@@ -534,25 +534,25 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 
 ## Conflicts for the red team
 
-Listed, not resolved. Each needs a decision or a source check.
+Listed 2026-11-29. Status updated the same day after the red-team fact-check (`review/factcheck_2026-11-29.md`) and the bibliography clean-up; items not marked **Resolved** are still open and need a decision or a source check.
 
-1. **Duplicate bibliography entries.** `mls2018canso` (geo, env notes) and `mls2018registration` (orbital notes) point to the same URL (Canso EA Registration Document). Merge into one key or explain why both exist.
+1. **Duplicate bibliography entries.** `mls2018canso` (geo, env notes) and `mls2018registration` (orbital notes) point to the same URL (Canso EA Registration Document). Merge into one key or explain why both exist. **Resolved (bibliography clean-up, 2026-11-29):** same work; merged into `mls2018canso` and all `mls2018registration` citations replaced.
 2. **Canso land area.** Geo notes cite `mls2018canso` twice with different figures: ≈ 20 ha footprint on a 160 ha lot, and 13.5 ha developed on a 960.6 ha parcel. Which is the project footprint and which the parcel?
 3. **Canso launch azimuth.** EA trajectory ≈ 181° from true north (`mls2018canso`), but the orbital notes estimate ≈ 191.4° (inertial) for a 98° SSO. A 181° heading fits a near-polar orbit more closely than SSO. Is the EA heading inertial or flown, and for which orbit?
-4. **Bill C-28 second-reading date.** Orbital notes: LOP extraction said second reading 2026-04-28 vs LEGISinfo 2026-11-26 (`parl2026c28`). Env notes: debate *opened* 2026-04-28 (`boucher2026canadian`, `hoc2026debates`) and *passed* 2026-11-26. Probably no real conflict (start vs completion), but confirm on page 1 of the LOP PDF.
+4. **Bill C-28 second-reading date.** Orbital notes: LOP extraction said second reading 2026-04-28 vs LEGISinfo 2026-11-26 (`parl2026c28`). Env notes: debate *opened* 2026-04-28 (`boucher2026canadian`, `hoc2026debates`) and *passed* 2026-11-26. Probably no real conflict (start vs completion), but confirm on page 1 of the LOP PDF. **Partly resolved:** the fact-check (C10) confirmed on LEGISinfo that second reading *passed* 2026-11-26 (vote 196–130); the 2026-04-28 start date was not checked, so this item stays open.
 5. **Churchill latitude.** 58.7° (orbital, `UNVERIFIED` seed) vs 58.73 (private_canada_summary.csv) vs "59th parallel" (`pc2026churchill`).
 6. **Explosive siting tables.** Geo notes §1.1 say Part 420 separation tables were not opened (`UNVERIFIED`); orbital notes §3.4 extracted Appendix E from `faa2026tables`. Use the orbital extraction; update the geo note.
 7. **GEO ΔV absolute values.** Idealized model (Cape 1 836 m/s) vs MIT lecture (≈ 2 102 m/s) (`martinezsanchez2005performance`). Ranking agrees; the tool must state one model.
-8. **Equatorial rotation speed.** 465.10 m/s (a·ω, `nga2012world`) vs ≈ 463 m/s (`martinezsanchez2005performanceb`). Orbital notes call it rounding; `analysis/orbital_geometry.py` uses the sidereal day. Fix one constant.
+8. **Equatorial rotation speed.** 465.10 m/s (a·ω, `nga2012world`) vs ≈ 463 m/s (`martinezsanchez2005performanceb`). Orbital notes call it rounding; `analysis/orbital_geometry.py` uses the sidereal day. Fix one constant. **Resolved (fact-check C1):** use v = 2πa·cosφ / T_sid with a = 6 378 137 m and T_sid = 86 164.0905 s, giving 465.10 m/s; label it "spherical approximation" (the WGS84 ellipsoid differs by < 1 m/s at 45–60°).
 9. **ERA5 licence wording.** Geo notes say ERA5 pressure levels are "CC-BY"; CATALOG says "Copernicus C3S/CAMS licence" with acceptance required on CDS. Check which applies and what attribution text to use.
 10. **ERA5 in EE vs pressure levels.** Geo notes recommend ERA5 37-level winds and cloud/temperature profiles for W2 and W4; CATALOG confirms these are **not** in `ECMWF/ERA5/HOURLY` and need CDS. W4 can only be a proxy until then.
 11. **Best DEM.** Geo notes recommend HRDEM; CATALOG recommends MRDEM-30 (HRDEM coverage partial; CDEM legacy). Recommend MRDEM-30 for national work.
-12. **Population source.** Orbital notes suggest SEDAC GPW / LandScan; CATALOG picks GHS-POP (EE) + StatCan DA, and notes the "StatCan population grid" seed is wrong (only 2011/2016 10 km grid exists).
+12. **Population source.** Orbital notes suggest SEDAC GPW / LandScan; CATALOG picks GHS-POP (EE) + StatCan DA, and notes the "StatCan population grid" seed is wrong (only 2011/2016 10 km grid exists). **Resolved (fact-check C37):** the 10 km grid (2011, 2016) was created by StatCan for AAFC and is published by AAFC, so it is not an official StatCan grid; no 2021 edition was found. Use GHS-POP plus StatCan DA/dissemination-block counts as CATALOG proposes.
 13. **Alkhaleefah factor list.** Orbital notes list "environment" among weighted factors and "protected areas, restricted airspace, no-build zones" as constraints; geo notes list weighted factors without environment but with "suitable flight paths". Check the thesis record.
 14. **Power units.** Canso "kW/hr" and Kodiak "4 megawatt-hours" are ambiguous (geo notes). Not used in scoring, but do not quote them as capacities.
-15. **Federal funding totals.** $200M DND lease vs Budget 2025 $182.6M: do not add without confirmation (`lop2026legislative`). BetaKit "nearly $225 million" `UNVERIFIED`.
-16. **TSA wording.** `clyde2025launching` says "finalized"; `gac2024canada` and `boucher2026canadian` say only negotiations concluded, unsigned. Use the latter.
+15. **Federal funding totals.** $200M DND lease vs Budget 2025 $182.6M: do not add without confirmation (`lop2026legislative`). BetaKit "nearly $225 million" `UNVERIFIED`. Still open; the fact-check (other issue 4) extends the same caveat to Launch the North ($105M), which the DND release does not place inside or outside the $182.6M.
+16. **TSA wording.** `clyde2025launching` says "finalized"; `gac2024canada` and `boucher2026canadian` say only negotiations concluded, unsigned. Use the latter. **Resolved (fact-check C12):** negotiations concluded 2024-08-02; unsigned and not in force as of 2026-10-05 (no signature found in a later search; a US export-control review due about 2026-12-18 could change this).
 17. **Kodiak cadence.** EA licence analysed 9/yr (`faa2016kodiak`); case file mentions a 9 → 36/yr cap negotiation. Both may be true at different dates; state the date when quoting.
 18. **Lightning archive.** Geo notes: ECCC gridded density available from 2023-01-30; CATALOG: the Datamart path suggests only the current day is kept. A climatology may need forward collection or the CLDN/Vaisala application.
 19. **Backtest site list source.** HYPOTHESIS.md names McDowell's launch-site list (planet4589.org); CATALOG notes that host is blocked from this sandbox (manual download). Not a factual conflict, but the pre-registered list cannot be generated here.
-20. **Weather weight in the literature vs operational evidence.** `oz2022decision` gives weather 0.0625 within Safety (≈ 1.8 % overall, **Estimate** = 0.2917 × 0.0625), while operational sources show lightning alone affects about one-third of Cape countdowns (`gardner2024field`). Geo notes (Opinion) argue the MCDA literature underweights weather. This affects the weight set (METHOD §g).
+20. **Weather weight in the literature vs operational evidence.** `oz2022decision` gives weather 0.0625 within Safety (≈ 1.8 % overall, **Estimate** = 0.2917 × 0.0625), while operational sources show lightning alone affects about one-third of Cape countdowns (`gardner2024field`). Geo notes (Opinion) argue the MCDA literature underweights weather. This affects the weight set (METHOD §g). Still open; note the fact-check (C32) found the 35 %/5 % LLCC figures rest on pre-1998 data (`roeder2006survey`, not re-opened).

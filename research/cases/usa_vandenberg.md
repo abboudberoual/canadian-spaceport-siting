@@ -21,7 +21,7 @@ Polar, SSO, high-inclination LEO (Starlink etc.); ballistic missile tests [wikip
 Not a greenfield case; UNVERIFIED.
 
 ## Cadence achieved (orbital launches)
-2024: 47 (1 failure); 2025: 66 (1 failure) [wikipedia2024spaceflight; wikipedia2025spaceflight]. 2021: 6 [illdefinedspace2025global].
+2024: 47 (1 failure); 2025: 66 (1 failure) `UNVERIFIED` (red-team fact-check C29: no opened source gives the 2025 orbital total; confirm with GCAT or FAA before use) [wikipedia2024spaceflight; wikipedia2025spaceflight]. 2021: 6 [illdefinedspace2025global].
 
 ## Safety record
 One orbital failure in each of 2024 and 2025 [wikipedia2024spaceflight; wikipedia2025spaceflight]; historic silo accident 1960 [wikipedia2026vandenberg].
@@ -35,7 +35,7 @@ One orbital failure in each of 2024 and 2025 [wikipedia2024spaceflight; wikipedi
 Federal range safety + FAA launch licences for commercial operators; Endangered Species Act constraints [wikipedia2026vandenberg; faa2026spaceports].
 
 ## Lessons learned for Canada
-1. The single best polar/SSO site in North America shows polar demand (constellations) can support >60 launches/yr [wikipedia2025spaceflight].
+1. The single best polar/SSO site in North America shows polar demand (constellations) can support >60 launches/yr (`UNVERIFIED`; rests on the unconfirmed 2025 total of 66) [wikipedia2025spaceflight].
 2. Seasonal wildlife closures are operationally manageable when codified with clear triggers [wikipedia2026vandenberg].
 3. **Opinion:** A Canadian polar site competes directly with Vandenberg's cadence and incumbency; Canada's pitch must be sovereignty and niche (small launchers, defence), not price.
 

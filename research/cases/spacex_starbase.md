@@ -13,7 +13,7 @@ All Fact.
 - 2023-04-20: Starship Flight 1 (ended in explosion); May 2023 lawsuit filed [wikipedia2026starship; texastribune2025texas].
 - Feb 2024: appellate ruling reverses lower-court decision that had allowed beach closures (per Wikipedia) [wikipedia2026starbase].
 - 2025-05-03: voters approve incorporation of Starbase city [wikipedia2026starbase].
-- 2025-05-06: FAA final EA, mitigated FONSI/ROD (Finding of No Significant Impact / Record of Decision) raises Starship cap from 5 to 25 launches per year (and up to 25 landings per stage) [spacecom2025spacex].
+- 2025-05-06: FAA final tiered EA, mitigated FONSI/ROD (Finding of No Significant Impact / Record of Decision) clears an increase from 5 to up to 25 Starship launches per year (and up to 25 landings per stage); this is an environmental approval, and licence modifications are a separate step [spacecom2025spacex; tpr2025faa].
 - May–Jun 2025: Texas HB 5246 lets Starbase city approve temporary closures of Boca Chica Beach and State Highway 4, shifting power from Cameron County [texastribune2025legislature].
 - 2025-06-18: Ship 36 explodes during propellant loading at the Massey's test site; no injuries; heavy site damage [wikipedia2026starbase].
 - 2025-09 (opinion issued the Monday before 2025-09-17): Judge Carl Nichols dismisses Center for Biological Diversity et al. v. FAA [texastribune2025texas].
@@ -28,7 +28,7 @@ All Fact.
 
 ## Cost and schedule
 - Site capex and original first-orbital target: UNVERIFIED (not found in opened sources).
-- Fact: approved cadence 25/yr vs flown 4 (2024), 5 (2025), 4 in 2026 to date (Flights 12–15) [spacecom2025spacex; wikipedia2026starship; spacecom2026starship].
+- Fact: environmentally approved cadence 25/yr (not a licence) vs flown 4 (2024), 5 (2025), 4 in 2026 to date (Flights 12–15) [spacecom2025spacex; wikipedia2026starship; spacecom2026starship].
 
 ## Cadence achieved (Starbase, Starship)
 - 2023: 2; 2024: 4; 2025: 5; 2026: 4 to 2026-11-29 (Flights 12, 13, 14, 15) [wikipedia2026starship; spacecom2026starship].
@@ -52,7 +52,7 @@ All Fact.
 
 ## Lessons learned for Canada
 1. Fact: a site adjacent to protected habitat and a public beach generated years of litigation and political fights over closures [texastribune2025texas; texastribune2025legislature]. Opinion: avoid sites whose hazard areas cover public recreation land or protected areas.
-2. Fact: approved cadence (25/yr) far exceeds flown cadence (≤5/yr) [spacecom2025spacex; wikipedia2026starship]. Opinion: licensed cadence ≠ achieved cadence; model both.
+2. Fact: environmentally approved cadence (25/yr) far exceeds flown cadence (≤5/yr) [spacecom2025spacex; tpr2025faa; wikipedia2026starship]. Opinion: approved cadence ≠ achieved cadence; model both.
 3. Fact: debris from failures crossed international and airspace boundaries [wikipedia2026starbase]. Opinion: Canadian down-range analysis must include St-Pierre-et-Miquelon (France), Bermuda/US airspace and transatlantic routes.
 4. Opinion: Falcon's cadence shows existing ranges plus reuse scale faster than new sites.
 

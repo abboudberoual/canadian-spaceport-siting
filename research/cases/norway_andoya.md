@@ -12,7 +12,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 - 22 Aug 2024: spaceport operational licence [caanorway2025first]
 - 14 Mar 2025: first launch permit (Isar Aerospace, Spectrum maiden flight, window 20–31 Mar) [caanorway2025first]
 - 30 Mar 2025: Spectrum flight 1 lost control ~18 s, terminated at T+30 s, fell in sea near Andøya; pad reported intact [nasaspaceflight2025isar]
-- 5 Sep 2026: Spectrum flight 2 reached orbit – first orbital launch from continental Europe [esa2026isar; spacecom2026isar]
+- 5 Sep 2026: Spectrum flight 2 reached orbit – first orbital launch from continental Europe outside Russia (ESA calls it "continental Europe"; Plesetsk is in European Russia) [esa2026isar; spacecom2026isar]
 
 ## Site rationale (why there)
 - Direct polar-orbit access without overflying other countries, little sea/air traffic, no civil overflight [highnorthnews2023norway]
@@ -43,12 +43,12 @@ No injuries reported; flight-termination system worked on flight 1 [nasaspacefli
 - Strong local support after air-base job losses [cryopolitics2022andoya; highnorthnews2023norway]
 
 ## Regulatory path
-- CAA Norway (Luftfartstilsynet) issues launch permits under the Norwegian Space Act, using FAA Part 450 as a reference standard; permits are per-flight (maiden flight only) [caanorway2025first]
+- CAA Norway (Luftfartstilsynet) assessed Isar's first launch permit (14 March 2025) under the Norwegian Space Act, using FAA Part 450 as a standard. The permit covered the maiden flight only, and later launches need their own permits; whether Part 450 is the benchmark for every later permit is not shown by this one source [caanorway2025first]
 - Ground safety: Directorate for Civil Protection (DSB); earlier launch regulation by Norwegian Space Agency [highnorthnews2023norway]
 - State aid structured to comply with EEA rules [kongsberg2021green]
 
 ## Lessons learned for Canada
-1. A small state could adopt FAA Part 450 as a benchmark rather than writing a new safety regime from scratch [caanorway2025first].
+1. A small state could use FAA Part 450 as a standard (as CAA Norway did for Isar's first permit) rather than writing a new safety regime from scratch [caanorway2025first].
 2. Building on an existing sounding-rocket range operator (60+ years) gave institutional credibility [cryopolitics2022andoya].
 3. Conditional public equity (needs anchor customers before payout) limited taxpayer risk [kongsberg2021green].
 4. Expect multi-year slips caused by the launcher, not the pad [kongsberg2021green; spacecom2026isar].

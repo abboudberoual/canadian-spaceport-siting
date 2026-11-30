@@ -73,7 +73,7 @@ Jargon used throughout:
 
 ### 1.6 Rail and highway
 - **Measured by:** Network distance to the nearest Class-1 rail line and paved highway; bridge/tunnel clearance on the route (`UNVERIFIED` data availability).
-- **Suggested data:** **Fact:** NRCan National Railway Network (NRWN) gives Canada-wide track segments, stations and crossings under the Open Government Licence (last record update 2021-05-19) [nrcanndnrwn].
+- **Suggested data:** **Fact:** NRCan National Railway Network (NRWN) gives Canada-wide track segments, stations and crossings under the Open Government Licence (last record update 2021-05-19) [nrcan2021nrwn].
 - **Canadian specifics:** **Fact:** Canso required a new 2.4 km × 30 m access road branching from an existing wind-farm road [mls2018canso].
 
 ### 1.7 Airport proximity
@@ -87,7 +87,7 @@ Jargon used throughout:
 
 ### 1.9 Workforce and housing
 - **Why it matters:** Workforce availability and proximity are among the most consistent drivers in the AHP thesis [alkhaleefah2025proposed]; Wu et al. used commute time and median house value as cost proxies [wu2024spaceport].
-- **Suggested data:** **Fact:** The 2021 Census Profile covers labour, commuting, housing and dwelling type at levels down to dissemination areas [statcan2021census].
+- **Suggested data:** **Fact:** The 2021 Census Profile covers labour, commuting, housing and dwelling type at levels down to dissemination areas [statcan2022profile].
 - **Opinion:** Score population within 60–90 min drive in relevant occupations (engineering, trades) and rental vacancy; remote northern sites score poorly here and need camps.
 
 ---
@@ -98,8 +98,8 @@ Jargon used throughout:
 - **Definition:** Natural lightning and rocket-triggered lightning (a rocket and its conductive plume can trigger a strike when flying through electrified cloud).
 - **Why it matters:**
   - **Fact:** About one-third of countdowns at Cape Canaveral/KSC are delayed or scrubbed due to natural or triggered lightning threats; LLCC are the leading source of scrubs and delays there [gardner2024field].
-  - **Fact:** Roeder and McNamara cite LLCC scrubs in about 5% of launches and delays in about 35%, and pre-1998 LLCC scrub rates of 4.7% (Cape) vs 5.4% (Vandenberg); scrub cost ranged from $150,000 to over $1,000,000 depending on vehicle [roeder2006survey].
-- **Thresholds (the LLCC):** **Fact:** NASA-STD-4010A (Rev A, 2023) is the current standard [nasa2023lightning]. Key rules:
+  - **Fact:** Roeder and McNamara (2006) cite LLCC scrubs in about 5% of launches and delays in about 35% (old figures, based on data from before 1998; not re-opened by the red team), and pre-1998 LLCC scrub rates of 4.7% (Cape) vs 5.4% (Vandenberg); scrub cost ranged from $150,000 to over $1,000,000 depending on vehicle [roeder2006survey].
+- **Thresholds (the LLCC):** **Fact:** NASA-STD-4010B (27 Aug 2026) is the current (active) standard; it superseded NASA-STD-4010A (Rev A, 2023), from which the rules below were extracted [nasa2026lightning; nasa2023lightning]. Check the rules against 4010B before relying on them. Key rules:
   - Lightning within 10 nmi of the flight path: wait 30 min after the flash (exceptions with field-mill readings < 1000 V/m for 15 min).
   - Surface electric field ≥ 1500 V/m within 5 nmi: wait 15 min; 1000–1500 V/m: wait 15 min unless clouds are warm/absent.
   - No flight through cumulus with tops at −5 °C or colder; no launch within 5 nmi of cumulus tops ≤ −10 °C, or within 10 nmi of tops ≤ −20 °C.
@@ -111,7 +111,7 @@ Jargon used throughout:
 - **Climatology method:** **Fact:** Gardner et al. built an hourly field-mill proxy climatology (1997–2015, 31 field mills) and found 88% of 159 successful launches (2005–2020) occurred in hours with ≤15% proxy violation; warm season (June–September) afternoons are worst [gardner2024field].
 - **Canadian specifics:** **Fact:** ECCC's 1999–2018 lightning maps show the highest flash density in southwestern Ontario (about 2.1 flashes/km²/yr broadly, ≥3 locally), and about 0.1 flashes/km²/yr over Nova Scotia, PEI, Newfoundland and Labrador, northern/eastern Quebec, BC coasts and most of the North [eccndlightning].
 - **Important caveat (Opinion):** Low lightning density does not mean LLCC are rarely violated. The cloud rules (thick layers between 0 and −20 °C, cumulus tops colder than −10 °C, triboelectrification below −10 °C) will trip often in cold, cloudy maritime and Arctic climates. A Canadian availability study must evaluate the *cloud* rules from upper-air temperature/cloud data, not only lightning counts.
-- **Suggested data:** **Fact:** ECCC gridded lightning flash density (2.5 km, every 10 min, from 2023-01-30, Open Government Licence; archive beyond that date not stated) [ecc2023lightning]; ERA5 cloud/temperature profiles [ecmwfndera5].
+- **Suggested data:** **Fact:** ECCC gridded lightning flash density (2.5 km, every 10 min, from 2023-01-30, Open Government Licence; archive beyond that date not stated) [ecc2023lightning]; ERA5 cloud/temperature profiles [ecmwfndera5b].
 
 ### 2.2 Upper-level winds and wind shear
 - **Definition:** Wind speed/direction from ~1 to ~20+ km altitude and its change with height (shear), which create aerodynamic loads near max-Q (maximum dynamic pressure).
@@ -120,14 +120,14 @@ Jargon used throughout:
   - **Fact:** Decker and Barbré built "wind pair" databases (wind change over 0.75, 1.5, 2, 3, 4 h) for KSC (≈1.38 million pairs from radar profilers), Vandenberg (2,258 pairs from balloons) and Wallops (408 pairs); small samples at Wallops gave low confidence in extremes [decker2013development].
   - **Fact:** Cordova et al. propose using larger low-resolution wind databases to improve launch availability estimates without reducing mission assurance [cordova2011use].
 - **High-latitude specifics:** **Fact:** A NATO-supported project at Andøya studies the polar night jet (winds up to 500 km/h), gravity waves, turbulence and severe shear generated partly by steep coastal terrain [nato2024scientists]. **Fact:** Esrange wind forecasts with WRF reached probability of detection > 60% for VSB-30 and Improved Orion launch criteria [fonseca2018wind].
-- **Canadian implication (Opinion):** Canada's high-latitude sites sit under the winter polar jet; this is likely a significant availability penalty in winter and should be quantified with ERA5 37-level winds (1940–present, 0.25°, CC-BY) [ecmwfndera5] and ECCC radiosonde stations (not opened, `UNVERIFIED`).
+- **Canadian implication (Opinion):** Canada's high-latitude sites sit under the winter polar jet; this is likely a significant availability penalty in winter and should be quantified with ERA5 37-level winds (1940–present, 0.25°, CC-BY) [ecmwfndera5b] and ECCC radiosonde stations (not opened, `UNVERIFIED`).
 - **Scoring suggestion (Estimate method):** percentage of hours per month when the 200–300 hPa wind or the max shear in 1–15 km exceeds a vehicle-class envelope; envelopes must come from vehicle owners (none published numerically in sources opened).
 
 ### 2.3 Surface (ground) winds
 - **Fact thresholds:** Atlas V: no launch if peak pad wind > 33 kt [nasa2013atlas]. SLS: peak liftoff wind ≤ 29 kt at 132.5 ft up to 39 kt at 457.5 ft; no rollout if peak winds > 40 kt [nasa2022artemis]. Shuttle: 19–34 kt at 60 ft depending on direction; no tanking if > 42 kt forecast [nasa2011shuttle].
 - **Fact:** Canso's EA says go/no-go wind criteria would also be set to keep exhaust clouds away from populated areas, pending plume modelling [mls2018canso].
 - **Canadian specifics:** **Fact:** Hart Island (3.5 km from Canso) averaged 23 km/h with gusts to 139 km/h, predominantly westerly (2011–2016) [mls2018canso]. **Fact:** Kodiak averages 11 mph, strongest November–March [faa2016kodiak].
-- **Data:** ECCC climate normals include wind speed/direction [eccndclimate].
+- **Data:** ECCC climate normals include wind speed/direction [eccndcanadian].
 
 ### 2.4 Cloud ceiling and visibility
 - **Fact thresholds:** Atlas V: ceiling ≥ 6,000 ft and visibility ≥ 4 nmi [nasa2013atlas]. Shuttle range safety: visual tracking through 8,000 ft; 6,000 ft or 4,000 ft ceilings allowed under conditions [nasa2011shuttle].
@@ -152,7 +152,7 @@ Jargon used throughout:
 ### 2.7 Fog
 - **Why it matters:** Visibility for operations and tracking; marine logistics.
 - **Fact:** C-FOG (2018) found September fog in 1.1–10.1% of airport observations across Atlantic Canada; cited literature gives a summer ship-based fog maximum of ~45% over the Grand Banks, among the world's highest; fog at St. John's peaks around sunrise (~22% in May) [dorman2021large].
-- **Data:** Fog-day counts are confirmed in older ECCC normals (1951–1980); not confirmed for 1991–2020 [eccndclimate].
+- **Data:** Fog-day counts are confirmed in older ECCC normals (1951–1980); not confirmed for 1991–2020 [eccndcanadian].
 
 ### 2.8 Sea state and recovery weather
 - **Why it matters:** Booster/fairing recovery at sea and range-clearing boats.
@@ -162,7 +162,7 @@ Jargon used throughout:
 - **Canadian specifics:** Sea ice in recovery zones; see CIS normals [eccndice].
 
 ### 2.9 Launch-window availability (% usable)
-- **Fact:** LLCC alone delay ~35% and scrub ~5% of Cape launches [roeder2006survey]; about one-third of countdowns affected [gardner2024field].
+- **Fact:** LLCC alone delay ~35% and scrub ~5% of Cape launches (Roeder & McNamara 2006, pre-1998 data) [roeder2006survey]; about one-third of countdowns affected [gardner2024field].
 - **Fact:** SpaceX asks customers for a daily window of at least four hours where possible, and to avoid windows with high probability of weather violation [spacex2025falcon].
 - **Gap:** No peer-reviewed published availability percentages were found for Kodiak, Andøya or Esrange in this session. The often-quoted "up to 40% of delays due to weather" in trade press is unsourced (Vaisala 2026 article, not included in the bib).
 - **Recommended method (Estimate):** Build an hourly availability index for each candidate site from ERA5 (1991–2020): an hour is "available" if surface wind, temperature, precipitation, a cloud-rule proxy (cloud layer between 0 and −20 °C thicker than 1.4 km; convective cloud tops colder than −10 °C) and an upper-wind shear proxy all pass. Validate the method against the Cape using the Gardner proxy result as a sanity check [gardner2024field].
@@ -197,10 +197,10 @@ Jargon used throughout:
 
 ### 3.4 Water for deluge / sound suppression
 - **Fact benchmarks:**
-  - LC-39B: water tower ~400,000 gal, peak flow 1.1 million gal/min, discharge < 30 s [nasa2021pad39b]; a December test flowed ~450,000 gal [herridgendwater].
-  - Canso (Cyclone-4M class): ≥ 950,000 L tower; up to 375,000 L discharged per launch, about half vaporised [mls2018canso].
-  - Kodiak LP3: 50,000 gal extra deluge water per liquid launch; site uses ~110,000 gal/yr of a 335,627 gal/yr authorisation [faa2016kodiak].
-- **Estimate (conversions, 1 US gal = 3.785 L):** LC-39B ≈ 1.5 million L per tower fill; Kodiak ≈ 189,000 L per launch. Per-launch water scales from ~0.2 to ~1.5 million L for small-to-heavy vehicles.
+  - LC-39B: water tower holds about 400,000 US gal (tower capacity, not measured use per launch), released in under 30 s at up to 1.1 million gal/min [nasa2021pad39b]; a December test flowed ~450,000 gal [herridgendwater].
+  - Canso (Cyclone-4M class): ≥ 950,000 L tower; up to 375,000 L discharged per launch, about half vaporised (for the cancelled Cyclone-4M; not yet verified) [mls2018canso].
+  - Kodiak LP3: 50,000 gal extra deluge water per liquid launch (not yet verified); site uses ~110,000 gal/yr of a 335,627 gal/yr authorisation [faa2016kodiak].
+- **Estimate (conversions, 1 US gal = 3.785 L):** LC-39B ≈ 1.5 million L per tower fill; Kodiak ≈ 189,000 L per launch. Per-launch water scales from ~0.2 to ~1.5 million L for small-to-heavy vehicles. The three benchmarks are for very different vehicle classes, so do not compare them directly.
 - **Canadian specifics (Opinion):** freezing deluge water in winter requires heated tanks/lines; water rights and discharge permits (with propellant residue) are EA issues.
 
 ### 3.5 Test stands
@@ -238,10 +238,10 @@ Jargon used throughout:
 |---|---|---|
 | Terrain/slope | NRCan HRDEM [nrcanndhrdem] | Open (OGL-Canada) |
 | Seismicity | NRCan NBC 2020 hazard maps/tool [nrcan2020seismic] | Open web tool, licence not stated |
-| Rail | NRCan NRWN [nrcanndnrwn] | Open (OGL-Canada) |
-| Workforce/housing | StatCan 2021 Census Profile [statcan2021census] | Open, licence not stated on page opened |
-| Surface climate | ECCC Climate Normals [eccndclimate] | Open bulk CSV; licence not stated on page |
-| Upper air, clouds, temperature | ERA5 pressure levels [ecmwfndera5] | CC-BY; CDS account likely needed (see Needs Aboud) |
+| Rail | NRCan NRWN [nrcan2021nrwn] | Open (OGL-Canada) |
+| Workforce/housing | StatCan 2021 Census Profile [statcan2022profile] | Open, licence not stated on page opened |
+| Surface climate | ECCC Climate Normals [eccndcanadian] | Open bulk CSV; licence not stated on page |
+| Upper air, clouds, temperature | ERA5 pressure levels [ecmwfndera5b] | CC-BY; CDS account likely needed (see Needs Aboud) |
 | Lightning | ECCC lightning density [ecc2023lightning]; hotspot maps [eccndlightning] | Open (OGL-Canada), real-time from 2023 only |
 | Sea ice | CIS ice normals 1991–2020 [eccndice] | Open |
 | Ports, airports, grid, Crown land | Not opened this session | `UNVERIFIED` |

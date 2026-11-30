@@ -29,7 +29,7 @@ Checked on 2026-11-29 by the data agent. I opened every URL below in this sessio
 | GHS-POP R2023A | EC Joint Research Centre | [EE catalog](https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2023A_GHS_POP) | Free reuse with acknowledgement (EC notice; no CC licence named) | 100 m | Global | 5-yearly epochs 1975–2020, plus projections for 2025/2030 | Raster | **EE `JRC/GHSL/P2023A/GHS_POP`** | No |
 | Natural Earth populated places (downloaded) | Natural Earth | [terms](https://www.naturalearthdata.com/about/terms-of-use/) | Public domain | Points | Global | Irregular | GeoJSON | Direct (GitHub) | No |
 
-**Seed check (Fact).** The "StatCan population grid" seed is partly wrong. StatCan publishes no 2021 national population grid that I could find. The only official grid is AAFC/StatCan's 10 km grid, and it is for 2011 and 2016. The 2021 DA boundaries plus the Census Profile are correct and current.
+**Seed check (Fact).** The "StatCan population grid" seed is partly wrong. A 10 km population grid for 2011 and 2016, created by Statistics Canada for Agriculture and Agri-Food Canada (published by AAFC under the Open Government Licence; maintenance "Not Planned"), is on open.canada.ca (`aafcndpopulation`). It is not a StatCan "official" grid. No 2021 edition was found on this listing. For siting, dissemination-block counts (finer than 10 km) are probably better. The 2021 DA boundaries plus the Census Profile are correct and current.
 
 **Best source (Opinion).** Use 2021 DA boundaries joined to the Census Profile for the official count. In EE, use GHS-POP 100 m as the raster proxy for distance-to-population buffers. Use the Ecumene file as a quick "uninhabited" mask.
 
@@ -113,7 +113,7 @@ Checked on 2026-11-29 by the data agent. I opened every URL below in this sessio
 | ERA5 monthly | ECMWF | [EE catalog](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_MONTHLY) | Copernicus licence | 27.83 km | **Stops at 2020-06** | Monthly | 10 m wind; no cloud | EE `ECMWF/ERA5/MONTHLY` | No |
 | ERA5 via Copernicus CDS | ECMWF | [How to download ERA5](https://confluence.ecmwf.int/spaces/CKB/pages/129135000/How+to+download+ERA5) | Copernicus licence; you must accept it after logging in | Full ERA5 incl. pressure levels (upper-air winds) | | | | `cdsapi` | **Yes (ECMWF account + licence acceptance)** |
 
-**Seed check (Fact).** ERA5 *is* in EE as `ECMWF/ERA5/HOURLY`. That covers 10 m and 100 m winds, gusts and total cloud cover with no CDS key.
+**Seed check (Fact).** ERA5 *is* in EE as `ECMWF/ERA5/HOURLY` (the catalogue lists "ERA5 Hourly"; the dataset page with its ID and end date is not yet verified). That covers 10 m and 100 m winds, gusts and total cloud cover with no CDS key. Earth Engine itself requires a registered (noncommercial) Google Cloud project (see the Earth Engine access note at the top).
 
 **Best source (Opinion).** Use `ECMWF/ERA5/HOURLY` in EE. You need CDS only for upper-level (jet-stream / pressure-level) winds, which matter for launch-commit criteria. That is a later-phase item.
 
@@ -206,10 +206,10 @@ Checked on 2026-11-29 by the data agent. I opened every URL below in this sessio
 | Dataset | Publisher | URL | Licence | Content | Update | Format | Access | Key? |
 |---|---|---|---|---|---|---|---|---|
 | GCAT (General Catalog of Artificial Space Objects) | Jonathan C. McDowell (academic, CfA) | [GCAT](https://planet4589.org/space/gcat/) | **CC-BY 4.0**. Cite "data from GCAT (J. McDowell, planet4589.org/space/gcat)" | Launch list `tsv/launch/launch.tsv`, orbital launch log `tsv/derived/launchlog.tsv`, satcat, launch-site tables | Release 1.8.9 (2026-11-06), data updated 2026-11-29 | TSV, tar.gz | Direct (host refused here, so manual) | No |
-| Space-Track.org | US Space Force | [create account](https://www.space-track.org/auth/createAccount) | User agreement: no transfer of data or derived analysis without approval | Official SATCAT, TLE/GP | Continuous | API | Account | **Yes** |
+| Space-Track.org | US Space Force | [create account](https://www.space-track.org/auth/createAccount) | User agreement: no transfer of data or derived analysis without approval (not yet verified) | Official SATCAT, TLE/GP | Continuous | API | Account | **Yes** |
 | CelesTrak SATCAT | CelesTrak (T.S. Kelso) | [CelesTrak SATCAT](https://celestrak.org/satcat/) | "Usage policy" (not read) | SATCAT CSV, launch boxscore by site | Continuous | CSV | Direct | No (not stated) |
 
-**Seed check (Fact).** The GCAT licence permits reuse with citation. Space-Track needs an account, and its terms forbid redistribution, so it is unsuitable for a public GitHub Pages tool.
+**Seed check (Fact).** The GCAT licence permits reuse with citation. Space-Track needs an account, and its terms forbid redistribution (not yet verified), so it is unsuitable for a public GitHub Pages tool.
 
 **Best source (Opinion).** Use GCAT. It is open, citable and includes launch-site tables. Its field contents were not inspected because the download was blocked.
 
@@ -251,7 +251,7 @@ The portal is at [open.canada.ca](https://open.canada.ca/en/open-government-lice
 | Vaisala lightning research data request (CLDN/NLDN/GLD360 archive) | One-time archive, ≤5 yr, ≤1,000,000 km², 250-word abstract | Vaisala | https://www.vaisala.com/en/lp/request-vaisala-lightning-data-research-use | No price listed. The research policy targets university researchers who cannot fund a licence (UNVERIFIED whether it is free of charge) | Abstract reviewed within 2 weeks; delivery time varies | Stroke-level lightning for shortlisted sites. Note: no redistribution, and Vaisala reviews the work before publication. The page names NLDN and GLD360, not CLDN, so ask whether Canada is covered |
 | NAV CANADA aeronautical data licence | Data packs (aerodromes, obstacles, airways); one-time research subscription | NAV CANADA | https://www.navcanada.ca/en/aeronautical-information/data-sales.aspx | Quote after approval | Not stated | Authoritative digital aerodrome and obstacle data. Digital airspace is not listed, so ask |
 | Permission to reuse DAH airspace geometry | Written OK to publish layers digitised from TP 1820E | Transport Canada / NAV CANADA | https://www.navcanada.ca/en/dah20260903.pdf | Unknown | Unknown | Publishing restricted and danger areas on GitHub Pages |
-| Space-Track.org account | Free account; user agreement forbids passing data or analysis on without approval | US Space Force | https://www.space-track.org/auth/createAccount | Free (current US policy) | Not stated; access must be renewed periodically | Official SATCAT and TLEs. **Optional: GCAT (CC-BY) covers launch history without it** |
+| Space-Track.org account | Free account; user agreement forbids passing data or analysis on without approval (not yet verified) | US Space Force | https://www.space-track.org/auth/createAccount | Free (current US policy) | Not stated; access must be renewed periodically | Official SATCAT and TLEs. **Optional: GCAT (CC-BY) covers launch history without it** |
 | CHS NONNA data portal (UNVERIFIED if login needed) | Portal at data.chs-shc.ca, plus CHS NONNA Licence | DFO / CHS | https://data.chs-shc.ca/login | Not stated | Not stated | ~10 m near-shore bathymetry for coastal or sea-launch sites |
 | NASA Earthdata login (UNVERIFIED if needed for GHRC GLM Thunder Hour) | Free NASA account | NASA | https://doi.org/10.5067/GLM/DATA301 | UNVERIFIED | UNVERIFIED | Monthly 0.05° GLM lightning climatology, 2019+ |
 | Manual downloads (no key; host blocked in this sandbox only) | StatCan boundaries and Census Profile, CanVec, NRWN, NRN, CPCAD, CIRNAC treaties, permafrost, ECCC normals, GCAT TSVs, GEBCO subset | n/a | see manifest.csv | Free | n/a | Run from Colab, or ask for the domains to be allow-listed |

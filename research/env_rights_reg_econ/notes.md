@@ -14,24 +14,24 @@ Dated timeline, oldest first:
 
 | Date | Event | Source |
 |---|---|---|
-| 2019-06-04 | Nova Scotia's Environment Minister approved the Canso Spaceport Facility (Maritime Launch Services, MLS) with conditions, under Part IV of the provincial *Environment Act*. | [F] `nsecc2019canso` |
-| 2023-01-20 | Transport Canada (TC) announced an **interim approach**, planned to last about three years. Launches would be permitted case by case under existing law (*Aeronautics Act* / Canadian Aviation Regulations), with an interdepartmental review. A long-term framework was promised. | [F] `tc2023government` |
+| 2019-06-04 | Nova Scotia's Environment Minister approved the Canso Spaceport Facility (Maritime Launch Services, MLS) with conditions, under Part IV of the provincial *Environment Act*. | [F] `nse2019canso` |
+| 2023-01-20 | Transport Canada (TC) announced an **interim approach**, planned to last about three years. Launches would be permitted case by case under existing legislation, with an interdepartmental review. A long-term framework was promised. The release does not name the *Aeronautics Act*; that legal basis is stated in the foreword of TC's draft Application Requirements. The planned three-year period nominally ended around January 2026. | [F] `tc2023government`, `tc2025application` |
 | 2023-01-31 to 2023-04-04 | The Canadian Space Agency (CSA) consulted on modernizing Canada's overall space regulatory framework. The consultation page says no rocket may launch from Canada without authorization from the Minister of Transport. | [F] `csa2023consulting` |
 | 2024-08-02 | Canada and the US concluded **substantive negotiations** on a Technology Safeguards Agreement (TSA). It was **not signed** at that point. | [F] `gac2024canada` |
 | 2025-11-04 (approx.; date of the SpaceQ article) | Budget 2025 gave DND **$182.6M over three years** (from 2025–26) for a sovereign space launch capability. | [F] `spaceq2025federal`, `dnd2026minister` |
-| 2026-02-17 | The Defence Industrial Strategy (*Security, Sovereignty, Prosperity*) named **Space Launch** as one of Canada's ten Key Sovereign Capabilities. | [F] `dnd2026defence` |
+| 2026-02-17 | The Defence Industrial Strategy (*Security, Sovereignty, Prosperity*) named "Space" as one of Canada's ten Key Sovereign Capabilities (broad areas) and lists **Space Launch** under Space. | [F] `dnd2026defence` |
 | 2026-02-25 to 2026-04-13 | TC consulted publicly on its draft *Application Requirements* for authorizing uncrewed orbital and suborbital launches. The consultation is closed and no "What We Heard" report had been posted when checked. | [F] `tc2026consultation` |
-| 2026-03-16 | DND signed a **$200M, 10-year lease** for a dedicated pad at Spaceport Nova Scotia (MLS, near Canso), with initial operational capability required by the end of 2026. The same release announced the $105M "Launch the North" IDEaS contest (three first-round awards of $8.3M each) and Canada's intent to join NATO STARLIFT as a full member. | [F] `dnd2026minister`, `acoa2026historic` |
+| 2026-03-16 | The federal government **announced** a **$200M, 10-year agreement** for DND to lease a dedicated pad at Spaceport Nova Scotia (MLS, near Canso), with initial operational capability required by the end of 2026 and 90% Canadian spend. Neither release gives a signing date; SpaceQ reports $30M paid by 2026-09-30, so the agreement is in effect. The same release announced the $105M "Launch the North" IDEaS contest (three first-round awards of $8.3M each) and Canada's intent to join NATO STARLIFT as a full member. | [F] `dnd2026minister`, `acoa2026historic`, `spaceq2026maritime` |
 | 2026-03-27 | MLS published an investor update titled "Regulatory clearances complete for first commercial launch campaign". The update does not say which clearances. | [F] (company claim, low quality) `mls2026regulatory` |
 | 2026-04-21 | **Bill C-28, *Canadian Space Launch Act*** (An Act to amend the Aeronautics Act and other Acts) had first reading. Sponsor: Transport Minister Steven MacKinnon. | [F] `parl2026c28`, `tc2026minister` |
 | 2026-04-28 | Second-reading debate opened. | [F] `boucher2026canadian`, `hoc2026debates` |
 | 2026-05-12 | Library of Parliament published a preliminary legislative summary of C-28 (16 clauses). | [F] `lop2026legislative` |
-| 2026-07-07 | Isar Aerospace signed a 10-year deal for its own complex at Spaceport Nova Scotia. Construction starts in 2026, orbital launches are targeted by 2028, and Isar says it could fly up to 40 launches a year by 2029. | [F] `globalnews2026german` |
+| 2026-07-07 | Isar Aerospace signed a 10-year facilities-usage agreement (with two optional 5-year renewals) for its own complex at Spaceport Nova Scotia. Launch operations are to ramp up from 2028, and the *site* could support up to 40 launches a year by 2029 (site potential, not an Isar launch target). | [F] `globalnews2026german`, `isar2026sovereign` |
 | 2026-10-05 | SpaceQ reported the TSA is **still unsigned and not in force**. Global Affairs Canada (GAC) says administrative arrangements still have to be finalized. A US export-control review under the new US National Space Transportation Policy is due around 2026-12-18 and could affect the TSA. | [F] `boucher2026canadian`, `nse2026how` |
 | 2026-11-26 | **C-28 passed second reading, 196 to 130 (4 paired), and was referred to the House Standing Committee on Transport, Infrastructure and Communities.** LEGISinfo shows its status as "At consideration in committee in the House of Commons". | [F] `parl2026c28` |
 
 **Bottom line (Fact unless marked):**
-1. **There is still no launch-specific statute in force.** Launches are authorized case by case by the Minister of Transport under the *Aeronautics Act*. TC coordinates a review with up to 15 other federal departments and consults the host province or territory. [F] `tc2026commercial`
+1. **There is still no launch-specific statute in force.** Launches are authorized case by case by the Minister of Transport under the *Aeronautics Act* (legal basis per `tc2025application`). TC coordinates a review with up to 15 other federal departments and consults the host province or territory. [F] `tc2026commercial`. The "interim" approach was announced in 2023 to last about three years, so it is now running past its planned life (nominal end about January 2026); this matters for the regulatory-risk criterion. [F] `tc2023government`
 2. **TC does not currently license spaceports.** The launch operator has to show that its chosen site meets TC's requirements. [F] `tc2026commercial`
 3. **C-28 is in House committee.** Still to come: committee study, report stage, third reading, and all Senate stages before Royal Assent. Per the government's Question Period note, the amendments take effect on Royal Assent, and TC would then write supporting regulations. No timeline has been given. [F] `parl2026c28`, `tc2026question`. SpaceQ judged Royal Assent in 2027 more likely than in 2026. [O, SpaceQ's] `boucher2026canadian`
 4. **What C-28 would do,** per the Library of Parliament summary [F] `lop2026legislative`:
@@ -104,7 +104,7 @@ Dated timeline, oldest first:
 
 ### 1.8 Cumulative effects
 - **Definition.** Combined effects of the spaceport with other regional pressures, such as wind farms, fisheries and shipping.
-- **Canadian specifics.** The Canso site sits within the Sable Wind Farm lease area. [F] `mls2018canso`. Cadence assumptions matter: the Canso EA assumed up to 8 launches a year, while Isar alone now says up to 40 a year by 2029. [F] `mls2018canso`, `globalnews2026german`. **[O]** That gap suggests the 2019 EA may need re-examination at higher cadence. The agent has not verified whether an EA amendment has been filed.
+- **Canadian specifics.** The Canso site sits within the Sable Wind Farm lease area. [F] `mls2018canso`. Cadence assumptions matter: the Canso EA assumed up to 8 launches a year, while Isar's release says the site could support up to 40 a year by 2029. [F] `mls2018canso`, `isar2026sovereign`. **[O]** That gap suggests the 2019 EA may need re-examination at higher cadence. The agent has not verified whether an EA amendment has been filed.
 
 ---
 
@@ -138,7 +138,7 @@ Dated timeline, oldest first:
 - **Canadian specifics.** The Canso registration document includes a Mi'kmaq Ecological Knowledge Study (section 8.0) and Aboriginal engagement (section 10.2). The 2019 approval conditions include a community liaison committee and a public complaints system. [F] `mls2018canso`, `globalnews2019canso`. The March 2026 ACOA release does not mention Mi'kmaq communities. [F] `acoa2026historic`
 
 ### 2.6 Lessons from contested sites
-- **Alcântara (Brazil).** The Inter-American Court (Series C No. 548, 2024-11-21) found Brazil violated the collective property and prior-consultation rights of quilombola communities displaced for the launch centre. [F] `corteidh2024quilombola`. In the early 1980s, 312 families from 32 communities were evicted. Reparations include titling 78.1 ha and US$4M, plus FPIC on future measures. [F] `socioambiental2024historic`
+- **Alcântara (Brazil).** The Inter-American Court (Series C No. 548, judgment dated 2024-11-21, notified 2025-03-13) found Brazil internationally responsible (Brazil had partially acknowledged responsibility); it violated the collective property and prior-consultation rights of quilombola communities displaced for the launch centre. [F] `corteidh2024quilombola`, `corteidh2025press`. In the early 1980s, 312 families from 32 communities were evicted. Reparations include titling 78.1 ha and US$4M, plus FPIC on future measures. [F] `socioambiental2024historic`
 - **Spaceport Camden (USA).** Voters rejected the county's land purchase on 2022-03-08 after about a decade of effort and US$10.3M spent. The concerns were debris over Cumberland Island, a contaminated former industrial site, and cost. [F] `gpb2022voters`, `npr2022georgia`
 - **Lesson. [O]** Early, Crown-led consultation, plus avoiding overflight of protected or inhabited land, lowers the risk of a project being stopped. Treat displacement of any community as an exclusion.
 
@@ -169,7 +169,7 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 ### 3.7 Defence demand: NORAD, Arctic, NATO, Five Eyes
 - **Facts.**
   - The NORAD modernization annex of *Our North, Strong and Free* (2024) funds a layered system of over-the-horizon radar and satellites under $6.9B for surveillance, plus Arctic satellite communications. It does **not** mention launch. [F] `dnd2024our`
-  - The Defence Industrial Strategy commits to 5% of GDP on defence and security by 2035, lists Space Launch as a sovereign capability, and includes $2.67B for Northern Operational Support Hubs. [F] `dnd2026defence`
+  - The Defence Industrial Strategy commits to 5% of GDP on defence and security by 2035, lists Space Launch under "Space", one of its ten Key Sovereign Capabilities, and includes $2.67B for Northern Operational Support Hubs. [F] `dnd2026defence`
   - Canada intends to join NATO STARLIFT, which aims at short-notice allied launch from spaceports across the Alliance. [F] `dnd2026minister`
 - **Five Eyes–specific responsive-launch demand: UNVERIFIED** (no source opened).
 
@@ -182,10 +182,10 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 
 ### 4.1 Capex and opex per pad (published figures only)
 - **Spaceport Nova Scotia.** DND leases one pad and its services for $200M over 10 years. **[E]** That averages $20M a year (simple division). This is a lease price, not construction capex. 90% must be spent in Canada. [F] `dnd2026minister`
-- **Isar at Canso.** Isar pays MLS **US$3.75M per quarter** once the contract is fully underway. **[E]** That is US$15M a year (×4). [F] `globalnews2026german`
+- **Isar at Canso.** Isar pays MLS **US$3.75M per quarter** once the contract is fully underway, with a 30-month fee waiver starting at the end of year 1. [F] `globalnews2026german`, `isar2026sovereign`. **[E]** Over the 10-year term: 40 quarters − 10 waived = 30 × US$3.75M = US$112.5M, i.e. about US$11.25M a year on average (not US$15M).
 - **Spaceport America (New Mexico) operations.**
   - FY24 budget: $11.58M in total, of which $7.33M operating revenue and $4.25M state General Fund (about 65% self-funded). Capital items listed: reception centre about $18M, hangar $7–10M, runway maintenance $25M. [F] `mclaughlin2023update`
-  - FY2026 revenue was about $6.9M, after anchor tenant Virgin Galactic cut its monthly fee from $188,888 to $50,000. [F] `dammassa2026spaceport`
+  - FY2026 revenue was about $6.9M, after anchor tenant Virgin Galactic cut its monthly user fee from $188,888 to $50,000 (−73.5%), invoking a 2018 letter-of-agreement clause; the cut was first announced in 2024. [F] `dammassa2026spaceport`
   - **Construction cost: UNVERIFIED.** The LFC column says only "hundreds of millions of dollars". [F] `lfc2021newsletter`
 - **No peer-reviewed per-pad capex figure was found in this session.**
 
@@ -200,7 +200,7 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 
 ### 4.4 Anchor tenants and stranded-asset risk
 - **Facts.**
-  - Spaceport America depends on one anchor tenant. Virgin Galactic had not flown from there in more than two years and invoked a 2018 clause to cut fees by 73.5%. Legislators objected to the state paying operating costs. [F] `dammassa2026spaceport`
+  - Spaceport America depends on one anchor tenant. Virgin Galactic had not flown from there in more than two years and invoked a 2018 letter-of-agreement clause to cut its monthly user fee by 73.5% (first announced in 2024; reported in August 2026 as hurting FY2026 revenue). Legislators objected to the state paying operating costs. [F] `dammassa2026spaceport`
   - Spaceport Camden was halted before construction after about US$10.3M spent. [F] `gpb2022voters`
   - Canso now has two anchor commitments, DND and Isar. [F] `dnd2026minister`, `globalnews2026german`
 - **Metric. [O]** Number of committed tenants and the share of revenue from the largest one (a concentration index).
@@ -209,6 +209,7 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 - **Facts.**
   - Federal funding so far: DND pad lease ($200M); Launch the North grants ($105M); Budget 2025 sovereign launch ($182.6M over three years); ACOA Regional Defence Investment Initiative ($38.2M over three years, of which more than $8M announced for 16 projects). [F] `dnd2026minister`, `acoa2026historic`, `spaceq2025federal`
   - The Library of Parliament says the $200M is a 10-year agreement, but its description reads as if it were part of Budget 2025's $182.6M. **The two figures should not be added together without confirmation.** [F] `lop2026legislative`
+  - The DND release does not say whether Launch the North ($105M) is funded from Budget 2025's $182.6M. **Do not add these two figures either without confirmation.** [F] `dnd2026minister` (absence noted by red-team fact-check 2026-11-29)
   - BetaKit's headline "nearly $225 million" (seen in search results only, not opened) is UNVERIFIED.
 
 ### 4.6 Insurance and third-party liability
@@ -227,7 +228,7 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 
 ## 5. OPERATIONS AND CADENCE (Theme 10)
 
-- **Cadence assumptions.** Canso's EA assumed 3 launches in year 1, rising to 8 a year. [F] `mls2018canso`. Isar says up to 40 a year by 2029. [F] `globalnews2026german`. Falcon 9 flew 46 times from Vandenberg in 2024. [F] `kellison2025here`
+- **Cadence assumptions.** Canso's EA assumed 3 launches in year 1, rising to 8 a year. [F] `mls2018canso`. Isar's release says the site could support up to 40 a year by 2029. [F] `isar2026sovereign`. Falcon 9 flew 46 times from Vandenberg in 2024. [F] `kellison2025here`
 - **Range scheduling and closures.** At Canso: restricted airspace up to 60,000 ft; a public access closure on launch days; notices to NAV CANADA, the Coast Guard and mariners; offshore clearing until about T-3 h. [F] `mls2018canso`. NAV CANADA procedures themselves: UNVERIFIED.
 - **Weather.** Canso go/no-go criteria would depend on wind (to keep the exhaust plume off populated areas). Mean wind 23 km/h with gusts to 139 km/h (2011–2016). [F] `mls2018canso`. Scrub-rate statistics: not obtained (coordinate with the geo/weather agent).
 - **Recovery operations.** Flyback and landing booms (§1.4) and downrange stage recovery. Canadian recovery practice: UNVERIFIED.

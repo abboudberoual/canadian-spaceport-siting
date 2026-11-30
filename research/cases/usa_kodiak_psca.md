@@ -17,8 +17,8 @@ Labelling: every bullet with a citation key is **Fact** (sourced, checked 2026-1
 - Jul 2026: US Air Force awards Rocket Lab US$266 M for up to 18 suborbital missile-defence launches from PSCA through 2028; AAC building a dedicated pad; ~140 acres added at Narrow Cape [alaskapublic2026rocketlab]
 
 ## Site rationale (why there)
-- Access to high-inclination, polar and sun-synchronous orbits (SSO: a near-polar orbit that keeps the same local solar time) between 59° and 110° inclination; AAC claims the widest launch-azimuth range of any US spaceport [aac2026spaceports; faa2026psca]
-- Only commercial vertical orbital spaceport not co-located on a federal range; "first FAA-licensed spaceport not co-located on a federal range" [aac2026spaceports; faa2026psca]
+- PSCA claims access to high-inclination, polar and sun-synchronous orbits (SSO: a near-polar orbit that keeps the same local solar time) between 59° and 110° inclination; AAC claims the widest launch-azimuth range of any US spaceport [aac2026spaceports; faa2024pacific]
+- Only commercial vertical orbital spaceport not co-located on a federal range; "first FAA-licensed spaceport not co-located on a federal range" [aac2026spaceports; faa2024pacific]
 - Founded to grow an Alaskan aerospace industry; dual-use (government + commercial) [nasaspaceflight2016kodiak]
 
 ## Orbit classes served
@@ -27,7 +27,7 @@ Polar, SSO, high-inclination LEO; suborbital missile-defence/hypersonic tests [a
 ## Cost and schedule
 - Original construction cost: UNVERIFIED.
 - 2014 damage repair: est. US$26–29 M, paid from state insurance; repairs paused Dec 2014 during a state budget shortfall [wikipedia2026psca]
-- FY2025: revenue US$20.1 M (83 % federal, 16 % commercial), operating expenses US$15.5 M, no state general-fund appropriation; 51 staff (28 in Kodiak) [aac2026annual]
+- FY2025: revenue US$20.1 M, of which 83 % (US$16.6 M) from federal customers and 16 % commercial (the report gives no agency breakdown of federal revenue, so the defence share is UNVERIFIED), operating expenses US$15.5 M, no state general-fund appropriation; 51 staff (28 in Kodiak) [aac2026annual]
 - 2022: operating budget about US$15 M, ~40 staff [alaskapublic2022commercial]
 
 ## Cadence achieved
@@ -50,7 +50,7 @@ Polar, SSO, high-inclination LEO; suborbital missile-defence/hypersonic tests [a
 FAA (Federal Aviation Administration) launch site operator licence (14 CFR); each launch operator also needs its own FAA licence; federal DoD tests use the site under contract [faa2026spaceports; alaskapublic2026rocketlab]
 
 ## Lessons learned for Canada
-1. A sub-arctic, state-owned spaceport can survive on federal defence demand; commercial small-launch demand alone was volatile (Astra, ABL exits) [aac2026annual; wikipedia2026psca].
+1. A sub-arctic, state-owned spaceport can survive on federal customer revenue (83 % of FY2025 revenue, no state operating funds; the defence share of that is UNVERIFIED); commercial small-launch demand alone was volatile (Astra, ABL exits) [aac2026annual; wikipedia2026psca].
 2. A single launch failure can close a site for two years; insurance and repair funding must be arranged before first launch [wikipedia2026psca].
 3. Road, beach and fishery access are the main friction points; early, continuous communication and a negotiated master plan matter more than technical safety arguments [alaskapublic2022commercial].
 4. **Opinion:** Kodiak's 59–110° inclination window is closely comparable to what Nova Scotia or Newfoundland could offer; its licence cap negotiation (9→36/yr) is a useful benchmark for Canadian environmental assessments.
@@ -59,4 +59,4 @@ FAA (Federal Aviation Administration) launch site operator licence (14 CFR); eac
 Cold maritime climate, island/peninsula geography, small community, fisheries conflicts, provincial-style ownership and reliance on federal customers all map directly onto Atlantic-Canada candidates. Difference: Canada lacks an equivalent defence test demand (missile defence) to anchor revenue.
 
 ## References (keys)
-wikipedia2026psca; nasaspaceflight2016kodiak; alaskapublic2022commercial; aac2026annual; aac2026spaceports; faa2026psca; faa2026spaceports; alaskapublic2026rocketlab; wikipedia2024spaceflight; wikipedia2025spaceflight
+wikipedia2026psca; nasaspaceflight2016kodiak; alaskapublic2022commercial; aac2026annual; aac2026spaceports; faa2024pacific; faa2026spaceports; alaskapublic2026rocketlab; wikipedia2024spaceflight; wikipedia2025spaceflight

@@ -43,7 +43,7 @@ The inputs are r_GEO = 42 164 km (from GM and ω), v_GEO = 3 074.7 m/s and trans
 | Equator (0°) | 465 | 0° | 1 477 | 0 |
 | Kourou (5.23°, latitude as listed in satsig example, not separately verified) | 463 | 5.2° | 1 491 | 14 |
 | Cape Canaveral (28.5°, `martinezsanchez2005performance`) | 409 | 28.5° | 1 836 | 359 |
-| Canso NS (45.31°, from 45°18'37"N in `mls2018registration`) | 327 | 45.3° | 2 258 | 780 |
+| Canso NS (45.31°, from 45°18'37"N in `mls2018canso`) | 327 | 45.3° | 2 258 | 780 |
 | Churchill MB (58.7°, seed value. Parks Canada says only "59th parallel" `pc2026churchill`) | 242 | 58.7° | 2 627 | 1 150 |
 | Andøya NO (69°, `andoya2026orbital`) | 167 | 69° | 2 913 | 1 436 |
 
@@ -70,7 +70,7 @@ These are inertial azimuths. The heading actually flown relative to the ground d
 - **Why it matters**: It fixes which mission classes are "free" and which need dog-legs or plane changes that cost performance.
 - **How measured**: Site latitude, taken from surveyed pad coordinates.
 - **Thresholds and scoring in the literature**: Oz scores "distance to equator" as a sub-criterion with 24.5 % local weight under Technical `oz2022decision`. Perwitasari scores "near equatorial" at 9.4 % `perwitasari2019indonesia`. Finger & McCleskey list latitude as a traditional characteristic. They found no clear correlation between latitude and payload delivered over 2000–2009 `finger2010spaceport`.
-- **Canadian specifics (Fact)**: Canso pad centre is 45°18'37.40"N, 060°59'35.85"W `mls2018registration`. MLS advertises 45° minimum-inclination LEO, 90° polar and 98° SSO `mls2026spaceport`. Churchill is on the 59th parallel `pc2026churchill`. The seed value of 58.7° is `UNVERIFIED` to the decimal.
+- **Canadian specifics (Fact)**: Canso pad centre is 45°18'37.40"N, 060°59'35.85"W `mls2018canso`. MLS advertises 45° minimum-inclination LEO, 90° polar and 98° SSO `mls2026spaceport`. Churchill is on the 59th parallel `pc2026churchill`. The seed value of 58.7° is `UNVERIFIED` to the decimal.
 - **Data source**: Surveyed coordinates from proponents, or NRCan geographic names (not opened, suggested).
 
 ### 1.2 Due-east velocity gain from Earth rotation
@@ -103,11 +103,11 @@ These are inertial azimuths. The heading actually flown relative to the ground d
 - **Definition**: The set of azimuths for which the flight corridor and downrange impact areas avoid populated land.
 - **Regulatory measurement (Fact)**: For US site location review, the orbital flight corridor runs to 5 000 nm downrange, or until the instantaneous impact point (IIP) leaves Earth. It must contain debris of ballistic coefficient ≥ 3 psf from non-nominal flight `faa2026launchcorridor`. Appendix A builds it without a trajectory, using debris dispersion radius Dmax of 1.20–2.14 nm and overflight exclusion distance of 3.30–12.86 nm by vehicle class, with segments at 10 nm and 100 nm `faa2026method`.
 - **Literature**: Kodiak markets "largest launch azimuth range" `aac2026spaceports`. Finger & McCleskey treat azimuth range as a near-invariant site trait `finger2010spaceport`. Wu et al. compute feasible azimuths with a ΔV model and test hazard buffers of 5°, 7.5° and 10° around each trajectory `wu2024spaceport`.
-- **Canadian specifics (Estimate/Opinion)**: From Canso, a southerly polar or SSO azimuth (about 180–191°) runs over the open Atlantic. MLS's 2018 registration describes all trajectories heading south over the Atlantic toward the Caribbean (Fact `mls2018registration`). A northerly SSO azimuth (about 349°) would cross Cape Breton, the Gulf of St Lawrence and Quebec/Labrador. That is Opinion from map geometry and needs GIS confirmation. From Churchill, a northerly azimuth (about 344–360°) crosses Hudson Bay, Nunavut and then the Arctic Ocean. A southerly one (about 180–196°) crosses Manitoba and US territory. US overflight would also need FAA/US coordination, which I could not verify this session.
+- **Canadian specifics (Estimate/Opinion)**: From Canso, a southerly polar or SSO azimuth (about 180–191°) runs over the open Atlantic. MLS's 2018 registration describes all trajectories heading south over the Atlantic toward the Caribbean (Fact `mls2018canso`). A northerly SSO azimuth (about 349°) would cross Cape Breton, the Gulf of St Lawrence and Quebec/Labrador. That is Opinion from map geometry and needs GIS confirmation. From Churchill, a northerly azimuth (about 344–360°) crosses Hudson Bay, Nunavut and then the Arctic Ocean. A southerly one (about 180–196°) crosses Manitoba and US territory. US overflight would also need FAA/US coordination, which I could not verify this session.
 - **Greenland overflight**: `UNVERIFIED`. Searches ran out before this could be checked. It is a GIS task for the tool.
 
 ### 1.7 First-stage and fairing drop zones
-- **Fact**: The 2018 Canso design dropped first stage and fairing just over 2 000 km south of the site, without recovery `mls2018registration`.
+- **Fact**: The 2018 Canso design dropped first stage and fairing just over 2 000 km south of the site, without recovery `mls2018canso`.
 - **Fact**: Australia defines drop zones as 3-sigma dispersion footprints (0.997 probability). No launch proceeds if anyone may be inside the 1×10⁻⁶ individual-risk contour `asa2019flight`.
 - **Literature weight**: Perwitasari ranks "dropzone/flight trajectory" as the #1 sub-criterion, at 21 % `perwitasari2019indonesia`. Oz weights flight trajectory at 46.9 % of Safety `oz2022decision`.
 
@@ -135,7 +135,7 @@ These are inertial azimuths. The heading actually flown relative to the ground d
 
 - **Fact**: Today, launches need permission from the Minister of Transport under an *Interim Commercial Space Launch Program*. Up to 15 federal departments review an application, and the province or territory is consulted. Factors include proximity to population, environment, security, and air and marine traffic. Spaceports are not licensed separately, but the site must meet TC requirements `tc2026commercial`.
 - **Fact**: The legal basis is the Aeronautics Act, whose "aircraft" definition includes rockets `tc2025application`, `lop2026legislative`.
-- **Fact**: TC's draft "Application Requirements…" (v0.4, 2025-04-30, marked draft) copies Part 450's numerical criteria. It requires a 6-DOF trajectory analysis, debris analysis, a toxic release analysis, flight-abort tiers by conditional Ec, and agreements with NAV CANADA (airspace) and the Coast Guard/TC (NOTMAR, NAVWARN, NAVAREA). It cites FAA Parts 415/417/420/450 and RCC 319-19 and 324-11 `tc2025application`.
+- **Fact**: TC's draft "Application Requirements…" (v0.4, 2025-04-30, marked draft) copies Part 450's numerical criteria. It requires a 6-DOF trajectory analysis, debris analysis, a toxic release analysis, flight-abort tiers by conditional Ec, and agreements with NAV CANADA (airspace) and the Coast Guard/TC (NOTMAR, NAVWARN, NAVAREA). It cites FAA Parts 415/417/420/450 (not yet verified) and RCC 319-19 and 324-11 `tc2025application`.
 - **Fact**: Bill C-28, the *Canadian Space Launch Act*, was introduced on 2026-04-21 `tc2026minister`. It would create permits, certified launch and re-entry sites, federal zoning around sites (after attempting agreement with provinces), ministerial stop powers, and indemnification and financial-responsibility rules `lop2026legislative`.
 - **Status**: LEGISinfo shows second reading completed 2026-11-26 (vote 196–130). The bill is now at House committee (TRAN). It has had no Senate stages and no Royal Assent `parl2026c28`. **Discrepancy**: my extraction of the LOP summary said second reading was 2026-04-28. Treat LEGISinfo as authoritative. Aboud should check page 1 of the LOP PDF.
 - **Implication (Opinion)**: The tool should use the Part 450 / TC-draft numbers (1×10⁻⁴ collective, 1×10⁻⁶ individual) as hard constraints. It should flag them as "draft Canadian, mirrors US" until regulations under C-28 exist.
@@ -154,13 +154,13 @@ These are inertial azimuths. The heading actually flown relative to the ground d
 
 ### 3.2 Population exclusion and hazard areas
 - **Fact**: An overflight exclusion zone is required wherever 1×10⁻⁴ would be exceeded with one person in the open `faa2026launchcorridor`. Hazard areas must be publicized, surveyed, controlled or evacuated `faa2026control`.
-- **Canadian example (Fact)**: The Canso design used clearance of 380 m from the HIF during upper-stage propellant movement, 823 m during first-stage fuelling, and a 2 km final-countdown exclusion radius accepted by TC. The nearest residence is about 3 km away, opposite the trajectory `mls2018registration`.
+- **Canadian example (Fact)**: The Canso design used clearance of 380 m from the HIF during upper-stage propellant movement, 823 m during first-stage fuelling, and a 2 km final-countdown exclusion radius accepted by TC. The nearest residence is about 3 km away, opposite the trajectory `mls2018canso`.
 - **Bill C-28** adds federal zoning powers around certified sites `lop2026legislative`. This is a new siting lever in Canada.
 
 ### 3.3 Toxic propellant dispersion
 - **Fact**: §450.139 requires a toxic release hazard analysis using worst-case or maximum-credible releases. Risk is managed either by containment (evacuation or meteorological constraints) or by toxic risk assessment against §450.101. Thresholds must be ones "accepted by the Administrator", so no specific AEGL/ERPG is mandated. Kerosene is exempt by default `faa2026toxic`.
 - **Fact**: US ranges use REEDM to map concentrations and LATRA to estimate Pc/Ec. They run pre-launch with statistical winds and again on the day with measured winds `nrc2000streamlining`. The NRC reviewed exposure-response functions for HCl, NO₂ and HNO₃ `nrc1998assessment`.
-- **Canadian (Fact)**: The 2018 Canso vehicle used NTO/UDMH in the upper stage, and payloads may carry hydrazine/MMH `mls2018registration`. The TC draft requires toxic hazard areas with evacuation plans or met constraints `tc2025application`.
+- **Canadian (Fact)**: The 2018 Canso vehicle used NTO/UDMH in the upper stage, and payloads may carry hydrazine/MMH `mls2018canso`. The TC draft requires toxic hazard areas with evacuation plans or met constraints `tc2025application`.
 - **Hydrazine/N₂O₄ AEGL values**: `UNVERIFIED`. The EPA page could not be fetched.
 - **Siting use (Opinion)**: Use propellant class as a multiplier on the required buffer. A kerosene/methane/LOX-only site needs a much smaller toxic buffer than a hypergolic one.
 
@@ -171,14 +171,14 @@ These are inertial azimuths. The heading actually flown relative to the ground d
   - Public-area distance (Div 1.1): 1 250 ft for 450–30 000 lb NEW. 40·NEW^(1/3) for 30 000–100 000 lb. 2.42·NEW^0.577 for 100 000–250 000 lb. 50·NEW^(1/3) above 250 000 lb. Public traffic route distance is 60 % of public-area distance. Intraline distance is 18·NEW^(1/3) ft.
 - **Fact**: The TC draft uses a metric public-area relation, −251.7 + 118.8·ln(NEQ), for NEQ between 204 and 227 477 kg `tc2025application`.
 - **Other standards (Fact)**: DESR 6055.09 Ed. 1 Ch. 1 (Feb 2024) is the current DoD regulation `ddesb2024defense`. NASA-STD-8719.12 Rev B is active (effective 2018-05-23) `nasa2018safety`. I did not extract their K-factors (`UNVERIFIED`).
-- **Estimate (worked example)**: The 2018 Canso vehicle carried 538 288 lbm of propellant in total, of which 508 335 lbm was LOX/RP-1 first stage `mls2018registration`. TNT equivalence for LOX/RP-1 = 0.20×500 000 + 0.10×8 335 ≈ 100 834 lb. Adding upper-stage NTO/UDMH at 10 % (≈2 995 lb) gives NEW ≈ 103 800 lb. Public-area distance = 2.42 × 103 800^0.577 ≈ 1 900 ft ≈ 580 m (checked with Python). It is a screening figure only. Real plans also consider debris and fragment ranges, which explains why the operational exclusion radius was 2 km.
+- **Estimate (worked example)**: The 2018 Canso vehicle carried 538 288 lbm of propellant in total, of which 508 335 lbm was LOX/RP-1 first stage `mls2018canso`. TNT equivalence for LOX/RP-1 = 0.20×500 000 + 0.10×8 335 ≈ 100 834 lb. Adding upper-stage NTO/UDMH at 10 % (≈2 995 lb) gives NEW ≈ 103 800 lb. Public-area distance = 2.42 × 103 800^0.577 ≈ 1 900 ft ≈ 580 m (checked with Python). It is a screening figure only. Real plans also consider debris and fragment ranges, which explains why the operational exclusion radius was 2 km.
 
 ### 3.5 Debris footprints
 - See §1.6–1.7. Appendix A Dmax and DOEZ by vehicle class `faa2026method`. Australia uses 3-sigma footprints `asa2019flight`.
 
 ### 3.6 Airspace (NOTAM) and maritime (NAVAREA) closures
 - **Fact (US)**: Aircraft hazard areas are sized for P(strike) ≤ 1×10⁻⁶. Debris response areas are activated after failures. DRA procedures generally do not apply outside US airspace `faa2025debris`. Pre-launch closures often run from the surface upward, at least 100 miles downrange and tens of miles wide. Real-time debris hazard volumes could be much smaller `larson2018protecting`.
-- **Fact (Canada)**: The Canso design planned restricted airspace to 60 000 ft with NAV CANADA NOTAMs, Coast Guard NOTMARs, notices at least 2 weeks ahead, and Coast Guard patrols `mls2018registration`. The TC draft requires NAV CANADA and Coast Guard agreements `tc2025application`. Canada coordinates NAVAREA XVII and XVIII (Arctic) `ccg2026navigational`. Which NAVAREA covers the Nova Scotia offshore is `UNVERIFIED` here.
+- **Fact (Canada)**: The Canso design planned restricted airspace to 60 000 ft with NAV CANADA NOTAMs, Coast Guard NOTMARs, notices at least 2 weeks ahead, and Coast Guard patrols `mls2018canso`. The TC draft requires NAV CANADA and Coast Guard agreements `tc2025application`. Canada coordinates NAVAREA XVII and XVIII (Arctic) `ccg2026navigational`. Which NAVAREA covers the Nova Scotia offshore is `UNVERIFIED` here.
 - **Fact (analogue)**: Andøya's polar launches need danger areas in the Norwegian, Icelandic and Greenland flight information regions (FIRs). These are coordinated with Avinor and Isavia `bogan2024andoya`. **Implication (Opinion)**: Canadian northward launches will need Nav Canada, Isavia/Greenland and possibly US coordination. Count the number of foreign FIRs crossed as a siting criterion.
 - **Literature**: Wu et al. put a cost on air-traffic disruption (about $293 per rerouted flight, using OpenSky ADS-B data) `wu2024spaceport`.
 

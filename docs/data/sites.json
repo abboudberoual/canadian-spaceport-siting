@@ -1,0 +1,136 @@
+{
+ "note": "Approximate locations for an overview map. Not surveyed pad positions. Andøya and Space Hub Sutherland are not mapped: no verified coordinates in our case files yet.",
+ "checked": "2026-11-29",
+ "sites": [
+  {
+   "id": "nova_scotia",
+   "name": "Spaceport Nova Scotia",
+   "place": "Near Canso, Nova Scotia, Canada",
+   "group": "canada",
+   "lat": 45.3104,
+   "lon": -60.9933,
+   "coord_source": "research/TAXONOMY.md O1 (pad centre, mls2018canso); case file gives 45.3°N",
+   "lesson": "Orbital plans slip: a first launch was planned for 2021; orbital readiness is now reported for Q1 2028.",
+   "claims": [
+    "C18"
+   ]
+  },
+  {
+   "id": "nordspace",
+   "name": "Atlantic Spaceport Complex (NordSpace)",
+   "place": "Newfoundland, Canada",
+   "group": "canada",
+   "lat": 46.886,
+   "lon": -55.3069,
+   "coord_source": "research/cases/canada_other_proposals.md (centre of the 3 NM marine exclusion zone; pad position estimated)",
+   "lesson": "Authorization windows matter: an attempt halted on the last day of an authorization meant waiting for a new one.",
+   "claims": [
+    "C20"
+   ]
+  },
+  {
+   "id": "churchill",
+   "name": "Churchill Rocket Research Range",
+   "place": "Churchill, Manitoba, Canada",
+   "group": "canada",
+   "lat": 58.7342,
+   "lon": -93.8203,
+   "coord_source": "research/cases/canada_churchill.md",
+   "lesson": "A northern range can run for decades and still close when its funding is cut.",
+   "claims": [
+    "C21"
+   ]
+  },
+  {
+   "id": "esrange",
+   "name": "Esrange",
+   "place": "Near Kiruna, Sweden",
+   "group": "analogue",
+   "lat": 67.85,
+   "lon": 21.17,
+   "coord_source": "Derived: Kiruna (Natural Earth populated places) moved 40 km east, per research/cases/sweden_esrange.md; rough position",
+   "lesson": "A ready pad does not bring a ready rocket: no orbital launch from Esrange, SaxaVord or Sutherland by late 2026.",
+   "claims": [
+    "C24"
+   ]
+  },
+  {
+   "id": "saxavord",
+   "name": "SaxaVord",
+   "place": "Unst, Shetland, UK",
+   "group": "analogue",
+   "lat": 60.8183,
+   "lon": -0.7692,
+   "coord_source": "research/cases/uk_saxavord_sutherland.md",
+   "lesson": "A ready pad does not bring a ready rocket: no orbital launch from SaxaVord, Esrange or Sutherland by late 2026.",
+   "claims": [
+    "C24"
+   ]
+  },
+  {
+   "id": "kodiak",
+   "name": "Pacific Spaceport Complex – Alaska",
+   "place": "Kodiak Island, Alaska, USA",
+   "group": "analogue",
+   "lat": 57.4353,
+   "lon": -152.34,
+   "coord_source": "research/cases/usa_kodiak_psca.md",
+   "lesson": "A northern spaceport can lean on federal customers: 83% of Alaska Aerospace's FY2025 revenue came from them.",
+   "claims": [
+    "C25"
+   ]
+  },
+  {
+   "id": "alcantara",
+   "name": "Alcântara",
+   "place": "Maranhão, Brazil",
+   "group": "analogue",
+   "lat": -2.3394,
+   "lon": -44.4175,
+   "coord_source": "research/cases/brazil_alcantara.md",
+   "lesson": "Consultation is not optional: the Inter-American Court found Brazil internationally responsible.",
+   "claims": [
+    "C27"
+   ]
+  },
+  {
+   "id": "whalers_way",
+   "name": "Whalers Way",
+   "place": "Eyre Peninsula, South Australia",
+   "group": "analogue",
+   "lat": -34.9167,
+   "lon": 135.65,
+   "coord_source": "research/cases/australia_arnhem_whalers_way.md",
+   "lesson": "Environmental land rules can stop a site late: a state council refused the vegetation-clearing change it needed.",
+   "claims": [
+    "C28"
+   ]
+  },
+  {
+   "id": "starbase",
+   "name": "Starbase",
+   "place": "Boca Chica, Texas, USA",
+   "group": "analogue",
+   "lat": 25.9875,
+   "lon": -97.1864,
+   "coord_source": "research/cases/spacex_starbase.md",
+   "lesson": "An environmental cap is not a launch licence: clearing up to 25 launches a year was one step, licence changes another.",
+   "claims": [
+    "C30"
+   ]
+  },
+  {
+   "id": "spaceport_america",
+   "name": "Spaceport America",
+   "place": "Sierra County, New Mexico, USA",
+   "group": "analogue",
+   "lat": 32.9903,
+   "lon": -106.9697,
+   "coord_source": "research/cases/virgin_orbit_galactic_spaceport_america.md",
+   "lesson": "One anchor tenant is a risk: Virgin Galactic cut its monthly fee by 73.5%, using a clause in a 2018 agreement.",
+   "claims": [
+    "C31"
+   ]
+  }
+ ]
+}

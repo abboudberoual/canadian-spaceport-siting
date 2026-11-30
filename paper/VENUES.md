@@ -17,12 +17,12 @@
 - **Next edition (Fact):** Poznań, Poland, 27 September to 1 October 2027 `iaf2027iacpage`. IAC 2028 will be in Samarkand, Uzbekistan, 9–13 October 2028 `iaf2026iacevents`.
 - **Format (Fact):** 400-word abstract plus title, submitted through the IAF platform. Selected papers become oral Technical Sessions or Interactive Presentations, which the IAF treats as equal. A paper goes into the Proceedings only if the author presents it in person. Students may submit up to 3 abstracts and present at most 2 papers. The abstract must be original and not under review or submitted to another event `iaf2027cfp`.
 - **Deadlines (Fact):**
-  - Technical Session abstracts: **28 February 2027, 23:59 CET** `iaf2027cfp`, `iaf2027engage`
+  - Technical Session abstracts: **28 February 2027, 23:59 CET** (not yet verified) `iaf2027cfp`, `iaf2027engage`
   - Final selection: by the International Programme Committee at the IAF Spring Meetings in Paris, March 2027 (no exact day given) `iaf2027cfp`
   - Special Session applications: 12 February 2027. Global Networking Forum submissions: 26 March 2027 `iaf2027engage`
   - Full-manuscript deadline: not shown in the parts of the Call for Papers I read. **Not announced as of 2026-11-29** (as far as I could see).
 - **Relevant symposia (Fact, from the IAC 2027 Call for Papers)** `iaf2027cfp`:
-  - **D6.3 "Enabling safe commercial spaceflight: vehicles and spaceports"**: its description covers spaceport selection, launch and landing site factors and launch-site safety. This is the closest match to the paper.
+  - **D6.3 "Enabling safe commercial spaceflight: vehicles and spaceports"**: its description covers spaceport selection, launch and landing site factors and launch-site safety (not yet verified). This is the closest match to the paper.
   - D6.1 Commercial Spaceflight Safety and Emerging Issues. D6.2/D2.9 Sustainable approaches and impact of space transportation on Earth, the space environment and general safety.
   - D2.2 Launch Services, Missions, Operations, and Facilities (ground infrastructure). D2.7 Small Launchers, including sub-orbital and student rocketry.
   - E3.4 Policy and Regulatory Approaches for Governing Safety, Security and Sustainability in Space (40th IAA Symposium on Space Policy, Regulations and Economics). E7.7 Recent developments in national and regional space legislation.
@@ -33,7 +33,7 @@
   - **Fact:** The Call for Papers lists Canada among the countries whose students can be sponsored through the International Space Education Board (ISEB) `iaf2027cfp`.
   - **Fact (older call, a guide only):** In the Canadian Space Agency (CSA) call for IAC student participation, which has "2023" in its URL, eligible students were Canadian citizens or permanent residents studying full-time at a Canadian post-secondary institution who had submitted an IAC abstract. The grant covered up to $4,200 for in-person attendance plus ISEB activities, and an extra $950 for anyone selected for the Space Generation Congress. The CSA advised waiting for the IAF's answer on the abstract, which usually comes by the end of April, before applying `csa2023iacstudent`. **The CSA call for IAC 2027 was not announced as of 2026-11-29.**
 - **Costs:** IAC 2027 registration fees were not shown on any IAF page I opened. **Not announced as of 2026-11-29.**
-- **Fit: 3 (Opinion).** D6.3 names spaceport selection explicitly, and IAC has a strong student track and Canadian funding for students.
+- **Fit: 3 (Opinion).** D6.3 names spaceport selection explicitly (not yet verified), and IAC has a strong student track and Canadian funding for students.
 
 ### A2. CASI ASTRO 2027 (Canadian Aeronautics and Space Institute)
 - **Organiser (Fact):** Canadian Aeronautics and Space Institute (CASI) `casi2026home`
@@ -72,7 +72,7 @@
 ### A5. AIAA Regional Student Conference, Region I (2027)
 - **Organiser (Fact):** AIAA
 - **Official URLs:** https://aiaa.org/get-involved/university-students/regional-student-conferences/ and https://aiaa.org/events/2027-region-i-student-conference/
-- **Does Region I cover Canada? Fact: yes, for eastern Canada.** The 2027 Region I page lists students from Ontario, Quebec, Nova Scotia, Prince Edward Island, New Brunswick, and Newfoundland and Labrador `aiaa2027regioni`. The 2025 Region I conference was held in Montreal, hosted by ÉTS `aiaa2025regionimontreal`.
+- **Does Region I cover Canada? Fact: yes, for eastern Canada.** The 2027 Region I page lists students from Ontario, Quebec, Nova Scotia, Prince Edward Island, New Brunswick, and Newfoundland and Labrador, as well as the US north-east `aiaa2027regioni`. The 2025 Region I conference was held in Montreal, hosted by ÉTS `aiaa2025regionimontreal`.
 - **Next edition (Fact):** Worcester Polytechnic Institute, Worcester, Massachusetts, 20–21 March 2027 `aiaa2027regioni`.
 - **Format (Fact):** abstract of at most 1,000 words. Final paper of at most 11 pages (single column, single spaced, 10-point font, figures and references included) in AIAA meeting-paper format. Papers compete in undergraduate or graduate categories, a team has at most 2 student authors, and the faculty advisor may be a co-author. The work must be original and unpublished `aiaa2026regional`.
 - **Deadlines (Fact):** abstract **15 January 2027**, final manuscript **17 February 2027**. Registration opens January 2027 `aiaa2027regioni`.
@@ -126,7 +126,7 @@ The pages below are publisher pages opened today. Elsevier's ScienceDirect journ
 **Important constraint (Fact):** IAC abstracts must not be "submitted to another event" or be under review elsewhere `iaf2027cfp`. AIAA regional papers must be original and unpublished `aiaa2026regional`. Sending the *same* paper to both venues could break these rules. Either pick one, or make the second paper a clearly different contribution (for example, Region I = the orbital-geometry and launch-azimuth module in detail; IAC = the full multi-criteria siting tool plus case studies). If in doubt, ask both organisers.
 
 1. **First conference target: IAC 2027, symposium D6.3** (alternative: E2 Student Conference) **(Opinion).**
-   *Why:* D6.3 explicitly covers spaceport selection and launch-site factors, so it is the closest topic match of any venue found. The abstract is short (400 words). Undergraduates have a dedicated track (E2), and Canadian students have had CSA travel funding (up to $4,200 in the older call). The deadline (28 Feb 2027) leaves three months to produce first results. If the author is 28 or younger and is sole author or with one other student, E2 gives a judged student competition. D6.3 puts the work in front of the spaceport and safety community.
+   *Why:* D6.3 explicitly covers spaceport selection and launch-site factors (not yet verified), so it is the closest topic match of any venue found. The abstract is short (400 words). Undergraduates have a dedicated track (E2), and Canadian students have had CSA travel funding (up to $4,200 in the older call). The deadline (28 Feb 2027; not yet verified) leaves three months to produce first results. If the author is 28 or younger and is sole author or with one other student, E2 gives a judged student competition. D6.3 puts the work in front of the spaceport and safety community.
    *Backup / national option:* CASI ASTRO 2027 in Toronto (dates to be announced) with a 300-word abstract. It is cheap to attend from Montreal, and the CASJ journal route is available. Check CASI's originality rules against the IAC's before using the same content.
 2. **First journal target: Journal of Space Safety Engineering (Opinion).**
    *Why:* Its listed scope (launch and re-entry safety, regulation, the space/air traffic interface) matches the safety-driven siting criteria. Elsevier's subject page indicates no author charge (to be confirmed, because the IAASS page says hybrid). It is the journal where IAASS student-competition winners are routed. *Second choice:* *New Space* or *Astropolitics* if the paper is framed around commercial or strategic launch access. *Acta Astronautica* if it is extended into a more technical paper after IAC.
@@ -141,7 +141,7 @@ Only dates read on official pages today. "Guide" rows are past-edition timing, *
 | 15 Jan 2027 | AIAA Region I Student Conference abstract (1,000 words max) | Fact | `aiaa2027regioni` |
 | 12 Feb 2027 | IAC 2027 Special Session applications | Fact | `iaf2027engage` |
 | 17 Feb 2027 | AIAA Region I final manuscript (11 pages max) | Fact | `aiaa2027regioni` |
-| **28 Feb 2027, 23:59 CET** | **IAC 2027 Technical Session abstract (400 words)** | Fact | `iaf2027cfp`, `iaf2027engage` |
+| **28 Feb 2027, 23:59 CET** | **IAC 2027 Technical Session abstract (400 words)** | Fact (not yet verified) | `iaf2027cfp`, `iaf2027engage` |
 | Mar 2027 (day not given) | IAC 2027 abstract selection at the IAF Spring Meetings | Fact | `iaf2027cfp` |
 | 20–21 Mar 2027 | AIAA Region I conference, WPI, Worcester, MA | Fact | `aiaa2027regioni` |
 | ~end Apr 2027 | IAF usually replies on abstracts. CSA advised applying for the IAC grant after this | Guide (older CSA call) | `csa2023iacstudent` |
@@ -159,7 +159,7 @@ Only dates read on official pages today. "Guide" rows are past-edition timing, *
 ## Needs Aboud
 - **AIAA student membership:** issued by AIAA, https://www.ascend.events/attend/registration (dues listed there), **$37/year** `aiaa2027ascendreg`. Required for AIAA Region I and SciTech student competitions. It must be held by the final-paper deadline (17 Feb 2027 for Region I). Approval time: not stated.
 - **CASI Junior Membership:** issued by CASI, https://casi.ca. Fee not seen today (`UNVERIFIED`). Required for the Luttman Award and gives the member student rate.
-- **IAF submission account:** issued by the IAF, https://iafastro.directory/iac/account/login/. Cost not stated. Needed to submit the IAC abstract by 28 Feb 2027.
+- **IAF submission account:** issued by the IAF, https://iafastro.directory/iac/account/login/. Cost not stated. Needed to submit the IAC abstract by 28 Feb 2027 (deadline not yet verified).
 - **CSA electronic portal account:** issued by the Canadian Space Agency (see `csa2023iacstudent`). Under the older call it had to be created at least 4 weeks before the grant deadline. No cost stated.
 - **Concordia Library check:** whether Concordia has open-access agreements with Elsevier, Taylor & Francis or MDPI (IOAP) that would cover APCs (`UNVERIFIED`).
 - **Eligibility to confirm:** age 28 or under for IAC E2, and Canadian citizenship or permanent residence for CSA funding and the Luttman Award.

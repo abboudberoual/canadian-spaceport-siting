@@ -35,7 +35,7 @@ All Fact.
 - Akjuit planned vs actual: planned commercial polar launches; actual one suborbital launch then closure in 1998 (Fact) [wikipedia2026churchill].
 
 ## Cadence achieved
-- Fact: >3,500 suborbital launches over 1956–1985 (≈29 years) [pilon2026canadas]. Estimate: ≈120 per year average (3,500 ÷ 29); actual year-by-year rates UNVERIFIED.
+- Fact (weak): >3,500 suborbital launches over 1956–1985 (≈29 years) [pilon2026canadas]; this total rests only on Wikipedia and a 2026 memoir, not on Taylor (2002). Estimate: ≈120 per year average (3,500 ÷ 29); UNVERIFIED, not supported by year-by-year data. "Closed 1985" means regular operations ended; NASA (1988) and Akjuit (1998) flew later.
 
 ## Safety record
 - Fact: the 1961 fire destroyed most range-head buildings [taylor2002exploring]. No casualty data found (UNVERIFIED).
@@ -51,17 +51,17 @@ All Fact.
 
 ## Current revival status (2026)
 - Fact: the federal "Churchill Plus" strategy (port, road, rail, energy corridor, icebreaking) was referred to the Major Projects Office on 2025-09-11; its page contains **no** space-launch component [pco2026churchill].
-- Fact: no Churchill launch site appears in DND's March or October 2026 sovereign-launch announcements [dnd2026ministera; dnd2026ministerb].
+- Fact: no Churchill launch site appears in DND's March or October 2026 sovereign-launch announcements [dnd2026minister; dnd2026ministerb].
 - Conclusion (Fact-based): no current, verifiable Churchill spaceport proposal found as of 2026-11-29. (Search budget was exhausted before a final targeted search of Manitoba government releases; a gap remains.)
 
 ## Lessons learned for Canada
 1. Fact: a site chosen for one science niche (aurora) lost its reason to exist when funding priorities changed [taylor2002exploring]. Opinion: diversify the customer base.
 2. Fact: commercialisation without a committed launcher or anchor tenant failed (Akjuit) [wikipedia2026churchill].
 3. Opinion: northern logistics (rail/sea access only, no all-weather road) raise costs; the Churchill Plus infrastructure plan could change that and should be watched.
-4. Opinion: the range's long record (>3,500 launches) shows Canada can operate a high-cadence suborbital range at 58.7°N in winter conditions.
+4. Opinion (downgraded after red-team fact-check): the range's long record suggests Canada has operated a sustained suborbital range at 58.7°N in winter conditions; the "high-cadence" claim is UNVERIFIED until NRC year-by-year records are found (launch total from Wikipedia and a 2026 memoir only).
 
 ## Transferability to Canada: score 3/5 (Opinion)
 Opinion: Same country and a proven northern range, but its purpose (suborbital science), era (1950s–80s, government-run) and closure cause (budget) differ from today's commercial orbital model. Useful mainly for northern-logistics and anchor-tenant lessons.
 
 ## References (keys)
-taylor2002exploring, pilon2026canadas, wikipedia2026churchill, pco2026churchill, dnd2026ministera, dnd2026ministerb
+taylor2002exploring, pilon2026canadas, wikipedia2026churchill, pco2026churchill, dnd2026minister, dnd2026ministerb
