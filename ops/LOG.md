@@ -34,3 +34,21 @@
 **Blockers:** cloud proxy blocks most source hosts; Earth Engine not needed today (no EE step in S1).
 
 **Next step:** replace or archive-link the 8 dead references (start with the AAC landing page found today), then a content check that a sample of resolving pages still support the cited claims; then the GCAT site list via the browser.
+
+## 2026-12-01 — Daily run 2 (scheduled)
+**Milestone:** S1 (Literature), criterion "all DOIs/URLs resolving": repairing the 8 dead references.
+
+**Done**
+- Re-checked all 8 dead links in the built-in browser and looked up archived copies (Internet Archive availability API; the snapshots themselves were not opened).
+- Repaired 2 with new live URLs: `spacex2025falcon` (moved to `/assets/media/`) and `aac2026annual` (new `/s/` link from the AAC post). `tc2026dah` (not cited anywhere) now points to its archived issue, because NAV CANADA superseded it with the 2026-10-29 issue.
+- 4 are temporary host outages: UNOOSA site-wide (`nga2012world`, `unoosa2020status`, `unoosa2026notifications`) and NIRB (`nirb2026projects`). URLs kept, archive links added, marked for re-check.
+- `socioambiental2024historic` was removed by the publisher. Its claims (312 families / 32 communities, reparations) need re-sourcing to `corteidh2024quilombola` or to ISA's summary PDF.
+- New bib fields `archiveurl` and `linknote`; `checked` updated where the URL changed.
+
+**Files:** `lit/refs.bib`, `review/linkrepair_2026-12-01.md`.
+
+**Red team:** independent agent (built-in browser + WebFetch) confirmed 4 of 6 claims, mostly confirmed the AAC claim, and found the UNOOSA outage worse than stated (the home page is also 404). Details are in the review file.
+
+**Blockers:** in-page PDF text extraction was refused, so the moved PDFs were not re-read; web.archive.org snapshot pages need a reason to open, so they were not opened. Earth Engine not needed (S1).
+
+**Next step:** re-source the Alcântara claims from the Court judgment; re-check UNOOSA and NIRB in a few days; then the content check on a sample of resolving references; then the GCAT site list via the browser.
