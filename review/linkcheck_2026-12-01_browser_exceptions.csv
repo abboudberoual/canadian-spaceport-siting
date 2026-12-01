@@ -1,0 +1,21 @@
+url,status,detail
+https://akaerospace.com/wp-content/uploads/2026/02/AAC-2025-Annual-Report-Digital.pdf,dead,404 (fetch and direct navigation)
+https://www.unoosa.org/pdf/icg/2012/template/WGS_84.pdf,dead,404 (fetch and direct navigation)
+https://www.unoosa.org/documents/pdf/spacelaw/treatystatus/TreatiesStatus-2020E.pdf,dead,404 (fetch and direct navigation)
+https://www.unoosa.org/oosa/en/spaceobjectregister/submissions/canada.html,dead,404 (fetch and direct navigation)
+https://www.nirb.ca/content/projects-requiring-assessment,dead,404 (fetch and direct navigation)
+https://www.spacex.com/media/falcon-users-guide-2025-05-09.pdf,dead,404 (direct navigation)
+https://www.socioambiental.org/en/socio-environmental-news/In-a-historic-decision--Brazil-is-condemned-for-violating-the-rights-of-quilombolas,dead,404 (fetch and direct navigation)
+https://www.navcanada.ca/en/dah20260903.pdf,dead,404 (direct navigation)
+https://link.springer.com/article/10.1007/s10546-021-00641-1,error,502 publisher error (fetch and direct navigation); DOI registered
+https://www.cbc.ca/1.5161852,bot_blocked,403 Access Denied (whole site incl. robots.txt)
+https://www.cbc.ca/lite/story/1.7610059,bot_blocked,403 Access Denied (whole site incl. robots.txt)
+https://www.asdnews.com/news/defense/2025/06/25/ssc-firefly-progress-towards-orbital-launch-esrange-following-tsa-signing-between-sweden-u,bot_blocked,403 Cloudflare challenge
+https://corteidh.or.cr/docs/comunicados/cp_18_2025.pdf,bot_blocked,403 Cloudflare challenge
+https://doaj.org/article/969d108383004e9ea802d32c4a47c964,bot_blocked,403 Cloudflare challenge
+https://www.mdpi.com/journal/aerospace,error,page did not finish loading in 50 s
+https://www.mdpi.com/apc,error,page did not finish loading in 50 s
+https://www.mdpi.com/apc/apc-list,error,page did not finish loading in 50 s
+https://denix.osd.mil/ddes/denix-files/sites/32/2021/08/DESR-6055.09-Edition1.pdf,error,page did not finish loading in 50 s
+https://search.open.canada.ca/qpnotes/record/tc%2CTC-2026-QP-00004,error,page did not finish loading in 50 s
+https://ourairports.com/data/,error,TLS certificate not trusted on the checking computer (ERR_CERT_AUTHORITY_INVALID)
