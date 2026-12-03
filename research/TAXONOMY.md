@@ -404,7 +404,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Flags.** Number of modern treaties `UNVERIFIED`.
 
 ### R3 Community displacement
-- **Facts.** Alcântara: Inter-American Court found Brazil internationally responsible for violating quilombola rights (judgment dated 2024-11-21, notified 2025-03-13) (`corteidh2024quilombola`, `corteidh2025press`); 312 families from 32 communities evicted (`socioambiental2024historic`). Wenchang relocated > 6 000 people (`wikipedia2026wenchang`).
+- **Facts.** Alcântara: Inter-American Court found Brazil internationally responsible for violating quilombola rights (judgment dated 2024-11-21, notified 2025-03-13) (`corteidh2024quilombola`, `corteidh2025press`); 312 families from 32 communities evicted (`socioambiental2024historic`; source removed by publisher 2026-12-01, re-source pending). Wenchang relocated > 6 000 people (`wikipedia2026wenchang`).
 - **Role.** EXCLUDE, implemented through S2 and the population mask (Opinion, env notes).
 
 ### R4 Social licence and community benefit

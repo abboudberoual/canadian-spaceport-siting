@@ -52,3 +52,19 @@
 **Blockers:** in-page PDF text extraction was refused, so the moved PDFs were not re-read; web.archive.org snapshot pages need a reason to open, so they were not opened. Earth Engine not needed (S1).
 
 **Next step:** re-source the Alcântara claims from the Court judgment; re-check UNOOSA and NIRB in a few days; then the content check on a sample of resolving references; then the GCAT site list via the browser.
+
+## 2026-12-02 — Daily run (scheduled)
+**Milestone:** S1 (Literature): re-sourcing the Alcântara claims that relied on the removed `socioambiental2024historic`.
+
+**Done**
+- Tried every route to the Court's documents. Cloud proxy refuses corteidh.or.cr and socioambiental.org. In the built-in browser the ISA summary PDF downloaded (200, 189 KB), but turning it into text (pdf.js from cdnjs) was refused by the safety check, and the browser connection then dropped. The WebFetch permission prompt went unanswered.
+- Listed candidate primary sources found by search (judgment PT/ES, press release CP-18/2025, LLS English summary), none opened.
+- Flagged the four dependent claims in place in `research/cases/brazil_alcantara.md` and `research/TAXONOMY.md`. None is on the website.
+
+**Files:** `review/resourcing_2026-12-02.md`, `research/cases/brazil_alcantara.md`, `research/TAXONOMY.md`.
+
+**Red team:** not run (no new claim or number).
+
+**Blockers:** no route to read source PDFs in an unattended run: proxy, unanswered WebFetch prompts, in-page PDF text refused, browser disconnected. Earth Engine not needed (S1).
+
+**Next step:** with the browser connected, open the Court press release CP-18/2025 and the judgment's reparations chapter; then the content check on a sample of resolving references; then the GCAT site list.
