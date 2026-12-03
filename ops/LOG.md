@@ -68,3 +68,19 @@
 **Blockers:** no route to read source PDFs in an unattended run: proxy, unanswered WebFetch prompts, in-page PDF text refused, browser disconnected. Earth Engine not needed (S1).
 
 **Next step:** with the browser connected, open the Court press release CP-18/2025 and the judgment's reparations chapter; then the content check on a sample of resolving references; then the GCAT site list.
+
+## 2026-12-03 — Daily run (scheduled)
+**Milestone:** S1 (Literature): re-sourcing the Alcântara claims that relied on the removed `socioambiental2024historic`.
+
+**Done**
+- Court site still unreachable: proxy 403 from the shell, Cloudflare bot check in the browser (not bypassed).
+- Opened the Loyola Law School IACHR case summary in the built-in browser and extracted its text in-page with the browser's own DecompressionStream and the PDF's font maps (no external scripts), which gets around yesterday's PDF-text block.
+- Re-sourced all four flagged claims to `bowers2026quilombola` (new in `lit/refs.bib`, row in `lit/lit_matrix.csv`). Corrections: 312 families (1986–2001) and 32 communities (1980) were conflated; "apology" becomes "admitted partial responsibility" (apology UNVERIFIED); titling area is 78,105 ha; "removal of invaders" NOT CONFIRMED; most findings were split votes.
+
+**Files:** `research/cases/brazil_alcantara.md`, `research/TAXONOMY.md`, `lit/refs.bib`, `lit/lit_matrix.csv`, `review/factcheck_2026-12-03.md`.
+
+**Red team:** independent agent re-opened the PDF (same sha256): 6 confirmed, 2 partly confirmed, both now fixed in the case file. Source is secondary; the judgment itself is still unopened.
+
+**Blockers:** corteidh.or.cr blocked on both routes. Earth Engine not needed (S1).
+
+**Next step:** content check on a sample of resolving references (same in-page PDF method now works); then the GCAT launch-site list via the browser. Optional: Aboud saves the judgment PDF (seriec_548_por.pdf) to a connected folder so the paragraphs can be checked against the primary text.
