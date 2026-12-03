@@ -16,6 +16,10 @@ free/open data and the free Earth Engine tier.
    validated, PDF + PNG) into `figures/`. Website edits follow `ops/STYLE.md`.
 4. **Red team.** For every new claim or number, run a fresh-context fact-check sub-agent that re-opens
    the source; write verdicts to `review/factcheck_<date>.md`. Only "confirmed" content may go to `docs/`.
+   **Unattended runs have no one to answer prompts.** Fetch sources in this order and move on when one is refused:
+   (a) `curl`/Python from the workspace shell (allowlisted hosts, e.g. corteidh.or.cr, planet4589.org, www.ecfr.gov,
+   open.canada.ca); (b) the built-in browser on Aboud's computer; (c) WebSearch snippets; WebFetch last. Give the
+   red-team sub-agent the same order. If a source still cannot be opened, mark the claim NOT CHECKED, never wait.
 5. **Commit and push** to `main` (`research: <what>`; end with the attribution lines the harness gives).
 6. **Log** in `ops/LOG.md` (date, milestone, what, files, red-team verdict, blockers, next step) and mirror a
    summary to Project doc `claude/spaceport-log.md` if the Project tool is available.
