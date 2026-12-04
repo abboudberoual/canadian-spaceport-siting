@@ -10,10 +10,13 @@ bib = (root / "lit/refs.bib").read_text(encoding="utf-8")
 pop = sorted(k for k, r in link.items() if r["verdict"] == "resolves" and k in matrix)
 sample = random.Random(20261204).sample(pop, 20)
 
+ENTRIES = {}
+for chunk in re.split(r"\n(?=@)", bib):
+    m = re.match(r"@\w+\s*\{\s*([^,\s]+)\s*,", chunk)
+    if m: ENTRIES[m.group(1)] = chunk
+
 def field(key, name):
-    m = re.search(r"@\w+\s*\{\s*" + re.escape(key) + r"\s*,(.*?)\n\}", bib, re.S)
-    if not m: return ""
-    f = re.search(r"(?im)^\s*" + name + r"\s*=\s*[{\"](.*?)[}\"]\s*,?\s*$", m.group(1))
+    f = re.search(r"(?im)^\s*" + name + r"\s*=\s*[{\"](.*?)[}\"]\s*,?\s*$", ENTRIES.get(key, ""))
     return f.group(1) if f else ""
 
 out = root / "review/contentcheck_sample_2026-12-04.csv"
