@@ -25,7 +25,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 Equatorial/low-inclination LEO and GTO (geostationary transfer orbit) in principle; Hanbit-Nano targeted ~300 km at ~40° [riotimes2025brazil]
 
 ## Cost and schedule
-- Brazil hoped for up to US$10 bn/yr space revenue by 2040 and cited US$3.5 bn from US use (**aspirational, not achieved**) [unavndbrazil]
+- Brazil hoped for up to US$10 bn/yr space revenue by 2040 and cited US$3.5 bn from US use [unavndbrazil]; whether these hopes were met is not stated in that 2019 article (outcome UNVERIFIED, content check 2026-12-04)
 - Hanbit-Nano slipped from 22 Nov to 17, 19 then 22 Dec 2025 [riotimes2025brazil; wikipedia2026alcantara]
 - AEB describes the Innospace deal as a service contract with minimal payment to the state [riotimes2025brazil]
 - Original construction cost: UNVERIFIED.

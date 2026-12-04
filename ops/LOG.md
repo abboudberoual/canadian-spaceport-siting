@@ -84,3 +84,20 @@
 **Blockers:** corteidh.or.cr blocked on both routes. Earth Engine not needed (S1).
 
 **Next step:** content check on a sample of resolving references (same in-page PDF method now works); then the GCAT launch-site list via the browser. Optional: Aboud saves the judgment PDF (seriec_548_por.pdf) to a connected folder so the paragraphs can be checked against the primary text.
+
+## 2026-12-04 — Daily run (scheduled)
+**Milestone:** S1 (Literature): content check that resolving references still say what `lit/lit_matrix.csv` cites them for.
+
+**Done**
+- Pre-registered the check (protocol and sampler committed before drawing), then drew 20 of 194 resolving references with a fixed seed.
+- Opened all 20 in the built-in browser. Fixed two bugs in the in-page PDF text tool and saved it as `analysis/inpage_pdf_text.js`, so PDFs can be read the same way in later runs.
+- Result: 15 supported, 5 partly, 0 not supported, 0 not checked. The 5 partly rows added our own inference or later context to the source ("second launch site", "no statute in force", "far smaller", "cheapest", "hopes not realised"). All 5 reworded; the Alcântara case file's "not achieved" is now UNVERIFIED.
+- Pre-set threshold (more than 5 partly-or-worse means a full pass) not crossed, but only just. The red team disagreed with 3 of my 5 re-checked "supported" verdicts, so my solo verdicts were lenient.
+
+**Files:** `review/contentcheck_protocol_2026-12-04.md`, `review/contentcheck_sample_2026-12-04.csv`, `review/factcheck_2026-12-04.md`, `review/contentcheck_redteam_2026-12-04.md`, `analysis/sample_contentcheck.py`, `analysis/inpage_pdf_text.js`, `lit/lit_matrix.csv`, `research/cases/brazil_alcantara.md`.
+
+**Red team:** independent agent re-checked 8 rows without seeing my verdicts: 3 supported, 5 partly. It agreed on all 5 corrections. It upgraded one of mine (climate normals: visibility appears on station pages).
+
+**Blockers:** none. Workspace curl was blocked for most hosts; the browser worked throughout. Earth Engine not needed (S1).
+
+**Next step:** a full pass of `lit_matrix.csv` looking for findings that go past their source (inference or later events), recommended though not required by the threshold; then the GCAT launch-site list via the browser. Still open: re-check UNOOSA and NIRB links.
