@@ -101,3 +101,20 @@
 **Blockers:** none. Workspace curl was blocked for most hosts; the browser worked throughout. Earth Engine not needed (S1).
 
 **Next step:** a full pass of `lit_matrix.csv` looking for findings that go past their source (inference or later events), recommended though not required by the threshold; then the GCAT launch-site list via the browser. Still open: re-check UNOOSA and NIRB links.
+
+## 2026-12-05 — Daily run (scheduled)
+**Milestone:** S1 (Literature): full content pass of `lit/lit_matrix.csv` for findings that go past their source, stage 1 batch 1.
+
+**Done**
+- Pre-registered the pass (commit 85e3fc8) before opening anything. A fixed list of marker words ("caused", "after", "first", "only", "widest", "failed" ...) flagged 59 of 207 rows, ordered weakest source first, rows already checked left out.
+- Checked queue rows 1-18 in the built-in browser. Result: 10 supported, 8 partly, 0 not supported. Problems found: causes the source does not state (Kodiak backlash), outcomes it does not report (flight-termination system "worked", August window "cancelled"), total revenue said to fall when only one tenant's payments fell (Spaceport America), and details taken from a different source ("60-year range", "first UK launch, originally 2024").
+- All 8 reworded in the matrix. Knock-on fixes: Andøya case file (60-year range, flight-termination claim), Alcântara case file (VLS-1 1997/1999 failures now UNVERIFIED: not on the cited page), TAXONOMY economics facts (anchor-tenant inference removed). Website unchanged: its wording already matches the source.
+- Side finding: 102 of 309 bib entries have no matrix row, so the S1 criterion "lit_matrix.csv complete" is not met yet.
+
+**Files:** `review/fullpass_protocol_2026-12-05.md`, `review/fullpass_queue_2026-12-05.csv`, `analysis/flag_inference_rows.py`, `review/factcheck_2026-12-05.md`, `lit/lit_matrix.csv`, `research/cases/norway_andoya.md`, `research/cases/brazil_alcantara.md`, `research/TAXONOMY.md`.
+
+**Red team:** independent agent re-opened 11 rows (my 8 partly plus 3 supported) without seeing my verdicts and agreed on all 11. It rates row 17 close to not supported (source gives 2026 as the earlier target, not 2024).
+
+**Blockers:** none. Workspace curl reached no source host; the browser worked throughout. Earth Engine not needed (S1).
+
+**Next step:** queue rows 19-59 (two more runs at this pace); then add matrix rows for the 102 bib entries without one, or decide (Aboud) that data-source and venue entries belong in `data/CATALOG.md` and `paper/VENUES.md` instead. Still open: re-check UNOOSA and NIRB links; find a source for the VLS-1 1997/1999 failures.
