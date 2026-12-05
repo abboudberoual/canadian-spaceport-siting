@@ -8,7 +8,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 ## Timeline
 - 1980: military government relocates >300 families inland [wikipedia2026alcantara]. Re-sourced 2026-12-03: on 12 Sept 1980 the state of Maranhão expropriated 52,000 ha in Alcântara, home to 32 Quilombola communities; in resettlement phases 1–2 (Aug 1986 to 2001) the Air Force moved 312 families to seven agrovilas [bowers2026quilombola] (the summary does not say all 312 families came from those 32 communities). See `review/factcheck_2026-12-03.md`.
 - 1982: construction begins [wikipedia2026alcantara]
-- 2 Nov 1997, 11 Dec 1999: VLS-1 V01 and V02 orbital attempts fail [wikipedia2026alcantara]
+- 2 Nov 1997, 11 Dec 1999: VLS-1 V01 and V02 orbital attempts fail — UNVERIFIED: not found on [wikipedia2026alcantara] when re-read 2026-12-05 (no 1997/1999 entries); needs another source
 - 22 Aug 2003: VLS-1 V03 explodes on pad, killing 21 [wikipedia2026alcantara]
 - 2000: earlier US safeguards deal blocked by Brazil's Congress over sovereignty [unavndbrazil]
 - Mar 2019: Brazil–US Technology Safeguards Agreement (TSA) signed; approved by Chamber (22 Oct) and Senate (12 Nov) [unavndbrazil]; promulgated Feb 2020 per a reference title [wikipedia2026alcantara]
@@ -34,7 +34,7 @@ Equatorial/low-inclination LEO and GTO (geostationary transfer orbit) in princip
 Orbital launches 2024: 0; 2025: 1 (failure) [wikipedia2024spaceflight; wikipedia2025spaceflight]. **Estimate:** 4 orbital attempts in ~28 years, all failed (count of listed attempts).
 
 ## Safety record
-21 deaths in the 2003 pad explosion – the worst accident in Brazil's space programme [wikipedia2026alcantara]; three earlier/later orbital failures [wikipedia2026alcantara].
+21 deaths in the 2003 pad explosion – the worst accident in Brazil's space programme [wikipedia2026alcantara]; the one orbital attempt in the page's launch table (Innospace HANBIT-Nano, Dec 2025) failed [wikipedia2026alcantara]; earlier VLS-1 orbital failures UNVERIFIED (see line on 1997/1999).
 
 ## Environmental and community issues
 - Quilombolas (descendants of people who escaped slavery) displaced; fishing livelihoods disrupted, malnutrition reported [wikipedia2026alcantara; unavndbrazil]

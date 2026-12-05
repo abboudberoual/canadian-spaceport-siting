@@ -17,7 +17,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 ## Site rationale (why there)
 - Direct polar-orbit access without overflying other countries, little sea/air traffic, no civil overflight [highnorthnews2023norway]
 - Large downrange sea area, mountains shelter the pad from wind, near a (former) air station; job replacement after air-base closure [cryopolitics2022andoya]
-- Existing 60-year range operator, airport, two ports and road link [highnorthnews2023norway]
+- Airport, two ports and road link [highnorthnews2023norway]. Corrected 2026-12-05: the article does not call it a "60-year range"; a photo caption says parent Andøya Space has over 60 years of aerospace experience (see `review/factcheck_2026-12-05.md`)
 
 ## Orbit classes served
 Polar/SSO; supports inclinations 90–110.6° [nasaspaceflight2025isar]
@@ -34,7 +34,7 @@ Polar/SSO; supports inclinations 90–110.6° [nasaspaceflight2025isar]
 - Design: first pad sized for 10 launches/yr, two more pads planned [cryopolitics2022andoya]
 
 ## Safety record
-No injuries reported; flight-termination system worked on flight 1 [nasaspaceflight2025isar]. Isar later attributed flight 1 to an unintended vent-valve opening and loss of attitude control [spacecom2026isar].
+Flight 1 was terminated at T+30 s and fell into the sea; the pad appeared intact [nasaspaceflight2025isar]. Corrected 2026-12-05: the source does not say the flight-termination system worked as designed or mention injuries (both UNVERIFIED). Isar later attributed flight 1 to an unintended vent-valve opening and loss of attitude control [spacecom2026isar].
 
 ## Environmental and community issues
 - Fishermen object to ~3-hour sea closures per launch and potential fuel leaks; municipal report judged fishery impact minimal [cryopolitics2022andoya]

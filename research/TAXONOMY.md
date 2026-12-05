@@ -450,7 +450,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Role.** CONTEXT.
 
 ### C2 Anchor tenants and demand concentration
-- **Facts.** Spaceport America depends on one anchor tenant who cut its monthly user fee 73.5 % (first announced in 2024) (`dammassa2026spaceport`); Canso now has DND and Isar (`dnd2026minister`, `globalnews2026german`); DND lease ≈ 99 % of Canso revenue (`spaceq2026maritime`).
+- **Facts.** Virgin Galactic cut its monthly user fee to Spaceport America 73.5 % (first announced in 2024) while revenue from other customers grew (`dammassa2026spaceport`; "depends on one anchor tenant" was our inference, removed 2026-12-05); Canso now has DND and Isar (`dnd2026minister`, `globalnews2026german`); DND lease ≈ 99 % of Canso revenue (`spaceq2026maritime`).
 - **Role.** CONTEXT (business, not location).
 
 ### C3 Insurance and third-party liability
