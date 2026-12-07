@@ -24,7 +24,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 Jiuquan: LEO/MEO high-inclination, crewed; Taiyuan: SSO (weather, Earth-resources); Xichang: GEO/GTO; Wenchang: LEO/MEO, space station, deep space, GTO [cgwicndlaunch; wikipedia2026taiyuan; wikipedia2026wenchang]
 
 ## Cost and schedule
-Construction costs: UNVERIFIED for all four. Wenchang ~7 years from approval (2007) to first launch (2016) [wikipedia2026wenchang].
+Construction costs: UNVERIFIED for all four. Wenchang: approved Sep 2007, construction complete Oct 2014, first launch Jun 2016, so nearly 9 years from approval to first launch [wikipedia2026wenchang] (corrected 2026-12-07; was "~7 years").
 
 ## Cadence achieved (orbital launches)
 | Site | 2024 | 2025 |
@@ -48,7 +48,7 @@ State/military; "relatively lenient regulatory framework" cited for Wenchang [wi
 ## Lessons learned for Canada
 1. China built a coastal site (Wenchang) late specifically to put debris over the sea and ship large stages – coastal siting is the modern default [wikipedia2026wenchang].
 2. Overland trajectories from inland sites create recurring public-safety incidents [wikipedia2026xichang].
-3. Hosting multiple commercial operators on a state range drove Jiuquan's 2025 surge (**Estimate** from pad list + cadence) [wikipedia2026jiuquan; wikipedia2025spaceflight].
+3. Jiuquan hosts commercial company pads on a PLA base [wikipedia2026jiuquan] and made 34 orbital launches in 2025, 31 successful [wikipedia2025spaceflight]. **Opinion:** the commercial pads may have contributed to that count; neither source states a link.
 
 ## Transferability to Canada: 1 / 5 (Opinion)
 Governance, population-relocation practice and overland debris tolerance are incompatible with Canadian law and norms; only the "coastal site for debris" principle transfers.

@@ -49,7 +49,7 @@ Estimate: ≈7–12-year delay between spaceport opening (2011) and first commer
 - FAA licensing (US); UK CAA licence for Cornwall flight (UNVERIFIED in opened sources).
 
 ## Lessons learned for Canada
-1. Fact: a state-funded spaceport built around one anchor tenant waited ~12 years for commercial flights [wikipedia2026spaceport; wikipedia2026virgingalactic]. Opinion: do not build ahead of a committed, flight-proven tenant.
+1. Fact: a state-funded spaceport built around one anchor tenant opened in Oct 2011 [wikipedia2026spaceport]; the tenant's first commercial flight came in Jun 2023 [wikipedia2026virgingalactic], about 12 years later (**Estimate**, from the two dates). Smaller tenants such as UP Aerospace flew from the site earlier [wikipedia2026spaceport]. Opinion: do not build ahead of a committed, flight-proven tenant.
 2. Fact: air-launch provider collapse stranded partner spaceports [wikipedia2026virginorbit]. Opinion: Canadian proposals for air-launch from airports should be treated as high risk.
 3. Opinion: suborbital tourism demand is small and lumpy; Canada should not count it in base demand.
 

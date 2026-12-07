@@ -8,7 +8,7 @@ Labelling: bullets with citation keys are **Fact** (checked 2026-11-29); **Opini
 ## Timeline
 - 1964: construction begins under ESRO; 19 Nov 1966 first rocket launch [wikipedia2026esrange; spacecom2023esrange]
 - 2020: Swedish government decides to add satellite-launch infrastructure [ivandnew]
-- 13 Jan 2023: Launch Complex 3 (orbital) inaugurated [ssc2023world; wikipedia2026esrange]
+- 13 Jan 2023: orbital launch site inaugurated [ssc2023world]; named Launch Complex 3 [wikipedia2026esrange] (the SSC release does not use that name)
 - 24 Apr 2023: research rocket strays ~9 miles (~15 km) into Norway, lands in mountains [cbs2023sweden]
 - Aug 2024–Mar 2025: Norway's CAA studies risks of orbital launches from Kiruna over Norway; report published 7 Mar 2025 [caanorway2025report]
 - 20 Jun 2025: Sweden–US Technology Safeguards Agreement (TSA: treaty letting US launch hardware be used abroad while protecting it) signed; Firefly Alpha to fly from LC-3C [asdnews2025ssc]

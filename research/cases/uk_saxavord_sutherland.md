@@ -33,7 +33,7 @@ Polar/SSO (planned); suborbital (Skyrora) [wikipedia2026saxavord]
 Orbital launches 2024: 0; 2025: 0 (both sites) [wikipedia2024spaceflight; wikipedia2025spaceflight]. None by Nov 2026 [newspaceeconomy2026rfa].
 
 ## Safety record
-Aug 2024 explosion: no injuries; one fire appliance; CEO said protocols worked "like clockwork" [shetnews2024safety]. Local MP demanded investigation findings be shared for community confidence [shetnews2024safety].
+Aug 2024 hot-fire test fire: no injuries; one fire appliance; CEO said protocols worked "like clockwork" [shetnews2024safety]. Local MP called for investigation findings to be shared to give the community confidence [shetnews2024safety].
 
 ## Environmental and community issues
 - Sutherland: billionaire landowner challenged on wildlife and procedure, lost [digit2021sutherland]; community "blindsided" by Orbex exit, then optimistic under HIE [scotsmanndsutherland]
