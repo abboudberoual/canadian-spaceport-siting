@@ -118,3 +118,19 @@
 **Blockers:** none. Workspace curl reached no source host; the browser worked throughout. Earth Engine not needed (S1).
 
 **Next step:** queue rows 19-59 (two more runs at this pace); then add matrix rows for the 102 bib entries without one, or decide (Aboud) that data-source and venue entries belong in `data/CATALOG.md` and `paper/VENUES.md` instead. Still open: re-check UNOOSA and NIRB links; find a source for the VLS-1 1997/1999 failures.
+
+## 2026-12-07 — Daily run (scheduled)
+**Milestone:** S1 (Literature): full content pass of `lit/lit_matrix.csv`, stage 1 batch 2 (queue rows 19-38).
+
+**Done**
+- Workspace curl reached most source hosts today, so 18 of 20 sources were read from the shell; canada.ca was read in the built-in browser; the Court press release (row 35) stayed behind a bot check on both routes.
+- Result: 10 supported, 9 partly, 0 not supported, 1 NOT CHECKED. Problems: an "explosion" that the source calls a fire in a failed hot-fire test (SaxaVord), a pad name from another source (Esrange "Launch Complex 3"), a cadence link the page never makes (Jiuquan), "~12 years to commercial flights" not on the cited page (Spaceport America), approval-to-first-launch of nearly 9 years, not 7 (Wenchang), a lesson drawn from H3 failures, "main since 1968-69" (Tanegashima), "(outside Russia)" attributed to ESA, and New Brunswick (0.5 flashes/km²/yr) folded into "Atlantic Canada about 0.1".
+- 8 rows corrected in the matrix, with knock-on fixes in four case files (SaxaVord, Esrange, China, Spaceport America). Website unchanged.
+
+**Files:** `review/factcheck_2026-12-07.md`, `lit/lit_matrix.csv`, `research/cases/uk_saxavord_sutherland.md`, `research/cases/sweden_esrange.md`, `research/cases/china_jiuquan_taiyuan_xichang_wenchang.md`, `research/cases/virgin_orbit_galactic_spaceport_america.md`.
+
+**Red team:** independent agent re-opened 13 rows without seeing my verdicts and agreed on all 12 it could open; it could not open canada.ca, so the lightning row (36) is not corrected yet. A second round confirmed the 4 new facts added during correction.
+
+**Blockers:** corteidh.or.cr still blocked (proxy 403, Cloudflare in the browser). Earth Engine not needed (S1).
+
+**Next step:** queue rows 39-59 (one more run); red-team re-check of row 36; then decide how to handle the 102 bib entries with no matrix row. Still open: UNOOSA and NIRB links; source for the VLS-1 1997/1999 failures; the Court press release CP-18/2025.
