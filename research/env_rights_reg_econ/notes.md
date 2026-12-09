@@ -153,7 +153,7 @@ See §0. Key sources: `tc2023government`, `tc2026commercial`, `tc2026consultatio
 - **Facts.** The CSA ran the 2023 consultation on the overall space regulatory framework. [F] `csa2023consulting`. Its President attended the 2023 interim-approach announcement. [F] `tc2023government`. The March 2026 DND release gives the CSA **no named role** in sovereign launch: DRDC leads capability development and the RCAF leads infrastructure. [F] `dnd2026minister`. A Conservative MP said the CSA has no security or intelligence mandate. [F] `hoc2026debates`
 
 ### 3.3 Remote Sensing Space Systems Act (RSSSA)
-- **Facts.** The RSSSA has been in force since 2007 and is administered by Global Affairs Canada. It licenses Earth-observation systems. The 2022 independent review found its opportunity costs now outweigh its security benefits. It treats launch regulation as a separate matter under TC and the *Aeronautics Act*. [F] `gac2022independent`
+- **Facts.** The RSSSA has been in force since 2007 and is administered by Global Affairs Canada. It licenses Earth-observation systems. The 2022 independent review found its opportunity costs now outweigh its security benefits. It lists space launch among the things Transport Canada regulates and calls launch regulation distinct from its own review. [F] `gac2022independent`
 - **Relevance. [O]** The RSSSA applies to payload customers, not to site choice.
 
 ### 3.4 Canada–US Technology Safeguards Agreement (TSA)

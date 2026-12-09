@@ -310,7 +310,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 
 ### W3 Lightning
 - **Facts.** About one-third of Cape countdowns delayed or scrubbed by lightning threats (`gardner2024field`); LLCC scrubs ≈ 5 %, delays ≈ 35 % (pre-1998 data); scrub cost $150 000 to > $1 000 000 (`roeder2006survey`). LLCC in NASA-STD-4010A, e.g. wait 30 min after lightning within 10 nmi (`nasa2023lightning`); the current standard is NASA-STD-4010B (27 Aug 2026), which superseded 4010A (`nasa2026lightning`).
-- **Canadian specifics.** Flash density ≈ 2.1 flashes/km²/yr in SW Ontario (≥ 3 locally) vs ≈ 0.1 over Nova Scotia, PEI, Newfoundland and Labrador, northern/eastern Quebec, BC coasts and most of the North (`eccndlightning`).
+- **Canadian specifics.** Flash density ≈ 2.1 flashes/km²/yr in SW Ontario (≥ 3 locally) vs ≈ 0.1 over Nova Scotia, PEI, Newfoundland and Labrador, northern/eastern Quebec, BC coasts and most of the North; New Brunswick ≈ 0.5, southern NWT ≈ 0.25 (`eccndlightning`).
 - **Role.** SCORE (flash density or thunder hours).
 - **Data.** GLM Thunder Hour 0.05° monthly 2019+ (to ≈ 66°N); MSC 2.5 km density (forward collection only); CLDN archive needs an application (CATALOG §9).
 
@@ -426,7 +426,7 @@ The method combines W1, W3–W7 into one **hourly availability index** (% of hou
 - **Case lessons.** NordSpace's 2025-08-29 attempt, on the final day of its launch authorization, was halted at ignition, so a new authorization was needed ("one-day" authorization is an inference, UNVERIFIED) (`nordspace2026launch`, `wikipedia2026atlantic`); SaxaVord needed three licences, each taking months (`caa2025uks`); Sweden's old space act was a bottleneck (`ivandnew`).
 
 ### L3 Site approvals already held and EA envelope
-- **Facts.** Canso approved 2019-06-04 under the NS *Environment Act* (`nse2019canso`); envelope was a maximum of 8 launches/yr of the Cyclone-4M (kerosene/LOX first stage, UDMH upper stage) (`nse2019canso`, `cbc2019canso`); NL EA conditions for up to 20 launches/yr (`nl2025st`).
+- **Facts.** Canso approved 2019-06-04 under the NS *Environment Act* (`nse2019canso`); envelope was a maximum of 8 launches/yr of the Cyclone-4M (kerosene/LOX first stage, UDMH upper stage) (`nse2019canso`, `cbc2019canso`); NL project released from EA with conditions; the project describes an eventual peak of 20 launches/yr (`nl2025st`; the 20 is the project description, not a release condition).
 - **Role.** CONTEXT (only for named proposals).
 
 ### L4 Federal zoning around certified sites

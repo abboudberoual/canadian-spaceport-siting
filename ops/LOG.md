@@ -134,3 +134,21 @@
 **Blockers:** corteidh.or.cr still blocked (proxy 403, Cloudflare in the browser). Earth Engine not needed (S1).
 
 **Next step:** queue rows 39-59 (one more run); red-team re-check of row 36; then decide how to handle the 102 bib entries with no matrix row. Still open: UNOOSA and NIRB links; source for the VLS-1 1997/1999 failures; the Court press release CP-18/2025.
+
+## 2026-12-08 — Daily run (scheduled)
+**Milestone:** S1 (Literature): full content pass of `lit/lit_matrix.csv`, stage 1 batch 3 (queue rows 39-59, the last), plus the open red-team re-check of row 36.
+
+**Done**
+- Workspace curl reached 19 of 21 hosts; the other two records (Purdue thesis, DOAJ article) were read through the public figshare and DOAJ APIs. Full PDFs read for rows 39 and 54 rather than abstracts only.
+- Result: 14 supported, 7 partly, 0 not supported, 0 NOT CHECKED. Problems: weather called "fixed" when the paper says it varies but is not manageable (Finger); flight abort called "mandatory" where §450.108 only governs its use; NL "conditions for up to 20 launches" when 20 is the project's described peak; Canso "since changed" (later context); a data purpose added to ERA5; Challenger "launched far below ... qualification range" when the chapter gives forecasts and surface readings and the 40 °F limit is disputed; RSSSA launch wording.
+- Row 36 now confirmed partly: New Brunswick 0.5 and southern NWT 0.25 flashes/km²/yr, and the page hedges "some of the highest".
+- Stage 1 complete over 59 rows: 34 supported, 24 partly, 0 not supported, 1 NOT CHECKED (Court press release).
+- 8 matrix rows corrected; knock-on fixes in `research/geo_weather_infra/notes.md`, `research/TAXONOMY.md`, `research/env_rights_reg_econ/notes.md`. Website unchanged.
+
+**Files:** `review/factcheck_2026-12-08.md`, `lit/lit_matrix.csv`, `research/geo_weather_infra/notes.md`, `research/TAXONOMY.md`, `research/env_rights_reg_econ/notes.md`.
+
+**Red team:** independent agent re-opened 12 rows without seeing my verdicts. It agreed on 9; it judged 2 of my "supported" rows partly (46, 53) and 1 of my "partly" rows supported (42). Final verdicts follow the red team as pre-registered. On row 46 I found a passage it did not cite ("distinct from our review"); the correction keeps only wording both readings support.
+
+**Blockers:** none. Earth Engine not needed (S1).
+
+**Next step:** stage 2 (read unflagged rows by eye) or first add matrix rows for the 102 bib entries without one; Aboud may decide whether data-source and venue entries belong in `data/CATALOG.md` / `paper/VENUES.md` instead. Still open: UNOOSA and NIRB links; source for the VLS-1 1997/1999 failures; Court press release CP-18/2025.
