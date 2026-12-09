@@ -10,7 +10,7 @@ Labels: **Fact** (sourced this session), **Estimate**, **Opinion**. "Verified" =
 | Reaction Dynamics (RDX) | Quebec | Launcher developer (no own site) | Aurora small launcher; first orbital attempt targeted 2028 from Spaceport Nova Scotia; Borealis medium-lift targeted 2031 | Yes (DND release) | dnd2026minister, payload2026reaction, spaceq2026maritime |
 | Canada Rocket Company (CRC) | Ontario (engine test site, Etobicoke) | Launcher developer | R-2 reusable medium-lift; not building own launch site; says it has a medium-lift-capable test site (undisclosed) | Yes (DND release) | dnd2026minister, spaceq2026inside, smith2026canadian |
 | Churchill revival | Manitoba | — | No current proposal found | Checked: none in federal Churchill Plus page | pco2026churchill |
-| Launch Canada challenge site | Quebec (Eeyou Istchee, ~250 km N of Mistissini) | Student/amateur suborbital site | Used Aug 2025 (Concordia rocket) | Secondary only (CBC) | cbc2025canadian |
+| Student launch site (Starsailor) | Quebec (Eeyou Istchee, ~250 km N of Mistissini) | Student/amateur suborbital site | Used Aug 2025 (Concordia rocket) | Secondary only (CBC) | cbc2025canadian |
 | PlanetSpace, Cape Breton | Nova Scotia | Historical (2006) private spaceport plan | Never built (outcome not in opened source) | Secondary (Space.com 2006) | spacecom2006orbital |
 | Saskatchewan, Nunavut, Labrador (Goose Bay), other Quebec sites | — | — | None found in searches to 2026-11-29 | Not found | — |
 
@@ -51,7 +51,7 @@ Labels: **Fact** (sourced this session), **Estimate**, **Opinion**. "Verified" =
 ## Provinces/territories checked with no current proposal found
 - Manitoba/Churchill: none (see canada_churchill.md) [pco2026churchill].
 - Saskatchewan, Nunavut, Labrador (Goose Bay), Quebec (orbital site): searches returned no current proposal. Absence of evidence, not evidence of absence — searches were limited and the session search budget ran out (Fact about method).
-- Quebec student site: Concordia's Starsailor launched 2025-08-15 from Cree territory ~250 km north of Mistissini (Launch Canada) [cbc2025canadian]. Suborbital/amateur only.
+- Quebec student site: Concordia's Starsailor launched 2025-08-15 from Cree territory ~250 km north of Mistissini [cbc2025canadian] (that this was a Launch Canada event is not stated in the source, UNVERIFIED). Suborbital/amateur only.
 
 ## Site rationale (common to Atlantic proposals)
 - Fact: both active orbital proposals are on the Atlantic coast (45.3°N and ≈46.9°N) with over-ocean corridors claimed for mid-inclination to polar/SSO orbits [mls2026spaceport; howell2024nordspace].

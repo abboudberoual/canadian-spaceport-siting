@@ -58,7 +58,7 @@ Estimate: schedule slip to first orbital launch ≈ 7 years (2021 planned → 20
 ## Cadence achieved
 - Fact: 3 suborbital launches in total (2023-07-06 student; 2025-11-20 and 2026-06-10 Barracuda), 0 orbital [wikipedia2026maritime; mls2026news].
 - launches_2024 = 0, launches_2025 = 1 (suborbital), launches_2026 = 1 (suborbital) to date (Fact from same timeline).
-- Claimed future capacity: the site could support up to 40 launches per year by 2029 (site potential stated in Isar's release, not an Isar launch target) [isar2026sovereign]; 2019 EA approval assumed max 8 per year [cbc2019canso]. Opinion: the gap between 8/yr (assessed) and 40/yr (claimed) likely needs a new or amended EA.
+- Claimed future capacity: Isar's release says its operations, ramping up from 2028, have the potential to support up to 40 launches a year by 2029; it is worded as potential, and whether it means Isar's cadence or the site's capacity is ambiguous [isar2026sovereign]; 2019 EA approval assumed max 8 per year [cbc2019canso]. Opinion: the gap between 8/yr (assessed) and 40/yr (claimed) likely needs a new or amended EA.
 
 ## Safety record
 - Fact: no reported accidents in opened sources.

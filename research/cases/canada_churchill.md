@@ -35,7 +35,7 @@ All Fact.
 - Akjuit planned vs actual: planned commercial polar launches; actual one suborbital launch then closure in 1998 (Fact) [wikipedia2026churchill].
 
 ## Cadence achieved
-- Fact (weak): >3,500 suborbital launches over 1956–1985 (≈29 years) [pilon2026canadas]; this total rests only on Wikipedia and a 2026 memoir, not on Taylor (2002). Estimate: ≈120 per year average (3,500 ÷ 29); UNVERIFIED, not supported by year-by-year data. "Closed 1985" means regular operations ended; NASA (1988) and Akjuit (1998) flew later.
+- Fact (weak): >3,500 suborbital launches by the 1985 closure [pilon2026canadas]; the memoir dates use of the site from 1954 (Wikipedia: built 1954, shut 1955, re-opened 1956) [wikipedia2026churchill]; this total rests only on Wikipedia and a 2026 memoir, not on Taylor (2002). Estimate: ≈113 per year average (3,500 ÷ 31 years, 1954–1985), or ≈121 if counted from 1956; UNVERIFIED, not supported by year-by-year data. "Closed 1985" means regular operations ended; NASA (1988) and Akjuit (1998) flew later.
 
 ## Safety record
 - Fact: the 1961 fire destroyed most range-head buildings [taylor2002exploring]. No casualty data found (UNVERIFIED).

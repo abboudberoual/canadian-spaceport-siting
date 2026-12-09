@@ -152,3 +152,20 @@
 **Blockers:** none. Earth Engine not needed (S1).
 
 **Next step:** stage 2 (read unflagged rows by eye) or first add matrix rows for the 102 bib entries without one; Aboud may decide whether data-source and venue entries belong in `data/CATALOG.md` / `paper/VENUES.md` instead. Still open: UNOOSA and NIRB links; source for the VLS-1 1997/1999 failures; Court press release CP-18/2025.
+
+## 2026-12-09 — Daily run (scheduled)
+**Milestone:** S1 (Literature): filling `lit/lit_matrix.csv` for bib entries with no row, batch 1 (19 Canadian case sources and the NASA lightning standard).
+
+**Done**
+- Sorted the 102 bib entries with no matrix row: 23 data sources, 39 venue/journal pages, 40 literature sources. Pre-registered batch 1 (commit 3b54537) before opening anything.
+- Opened all 19 sources: 15 by workspace curl, 4 in the built-in browser (canada.ca timed out; spaceq.ca rate-limited curl and is paywalled after the lead). Wrote one row per source; matrix now 226 rows.
+- Side checks found 4 existing claims that go past their source: Starsailor "Launch Canada site" (not in CBC), Churchill "1956-1985" (memoir says 1954), nasa2023lightning "current" (superseded by Rev B, 27 Aug 2026), and our "site potential" reading of Isar's "up to 40 launches a year by 2029" (ambiguous). All fixed.
+
+**Files:** `review/matrixfill_protocol_2026-12-09.md`, `review/matrixfill_redteam_2026-12-09.md`, `review/factcheck_2026-12-09.md`, `lit/lit_matrix.csv`, `lit/refs.bib`, `research/cases/canada_churchill.md`, `research/cases/canada_other_proposals.md`, `research/cases/canada_spaceport_nova_scotia.md`.
+
+**Red team:** independent agent re-opened all 19 sources: 17 supported, 2 partly (cbc2019canso, wikipedia2026atlantic), both reworded; it agreed on all 4 side checks. It also flagged IEEE Spectrum's "May 2026" Launch the North date as conflicting with March reports (date dropped from the row).
+
+**Blockers:** none. Earth Engine not needed (S1).
+
+**Next step:** batch 2, the 21 US case sources (Starbase, Florida, New Glenn, Electron and others). Still open: whether the 62 data-source and venue entries need matrix rows (Aboud); `env_rights_reg_econ/notes.md` "40 launches" reading vs `globalnews2026german`; UNOOSA and NIRB links; VLS-1 1997/1999 source; Court press release CP-18/2025.
+
